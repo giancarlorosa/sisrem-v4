@@ -1,0 +1,205 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+var SGEN_NAV=Object.assign(window.SGEN_NAV||{},{"pop_enquetes_perguntas.php?id_enquete=10": "pop-enquetes-perguntas-enquete10/index.html", "pop_enquetes_perguntas.php?id_enquete=11": "pop-enquetes-perguntas-enquete11/index.html", "pop_enquetes_perguntas.php?id_enquete=12": "pop-enquetes-perguntas-enquete12/index.html", "pop_enquetes_perguntas.php?id_enquete=13": "pop-enquetes-perguntas-enquete13/index.html", "pop_enquetes_perguntas.php?id_enquete=14": "pop-enquetes-perguntas-enquete14/index.html", "pop_enquetes_perguntas.php?id_enquete=15": "pop-enquetes-perguntas-enquete15/index.html", "pop_enquetes_perguntas.php?id_enquete=16": "pop-enquetes-perguntas-enquete16/index.html", "pop_enquetes_perguntas.php?id_enquete=17": "pop-enquetes-perguntas-enquete17/index.html", "pop_enquetes_perguntas.php?id_enquete=9": "pop-enquetes-perguntas-enquete9/index.html"});
+function sgenNav(t,v){if(!v)return;var p=SGEN_NAV[t+v];if(p){window.location.href=SGEN_ROOT+p;}}
+</script>
+</head>
+
+<body>
+<table id="miolo" width="98%" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="10"><img src="../img/miolo/listagem/titulo_esq.jpg" width="10" height="36" /></td>
+            <td background="../img/miolo/listagem/titulo_bg.jpg"><div id="titulo_listagem">
+              <div id="titulo_listagem_sombra">Listagem de Respostas</div>
+              Listagem de Respostas</div></td>
+            <td width="10"><img src="../img/miolo/listagem/titulo_dir.jpg" width="10" height="36" /></td>
+            </tr>
+          </table></td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+            <td height="40" style="background:url(../img/miolo/listagem/botoes_up_bg.jpg) #E6E6E6 repeat-x center bottom"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="5">&nbsp;</td>
+                <td>&nbsp;</td>
+                <td><select name="id_game" id="id_game" style="width:500px" onchange="sgenNav('pop_enquetes_perguntas.php?id_enquete=',this.value)">
+                  <option value="">Selecione uma enquete</option>
+                                    <option value="17" >
+                    Quantos jogos você possui que ainda não conseguiu jogar?                    </option>
+                                    <option value="16" >
+                    Estamos realmente na era do gamers FROUXOS?                    </option>
+                                    <option value="15" selected>
+                    Qual destes jogos foi a melhor surpresa?                    </option>
+                                    <option value="14" >
+                    Qual sua opinião sobre a teorias levantadas referentes ao final de Mass Effect 3?                    </option>
+                                    <option value="13" >
+                    Que estilo de survivor um game de zumbi deveria se basear?                    </option>
+                                    <option value="12" >
+                    Quantos jogos da série Battlefield você já jogou?                    </option>
+                                    <option value="11" >
+                    Qual destes 2 títulos você pretende comprar?                    </option>
+                                    <option value="10" >
+                    Qual sua opinião sobre o game Brink?                    </option>
+                                    <option value="9" >
+                    Qual sua primeira impressão sobre nosso projeto?                    </option>
+                                  </select></td>
+              </tr>
+            </table></td>
+            <td background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+          </tr>
+          <tr>
+            <td width="2" background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+            <td height="26" background="../img/miolo/listagem/botoes_up_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="5">&nbsp;</td>
+                <td><a href="javascript:top.nova_pergunta_edita('pop-enquetes-perguntas-edita-enquete15/index.html')"><img src="../img/miolo/listagem/bt_inserir_novo.jpg" width="91" height="26" border="0" /></a></td>
+                <td><img src="../img/miolo/listagem/botoes_div.jpg" width="6" height="26" /></td>
+                </tr>
+              </table></td>
+            <td width="2" background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+            </tr>
+          <tr>
+            <td background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+            <td style="background:url(../img/miolo/listagem/listagem_cab_bg.jpg) repeat-x top center;"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td height="24" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>Resposta</strong></td>
+                <td width="100" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>Votos</strong></td>
+                <td width="120" style="padding-left:8px"><strong>A&ccedil;&otilde;es</strong></td>
+                </tr>
+                            <tr>
+                <td height="27" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Watch Dogs</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 votos</td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:top.nova_pergunta_edita('pop-enquetes-perguntas-edita-44-enquete15/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir a resposta Watch Dogs do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                  </tr>
+                </table></td>
+                </tr>
+                            <tr>
+                <td height="27" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Beyond: Two Souls</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 votos</td>
+                <td bgcolor="#F4F4F4" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:top.nova_pergunta_edita('pop-enquetes-perguntas-edita-45-enquete15/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir a resposta Beyond: Two Souls do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a><a href="../pop-enquetes-perguntas/index.html" onclick="return confirm('Deseja excluir a resposta Beyond: Two Souls do sistema?')"></a></td>
+                  </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td height="27" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Injustice: Gods Among Us</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 votos</td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:top.nova_pergunta_edita('pop-enquetes-perguntas-edita-47-enquete15/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir a resposta Injustice: Gods Among Us do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                  </tr>
+                </table></td>
+                </tr>
+                            <tr>
+                <td height="27" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Dead Space 3</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 votos</td>
+                <td bgcolor="#F4F4F4" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:top.nova_pergunta_edita('pop-enquetes-perguntas-edita-48-enquete15/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir a resposta Dead Space 3 do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a><a href="../pop-enquetes-perguntas/index.html" onclick="return confirm('Deseja excluir a resposta Dead Space 3 do sistema?')"></a></td>
+                  </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td height="27" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Medal of Honor: Warfighter</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 votos</td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:top.nova_pergunta_edita('pop-enquetes-perguntas-edita-49-enquete15/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir a resposta Medal of Honor: Warfighter do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                  </tr>
+                </table></td>
+                </tr>
+                            <tr>
+                <td height="27" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Dishonored</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 votos</td>
+                <td bgcolor="#F4F4F4" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:top.nova_pergunta_edita('pop-enquetes-perguntas-edita-50-enquete15/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir a resposta Dishonored do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a><a href="../pop-enquetes-perguntas/index.html" onclick="return confirm('Deseja excluir a resposta Dishonored do sistema?')"></a></td>
+                  </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td height="27" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Outro</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 votos</td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:top.nova_pergunta_edita('pop-enquetes-perguntas-edita-56-enquete15/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir a resposta Outro do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                  </tr>
+                </table></td>
+                </tr>
+                            <tr>
+                <td height="27" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Não tive nenhuma surpresa</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 votos</td>
+                <td bgcolor="#F4F4F4" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:top.nova_pergunta_edita('pop-enquetes-perguntas-edita-57-enquete15/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir a resposta Não tive nenhuma surpresa do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a><a href="../pop-enquetes-perguntas/index.html" onclick="return confirm('Deseja excluir a resposta Não tive nenhuma surpresa do sistema?')"></a></td>
+                  </tr>
+                </table></td>
+              </tr>
+                            </table></td>
+            <td background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+            </tr>
+          </table></td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="10"><img src="../img/miolo/listagem/paginacao_esq.jpg" width="10" height="36" /></td>
+            <td background="../img/miolo/listagem/paginacao_bg.jpg">&nbsp;</td>
+            <td width="10"><img src="../img/miolo/listagem/paginacao_dir.jpg" width="10" height="36" /></td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+</body>
+</html>

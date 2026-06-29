@@ -1,0 +1,250 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_artigo(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro deste artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para este artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título deste artigo');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo deste artigo');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO ARTIGO</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="14/09/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td>
+          <select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>Giancarlo Pereira da Rosa</option>
+                    </select>
+		</td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Os jogos na era dos gamers FROUXOS" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">A web está recheada de ótimos conteúdos e  nada como uma boa navegada para encontrar algo interessante. Em especial, uma  matéria do site <a href="http://www.baixakijogos.com.br/" target="_blank"><strong>Baixakijogos</strong></a> me chamou bastante a atenção ao  levantar o tópico <a href="http://www.baixakijogos.com.br/noticias/26095-coluna-somos-todos-uma-geracao-de-frouxos" target="_blank">Somos todos uma geração de  frouxos</a>.  Tive que ler do início ao fim e analisar com muita calma o que foi apresentado,  e devo confessar que a situação não está boa para nós <strong>Gamers </strong>.
+
+Mas como tudo na vida há 2  lados, não consegui concordar com tudo o que foi apresentado, e por este motivo  gostaria de levantar esta bandeira a nosso favor.
+
+É fato que a indústria dos  jogos está nos condicionando a sermos frouxos, uma vez que os jogos  desenvolvidos já possuem em sua base várias mecânicas responsáveis por  suavizar a dificuldade do game. Quando conseguiríamos salvar um amigo a beira  da morte apenas com um tapinha nas contas? 
+
+<[img]1969<[/img]
+
+E o velho medo do <strong>Game Over </strong>?  Esquecido em meio a uma enxurrada de <strong>Autosaves </strong> e <strong>Continues </strong> infinitos.
+
+<[vid]217<[/vid]
+
+Hoje contamos também com  recurso de <strong>Rewind, </strong> presente principalmente em jogos de corrida,  onde é possível voltar no tempo para corrigir aquela curva mal feita ou uma ultrapassagem  desastrosa. Jogos de outros estilos também possuem esta mecânica como <strong>Prince of Persia </strong>, onde era possível voltar no tempo para corrigir um movimento  que acabava levando seu personagem a morte.
+
+É verdade, bons tempos aqueles  em que você tinha que ter um caderninho com anotações de passwords de vários  jogos, isso quando o game possuía este recurso, pois os mais difíceis, além de  não terem como salvar sua progressão, ainda possuíam limitado número de <strong>Continues </strong>.
+
+Quem poderia esquecer do  saudoso e extramemente difícil <strong>Contra </strong>? Por muitos críticos especializados e pela  própria comunidade gamer, um dos jogos mais difíceis de sua época.
+
+<[img]1970<[/img]
+
+Realmente acredito que esta  geração de jogadores não passam de <strong>FROUXOS </strong>, se compararmos estes jogos com o que está  sendo liberado atualmente pela indústria. Como o próprio colunista do <strong>Baixakijogos </strong> comentou, qual a vantagem em destruir um imenso titã, ou derrotar todos os  deuses gregos, se o seu irmão de 4 anos consegue a mesma façanha? Para onde foi  a satisfação do desafio? Será que os jogos atuais servem apenas para massagear  nosso ego?
+
+<h3>Mas o que está  acontecendo com esta geração?</h3>
+Não há como negar que o jogos  sofreram uma evolução gigantesca, passando de simples jogos 8/16 bits para  modelos em três dimensões com cenários de mais de 200km², fora também que a  quantidade de títulos que surgem no mercado é imensamente maior, assim,  temos  mais títulos, e bem menos tempo para jogá-los.
+
+Tendo isso em vista, é possível  que as produtoras tenham diminuído a dificuldade de seus jogos na tentativa de  alcançar uma gama maior de gamers, tornando mais acessível também para os  jogadores casuais ao invés de atingir uma fatia bem menor que são os jogadores  hardcore.
+
+Outro item que pode ter  influenciado é a questão do <strong>Multiplayer </strong>, usado pra fidelizar o jogador. Mesmo após  ter finalizado a <strong>Campanha </strong>, o <strong>Multiplayer </strong> consegue manter uma certa renda através da  venda de novos itens e DLCs para seus usuários. Assim sendo, o modo <strong>Campanha </strong> acaba recebendo pouca atenção por parte das desenvolvedoras.
+
+<strong>Então podemos  por a culpa toda no CAPITALISMO? </strong> Talvez eu não seria tão radical, mas com certeza ela tem uma boa  parcela de culpa.
+
+<[img]1971<[/img]
+
+E quando um jogo difícil e  desafiador finalmente aparece no mercado, os usuários acabam reclamando, ou até  mesmo não comprando, por ser extremamente complicado de jogá-lo. Um bom exemplo  disso é <strong>Dark Souls, </strong> que por muitos usuários, possui uma  dificuldade <strong>punitiva </strong>. Sendo assim, ele acaba vendendo menos que  outros jogos mais fáceis, completando então um círculo vicioso.
+
+Vale lembrar também que quase  todo jogador é <strong>ancioso </strong>. Não gostam de perder muito tempo finalizando  um game, pois ele tem pouco tempo para jogar, e há muitos títulos para serem  jogados. Isso faz com que as <strong>Campanhas </strong> tenham cada vez menos horas e sejam bem mais  fáceis, transformando-se em alguns casos, um mero filme interativo, repassando  pouca, ou nenhuma experiência de jogo para o usuário.
+
+<[img]1972<[/img]
+
+
+<h3>Largando os  cogumelos para enfrentar titãs</h3>
+Não podemos deixar de  levar em consideração que esta evolução nos jogos trouxe mecânicas mais  trabalhadas e inimigos muito mais complexos. Antigamente para derrotar um chefe  de fase bastava apenas acertá-lo com sua arma, ou pular em sua cabeça. Hoje  podemos enfrentar monstros com 50 vezes o seu tamanho, ou quem sabe lutar  contra NPCs (personagens não controláveis) capazes de saber a hora certa de se  retirar do combate para sobreviver.
+
+<[img]1973<[/img]
+
+O famoso e famigerado sistema  de cores foi criado para auxiliar o jogador a entender de forma mais intuitiva  o que fazer para derrotar estes personagens, sistema este que é criticado por  muitos jogadores por deixar o jogo muito fácil. Este sistema também é usado  para ajudar a entender onde deve-se encaixar peças e combinar itens.
+
+Sem saber precisar quando foi  inserido, mas que ganhou relevância a pouco tempo, podemos inserir também o  sistema de diálogos entre personagens, que na minha opinião, foi um dos  melhores recursos já inventados para os jogos, e ainda sim, pouco aproveitado.  Inserir sua própria interpretação sobre um evento específico, baseado em  escolhas éticas e geralmente subjetivas foi algo que trouxe um apelo muito mais  complexo para os jogos, mostrando a real diferença entre apenas puxar um  gatilho, contanto apenas com sua habilidade, e fazer escolhas que no final de  seu progresso, são a diferença entre vitória e derrota.
+
+<[img]1974<[/img]
+
+É realmente uma pena que este  recurso não seja bem utilizado pelas desenvolvedoras. Muitas apresentam ótimas  ideias, mas em sua execução, são falhas, trazendo uma simples experiência entre  escolher uma resposta certa e errada, sem poder usar o dom da interpretação.
+
+Realmente temos jogos muito fáceis no mercado, e a  indústria dos games tem medo de apresentar algo inovador com medo de que não  supere a meta de vendas. Mas temos que levar em consideração o que temos no  mercado atualmente, jogos extremamente complexos com histórias surpreendentes,  envolventes, mais relevantes que a própria indústria dos cinemas.
+
+Mesmo assim, no fim de tudo,  ainda somos <strong>FROUXOS</strong>
+
+<h3>Talvez a solução  esteja nas produções independentes</h3>
+Se a indústria dos games  tem medo de apresentar algo realmente desafiador, porque não deixar esta tarefa  para nós mesmos? A produção independente, utilizando como ferramenta os <strong>MODs </strong>,  não tem medo de criar um desafio de verdade, uma vez que ela não possui o compromisso  de vender aquilo que foi desenvolvido.
+
+Um ótimo exemplo disso é <strong>DayZ </strong>,  criado por <strong>Dean Rocket Hall, </strong>tendo como único objetivo apresentar um game  de sobreviência apocalípto com temática zumbi. Criado a partir de de uma  modificação do jogo <strong>Arma II </strong>, <strong>DayZ </strong> apresenta uma mecânica de jogo bem complexa<strong> </strong>onde  você não tem que se preocupar apenas com os zumbis, mas com outros jogadores  que podem querer roubar seus itens, que no game, são realmente escassos. O jogo  não foi criado nos mesmos moldes que a indústria sempre tenta ditar, onde matar  zumbis é realmente o que você deve tentar evitar. <strong>DayZ </strong> é tão difícil que a expectativa média de sobrevivência é de no máximo 2h.
+
+<[vid]218<[/vid]
+
+<strong>O resultado  disso? </strong> Mais de <strong>um milhão de  jogadores inscritos </strong>. Este MOD foi  responsável por reerguer o jogo <strong>Arma  II.</strong>
+
+Em entrevista, <strong>Dean Rocket Hall </strong> comenta que se existisse uma produtora por trás do  desenvolvimento deste game, provavelmente ele seria obrigado a disponibilizar  mais armas no cenário para não deixar o game <strong>tão difícil</strong>.
+
+Seu MOD ficou tão famoso que  outras empresas estão desenvolvendo jogos nestes mesmos moldes para tentar  acompanhar o sucesso alcançado. Mas sem querer desmerecer o que ainda nem foi  lançado, acredito que <strong>Hall </strong>está certo, pois <strong>WarZ </strong> já possui árvore de evoluções e zonas neutras, para ajudar você a comercializar  itens dentro do jogo.
+
+<hr>
+
+Pois é, acho que esta não é a  era dos gamers FROUXOS, mas sim, a era em que os jogadores casuais estão com  muito mais evidência, onde produtoras abriram as portas para que todos os tipos  de jogadores tivessem a oportunidade de experimentar algo novo.
+
+Mas não se engane, os jogadores  Hardcore estão ai, a espera do verdadeiro desafio, e mostrar para o mundo do  que são realmente capazes, não só no modo <strong>Campanha, </strong>mas também  aterrorizando no modo <strong>Multiplayer </strong>.
+
+<[vid]219<[/vid]</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="Baixakijogos" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.baixakijogos.com.br/noticias/26095-coluna-somos-todos-uma-geracao-de-frouxos" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="30" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

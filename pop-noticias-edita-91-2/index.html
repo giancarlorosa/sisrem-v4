@@ -1,0 +1,257 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="29/09/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Relembre 10 maiores vilões dos games" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Hoje em dia com os jogos eletrônicos tão em alta vale relembrar, pelo menos alguns dos maiores vilões que já enfrentamos. Quem é gamer sabe que super vilões são o ponto alto de um bom jogo. Mesmo que se tenha um ótimo gameplay, ótimos gráficos e uma história muito bem elabora, nada mais faz sentido se não tiver um vilão marcante para dar um tom dramático ao enredo.
+
+Sabendo disso, baseado em um texto que localizamos no site do MSN Jogos vamos disponibilizar uma pequena lista dos vilões mais carismáticos que já enfrentamos. Claro que a listagem poderia ser muito maior, ou alguns vilões mereciam estar nesta lista, mas que de qualquer forma vale a pena dar uma conferida.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1300<[/img]
+<b>Psycho Mantis | Metal Gear Solid | Konami | 1998 | PlayStation</b>
+Hoje em dia, o truque de Psycho Mantis já é conhecido, mas em 1998, Hideo Kojima explodiu a mente dos jogadores com esse vilão que adivinhava o que o jogador vinha jogando, vibrava o controle e conseguia prever todos os movimentos que Snake fazia.
+
+Para derrotar o bizarro telepata, o jogador precisava plugar seu controle no port do segundo jogador, para que ele pare de ler sua mente. Com o advento da internet, é fácil descobrir isso com alguns cliques, mas imagine a frustração de jogar isso na época? Essa é parte da graça e uma das razões para Mantis ser tão diabolicamente divertido e um dos melhores vilões da franquia.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1301<[/img]
+<b>Fantasmas | Pac-Man | Namco | 1980 | Arcades</b>
+Espectros perseguindo um carismático glutão por corredores estreitos e escuros, motivados por uma inexplicável e macabra determinação. Não é um novo game de horror da Capcom ou a trama do novo filme dos Caça-Fantasmas, mas sim a trupe de vilões de um dos maiores clássicos dos games, Pac-Man.
+
+Os fantasminhas coloridos que perseguem Pac-Man não tem, aparentemente, nenhuma motivação e apenas uma fraqueza, ao menos temporária, nas grandes pastilhas encontradas em pontos estratégicos dos labirintos. O pouco que se sabe sobre estas aparições sobrenaturais e seu poder quase absoluto sobre o herói do game apenas servem para ampliar a ameaça que eles representam.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1310<[/img]
+<b>Nazistas | Todos os games de 2ª Guerra Mundial</b>
+Quando um estúdio quer vilões humanos realistas, mas não quer se preocupar com possíveis polêmicas acerca da violência contra os inimigos, muito provavelmente vai sair um game ambientado na Segunda Guerra Mundial do forno.
+
+Os nazistas são apostas seguras, vilões históricos, que nenhuma pessoa de posse de razão seria capaz de defender. Eles são humanos desprovidos de humanidade, inteligentes, mas capazes de atos de brutalidade indescritível e eternamente odiados por seus crimes de guerra. Games como Wolfenstein levam a batalha até Adolf Hitler em pessoa (usando duas metralhadoras giratórias), mas, em geral, o jogador precisa se contentar com seus subalternos. E é mais que o suficiente.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1302<[/img]
+<b>Donkey Kong | Nintendo | 1981 | Arcades</b>
+O clássico arcade Donkey Kong, de 1981, é o debute de Mario  na época, conhecido como Jumpman -, mas o personagem que nomeia o game é o gorila Donkey Kong, que foi reformado, engravatado e transformado em herói nas mãos da Rare, anos depois.
+
+Kong sequestra Pauline, a namorada do personagem principal, e a leva para o alto de uma torre. O macacão é também um dos primeiros vilões ambíguos da história dos games: suas ações são motivadas pelos maus tratos que sofre nas mãos de Jumpman. Quem diria que um game tão simples teria implicações tão profundas em sua trama pueril?
+
+<hr style="border:solid 1px #666666">
+
+<[img]1304<[/img]
+<b>Sephiroth | Final Fantasy VII | Square | 1997 | PlayStation</b>
+Você pode não gostar de RPGs orientais, nem se importar muito com a franquia Final Fantasy, mas se você conhece algum personagem da série, muito provavelmente é Sephiroth, um dos vilões mais cruéis de todos os tempos.
+
+Sephiroth protagoniza uma das cenas mais marcantes da história dos games ao empalar, com sua gigantesca espada, a mocinha do game, Aeris. A cena, mostrada em gloriosos gráficos em CG, está tatuada na mente dos fãs do game e mostra toda a maldade do vilão, além do perigo que ele representa. Um momento clássico, de um vilão clássico.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1311<[/img]
+<b>Ganon/Ganondorf | Franquia The Legend of Zelda | Nintendo</b>
+Vilão constante na série Zelda, Ganon, conhecido como também como Ganondorf, é um mago com a simples ambição de se tornar a pessoa mais poderosa viva e fazer o mundo cair diante de seus pés, usando o poder do Triforce. Típico comportamento vilanesco.
+
+Detentor do Triforce do Poder, Ganon é um Gerudo, uma raça que vive nos desertos de Hyrule. Nos games, ele já mudou bastante sua aparência e estratégia, mas costuma ser representado como um homem alto, um homem-porco ou um javali selvagem. Ganon é poderoso, obcecado por poder e sem escrúpulos, um vilão à altura de Link em uma das maiores franquias da Nintendo.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1305<[/img]
+<b>Bowser | Franquia Super Mario | Nintendo</b>
+Bowser é uma tartaruga gigante coberta de espinhos, com dentes afiados, garras e um bafo flamejante. Dentre suas preferências, estão destruir, pilhar, comandar seus exércitos e, especificamente, sequestrar a princesa Peach repetidas vezes.
+
+Se Bowser é o vilão de Mario, Luigi, Toad e a turma do Reino do Cogumelo, o grande vilão na vida de Bowser é sua insalubre obsessão com a simpática monarca loirinha. Por causa da garota, ele traça planos mirabolantes  geralmente envolvendo seus filhos  e acaba sempre pisoteado pelo rotundo encanador bigodudo ou seu dinossaurinho verde.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1307<[/img]
+<b>GlaDOS | Portal | Valve | 2007 | PC, Xbox 360, PS3, Mac</b>
+GLaDOS é uma inteligência artificial a serviço da Aperture Science, uma coorporação voltada ao desenvolvimento científico e ao progresso da raça humana por meio de testes exaustivos. E à confecção de deliciosos bolos, aparentemente.
+
+Em Portal, a voz fria e robótica de GLaDOS é a única coisa que o jogador escuta, em um mundo branco e asséptico. O que soa como uma IA protocolar, a princípio, lentamente se mostra uma força homicida de dar inveja a HAL 9000, de 2001: Uma Odisséia no Espaço. Em Portal 2, o retorno de GLaDOS, com a mesma voz robótica e desprovida de emoções, mas com um ar extremamente vingativo, é um dos momentos mais assustadores da história dos games.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1313<[/img]
+<b>Andrew Ryan | Bioshock | 2K Games | 2007 | PC, PS3, Xbox 360</b>
+Andrew Ryan é um homem de ideais fortes, talvez mais fortes que sua moralidade. Como uma alternativa aos parasitas do homem livre, como os governos totalitários e as religiões, Ryan criou no fundo do oceano sua utopia, Rapture, fundada nos ideais do livre comércio e da indústria.
+
+Ryan acredita que Jack, o protagonista de BioShock, é um agente infiltrado pela CIA ou pela KGB para destruir Rapture. Preso em sua obsessão, Ryan parece não notar que seu sonho foi, com o perdão do trocadilho, por água abaixo e se dedica a tentar matar Jack. Um personagem complexo, controverso e até mesmo carismático em diversos momentos, Ryan é um dos vilões mais intrincados já criados em um jogo de videogame.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1309<[/img]
+<b>Darth Revan | Knights of the Old Republic | BioWare | 2003 | Xbox, PC</b>
+Um dos principais vilões de Star Wars: Knights of the Old Republic é Darth Malak, uma cópia meio descarada de Darth Vader  com problemas respiratórios e tudo  que cumpre seu papel ameaçador, mas não conseguiria entrar na lista. O verdadeiro vilão, no entanto, é Darth Revan, mestre de Malak e de todos os Sith.
+
+Durante toda a campanha, o jogador, que controla um personagem desmemoriado, mas surpreendentemente apto com a Força, fica à caça do desaparecido Lord Sith, até que, lá pelas tantas, recebe a revelação como um soco na cara: o jogador controla Darth Revan, desmemoriado, com a opção de voltar para o caminho das trevas ou perseguir o caminho da luz.
+
+Muitos games criam vilões com relações íntimas com o protagonista, mas KOTOR conseguiu, de forma brilhante, colocar os dois personagens em um só, deixando o jogador decidir o rumo da saga.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="MSN Jogos" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://jogos.br.msn.com/noticias/meu-malvado-favorito" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="91" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

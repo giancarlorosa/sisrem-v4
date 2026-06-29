@@ -1,0 +1,219 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="18/05/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Lançamento INFERNAL de Diablo 3 rendeu fãs furiosos e pedido de desculpas da Blizzard" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Diablo III foi lançado no último dia 15, causando uma repercussão que ressoou ao redor do mundo inteiro. Dois dias e meio depois do game ter chegado ao mercado, vários jogadores já reportaram sérios problemas com a conexão dos servidores. A questão que está deixando os gamers de cabelo em pé se chama Erro 37.
+
+Outro problema recorrente é o sumiço de todos os achievements. Por exemplo, ao matar um determinado chefe do Ato I, você sai do jogo. Ao voltar, a conquista do feito não está mais lá. Também é comum sumirem as configurações personalizadas, além de vários itens de história (livros) que somem das listas pessoais. Confira abaixo uma lista do que quer dizer cada um dos erros:
+
+- Erro 37  Os servidores devem estar lotados e você não poderá logar. Como se fossem as baleias com passarinhos no Twitter.
+- Erro 3003  Os servidores estão offline, ninguém pode se conectar.
+- Erros 3005, 3006 e 3008  Significa que seu game atingiu o limite de tempo para tentar se conectar a um jogo. Já existe um patch para esse problema.
+- Erro 12  O jogo não detectou que a sua licença é válida. É preciso verificar o problema.
+- Erro 75  A Battle.Net está offline.
+- Erro 316704  Você sair de uma equipe (party) e entrar (ou fazer) outra.
+- Erro 108  Erro que indica problemas na instalação. Geralmente acontece se você fechar a janela de download do jogo antes do tempo.
+
+<[vid]188<[/vid]
+
+Essas incômodas questões estão repercutindo em forma de relatos negativos de fãs em sites importantes, como o Metacritic. Além, é claro, dos vídeos postados no YouTube, nos quais os gamers expressam sua raiva. Acima está um bom exemplo que ficou rapidamente famoso na internet.
+
+<[img]1711<[/img]
+
+Como forma de demonstrar que não está alheia aos problemas e para manifestar uma resposta digna aos fãs, a Blizzard publicou uma carta oficial na qual tenta se retratar. A criadora de Diablo III pede desculpas formais pelos problemas com os servidores e diz que está trabalhando o mais rápido possível para que os jogadores frustrados possam aproveitar completamente a experiência do novo game.
+
+<hr />
+
+CARTA DE DESCULPAS DA BLIZZARD:
+<i>Jogadores de Diablo, Gostaríamos de expressar nossos sinceros agradecimentos a todos que participaram das festividades de lançamento de Diablo III nesta semana, e também a todos que se prepararam para entrar no mundo de Santuário assim que os servidores foram ao ar.
+
+Com isso em mente, também gostaríamos de dizer que seu entusiasmo nos ensinou uma lição de humildade. Nós sinceramente sentimos muito que sua cruzada para tombar o Senhor do Medo foi comprometida, não por demônios e lacaios do mal, mas por uma infraestrutura frágil e mortal. Como muitos de vocês já sabem, os problemas técnicos que ocorreram durante as primeiras horas após o lançamento do jogo resultaram em mensagens de erro e dificuldades para efetuar o login. E mais uma vez, na noite passada, estes problemas assombraram os servidores das Américas e Europa.
+
+Apesar das projeções bastante agressivas, nossas preparações para o lançamento do jogo não foram suficientemente elevadas. Estamos monitorando o jogo 24 horas por dia e já implementamos vários aprimoramentos para ajudar nossos sistemas a lidar com o "rush global". Desde ontem a noite, especificamente ás 11:50 p.m PDT do dia 15 de maio, todos os sistemas permaneceram online e funcionando relativamente bem.
+
+Continuaremos monitorando o desempenho dos servidores em todo o globo e tomaremos as medidas necessárias para certificar que todos tenham uma experiência de jogo que seja positiva. Isso inclui algumas manutenções para implementar melhorias adicionais em cada uma das regiões. Para garantir que tudo possa funcionar fluidamente, decidimos adiar a data de lançamento da casa de leilões com dinheiro real; anteriormente programada para o dia 22 de maio. Mais atualizações sobre isso serão publicadas num futuro próximo. Além da grande quantidade de jogadores efetuando o login no jogo simultaneamente, um dos problemas encontrados no dia do lançamento estava ligado ao sistema de conquistas.
+
+Desde o início, alguns jogadores começaram a notar que as conquistas não estavam sendo adquiridas de maneira apropriada ou não estavam sendo gravadas entre um login e outro. No momento ainda estamos investigando esta questão e atualizaremos vocês assim que possível. Mais uma vez, gostaríamos de agradecer o apoio de todos e pedir sinceras desculpas pelas dificuldades que muitos encontraram nestes primeiros dias. Por favor, visite nosso site de Suporte ou Fórum de Suporte para mais atualizações sobre o serviço ou para requisitar auxílio em torno de questões técnicas que você possa estar encontrando durante o processo de download, instalação ou ao jogar o jogo. Obrigado por sua paciência enquanto permanecemos reforçando os portões de Santuário para sua investida.
+
+Respeitosamente,Blizzard Entertainment</i>
+
+<hr />
+
+<b>Um problema resolvível e um nível secreto</b>
+Quando seus amigos lhe adicionam no game, os pedidos não estão chegando? Mas o jogo está funcionando direito e você acha que, assim que a Blizzard ajeitar os servidores, isso será resolvido? Então, é melhor conferir a qual região sua cópia de Diablo III está configurada como padrão. Isso pode estar acontecendo porque deve haver diferenças nas regiões em que você e seus colegas estão registrados. Lembre-se: não pode haver jogabilidade cruzada entre regiões diferentes, sendo que os itens conseguidos em uma serão automaticamente perdidos na outra.
+
+<[img]1712<[/img]
+
+A Blizzard também já disponibilizou uma maneira de você verificar na Battle.net se é apenas você que está sofrendo com problemas de conexão ou se é o servidor que está ruim. A página divide os servers em três setores (Américas, Ásia e Europa), além de disponibilizar links diretos para outras dúvidas sobre erros comuns e problemas conhecidos, que estão aparecendo para os jogadores.
+
+<[vid]189<[/vid]
+
+Em tempo, uma excelente novidade foi descoberta. O nível secreto de Whimsyshire, que é tão sério quanto a fase Cow de Diablo 2, foi encontrado por um grupo de jogadores que estranhou o colorido do ambiente. Os maquiavélicos inimigos fofinhos e cor-de-rosa confirmaram se tratar de um nível secreto, que, segundo o site IGN, é uma sátira da Blizzard aos primeiros feedbacks dos fãs à revelação inicial de Diablo III. Para conseguir atingir este local secreto, é necessário um Staff para abrir um portal, que inclui uns cinco ou seis itens.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="Baixakijogos" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.baixakijogos.com.br/noticias/24146-diablo-iii-revolta-dos-fas-desculpas-da-blizzard-e-fase-secreta-enquete" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="159" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

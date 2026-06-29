@@ -1,0 +1,1491 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>GameIntro Administração (DESENVOLVIMENTO)</title>
+<link href="css/sistema.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="js/jquery.min.js"></script>
+<script language="javascript" src="js/jquery.meiomask.js"></script>
+<script language="javascript" src="js/jquery.maskMoney.js"></script>
+<script language="javascript" src="js/geral.js"></script>
+<script language="javascript" src="js/janelas.js"></script>
+<script src="add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table border="0" align="center" cellpadding="0" cellspacing="0" id="site">
+  <tr>
+    <td><table id="cabecalho" width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="50%" height="30" valign="bottom"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td width="5"><img src="img/cabecalho/usuario_logado_esq.jpg" width="5" height="20" /></td>
+                    <td id="usuario_logado">logado como <strong>Giancarlo Pereira da Rosa</strong></td>
+                    <td width="5"><img src="img/cabecalho/usuario_logado_dir.jpg" width="5" height="20" /></td>
+                  </tr>
+                </table></td>
+                <td align="right"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td><a href="#" class="menu_opcoes_usuario">Ajuda</a></td>
+                    <td class="menu_opcoes_usuario">|</td>
+                    <td><a href="#" class="menu_opcoes_usuario">Meus dados</a></td>
+                    <td class="menu_opcoes_usuario">|</td>
+                    <td><a href="pop-usuarios/index.html" rel="prettyPhoto" class="menu_opcoes_usuario">Usu&aacute;rios</a></td>
+                    <td class="menu_opcoes_usuario">|</td>
+                    <td><a href="#" class="menu_opcoes_usuario_logout">Logout</a></td>
+                  </tr>
+                </table></td>
+              </tr>
+            </table></td>
+          </tr>
+          <tr>
+            <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="250" height="80"><img src="img/cabecalho/sistema_logo.jpg" width="203" height="80" /></td>
+                <td align="right" valign="bottom"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td><table class="menu_current" width="0%" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="5" height="25" valign="top"><img src="img/cabecalho/menu_canto_esq.jpg" width="5" height="5" /></td>
+                        <td><strong>SITE</strong></td>
+                        <td width="5" height="25" valign="top"><img src="img/cabecalho/menu_canto_dir.jpg" width="5" height="5" /></td>
+                        </tr>
+                    </table></td>
+                    <td width="30">&nbsp;</td>
+                  </tr>
+                </table></td>
+              </tr>
+            </table></td>
+          </tr>
+          <tr>
+            <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="9" valign="top" bgcolor="#FFFFFF"><img src="img/cabecalho/area_trabalho_sup_esq.jpg" width="9" height="9" /></td>
+                <td bgcolor="#FFFFFF"><img src="img/cabecalho/area_trabalho_sup_center.jpg" width="9" height="9" /></td>
+                <td width="9" valign="top" bgcolor="#FFFFFF"><img src="img/cabecalho/area_trabalho_sup_dir.jpg" width="9" height="9" /></td>
+              </tr>
+              <tr>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+                <td bgcolor="#FFFFFF"><table width="100%" border="0" cellspacing="0" cellpadding="0" id="menu_02">
+                  <tr>
+                    <td width="20" height="38" background="img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+                    <td align="right" background="img/cabecalho/menu_02_bg.jpg">
+                      
+                      <ul>
+                        
+                        <li class="current"><div class="indicador"></div>Games</li>                        <li><a href="capas/index.html">Capas</a></li>						<li><a href="noticias/index.html">Notícias</a></li>                        <li><a href="artigos/index.html">Artigos</a></li>                        <li><a href="enquetes/index.html">Enquetes</a></li>                        
+                        </ul>
+                      
+                      </td>
+                    <td width="20" background="img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+                    </tr>
+                  </table></td>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+              </tr>
+                            <tr>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+                <td bgcolor="#FFFFFF"><table width="100%" border="0" cellspacing="0" cellpadding="0" id="menu_03">
+                  <tr>
+                    <td width="5"><img src="img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+                    <td background="img/cabecalho/menu_03_bg.jpg"><ul>
+                      <li class="current">Listagem de games</li>                      <li><a href="javascript:novo_video('pop-games-videos/index.html')">Listagem de v&iacute;deos</a></li>                      <li><a href="javascript:nova_imagem('pop-games-imagens/index.html')">Listagem de imagens</a></li>                      <li><a href="javascript:novo_texto('pop-game-textos/index.html')">Listagem de textos</a></li>                      <li><a href="javascript:nova_categoria_video('pop-game-videos-categorias/index.html')">Categorias de vídeos</a></li>                      <li><a href="javascript:nova_categoria_imagem('pop-game-imagens-categorias/index.html')">Categorias de imagens</a></li>                      <li></li>
+                    </ul></td>
+                    <td width="5"><img src="img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+                  </tr>
+                </table></td>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+              </tr>
+                                          <tr>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+                <td bgcolor="#FFFFFF">&nbsp;</td>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+              </tr>
+              <tr>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+                <td bgcolor="#FFFFFF" id="tracker"><a href="#">T&iacute;tulos</a> &raquo; <strong>
+                Títulos                </strong></td>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+              </tr>
+              <tr>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+                <td height="40" bgcolor="#FFFFFF">&nbsp;</td>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+              </tr>
+            </table></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table id="miolo" width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td bgcolor="#FFFFFF"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td>&nbsp;</td>
+            <td>
+            
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td id="titulo_pagina">Games</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="10"><img src="img/miolo/listagem/titulo_esq.jpg" width="10" height="36" /></td>
+            <td background="img/miolo/listagem/titulo_bg.jpg"><div id="titulo_listagem">
+              <div id="titulo_listagem_sombra">Listagem de Games</div>
+              Listagem de Games</div></td>
+            <td width="10"><img src="img/miolo/listagem/titulo_dir.jpg" width="10" height="36" /></td>
+          </tr>
+        </table></td>
+      </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <form name="list_titulo" id="list_titulo" data-sgen="inert" action="#" onsubmit="return false;">
+          <tr>
+            <td width="2" background="img/miolo/listagem/linha_lateral.jpg"><img src="img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+            <td height="26" background="img/miolo/listagem/botoes_up_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="5">&nbsp;</td>
+                <td><a href="javascript:novo_game('pop-games-edita/index.html')"><img src="img/miolo/listagem/bt_inserir_novo.jpg" width="91" height="26" border="0" /></a></td>
+                <td><img src="img/miolo/listagem/botoes_div.jpg" width="6" height="26" /></td>
+                <td><input type="image" src="img/miolo/listagem/bt_deletar_selecionados.jpg" width="130" height="26" /></td>
+                <td><img src="img/miolo/listagem/botoes_div.jpg" width="6" height="26" /></td>
+              </tr>
+            </table></td>
+            <td width="2" background="img/miolo/listagem/linha_lateral.jpg"><img src="img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+          </tr>
+          <tr>
+            <td background="img/miolo/listagem/linha_lateral.jpg"><img src="img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+            <td style="background:url(img/miolo/listagem/listagem_cab_bg.jpg) repeat-x top center;"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="50" align="center" style="background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><label>
+                  <input type="checkbox" name="check_pai" id="check_pai" onclick="checkall(this.id,this.form.id)"  />
+                </label></td>
+                <td height="24" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>T&iacute;tulo do Game</strong></td>
+                <td width="100" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>Textos</strong></td>
+                <td width="100" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>V&iacute;deos</strong></td>
+                <td width="100" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>Imagens</strong></td>
+                <td width="100" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>Coment&aacute;rios</strong></td>
+                <td width="100" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>Status</strong></td>
+                <td width="130" style="padding-left:8px"><strong>A&ccedil;&otilde;es</strong></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="47" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Age of Empires Online</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">2 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">16 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-47/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="88" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Aliens: Colonial Marines</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">32 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-88/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="61" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Anno 2070</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">11 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-61/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="73" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Assassin's Creed 3</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">2 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">16 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-73/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="67" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Asuras Wrath</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">40 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-67/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="92" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Batman: Arkham Origins</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">22 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-92/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="22" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Battlefield 3</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">20 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">60 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-22/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="90" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Battlefield 4</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">20 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-90/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="40" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Battlefield: Bad Company 2</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">22 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-40/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="19" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Bioshock Infinite</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">3 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">19 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-19/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="37" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Brink</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">5 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">3 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">38 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-37/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="53" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Call of Duty 4: Modern Warfare</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-53/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="59" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Call of Duty: Black Ops</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">21 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-59/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="78" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Call of Duty: Black Ops 2</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">2 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">20 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-78/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="52" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Call of Duty: Modern Warfare 3</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">3 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">16 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-52/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="21" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Cryssis 2</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">47 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-21/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="46" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Darksiders</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">44 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-46/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="49" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Darksiders 2</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">5 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-49/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="30" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">DC Universe Online</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">16 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-30/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="20" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Dead Island</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">3 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">37 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-20/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="24" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Dead Space 2</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">11 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">5 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">40 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-24/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="93" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Destiny</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">54 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-93/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="38" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Deus Ex: Human Revolution</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">7 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">24 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-38/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="45" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Diablo III</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">6 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">51 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-45/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="75" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Dishonored</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">2 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">41 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-75/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="26" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Duke Nukem Forever</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">3 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">31 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-26/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="55" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Gears of War 3</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">3 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">34 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-55/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="69" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Halo 4</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">7 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">17 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-69/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="56" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Hard Reset</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">11 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-56/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="64" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">I Am Alive</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">2 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">14 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-64/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="79" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Injustice: Gods Among Us</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">5 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">33 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-79/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="58" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Knights Contract</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">22 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-58/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="89" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Krater</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">34 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-89/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="42" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Left 4 Dead</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">24 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-42/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="74" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Lost Planet 3</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">12 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-74/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="51" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Lucius</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">12 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-51/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="68" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Mass Effect 3</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">3 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">46 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-68/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="28" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Max Payne 3</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">11 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-28/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="70" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Mercenary Ops</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">10 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-70/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="85" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Metal Gear Solid: Ground Zeroes</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">16 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-85/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="50" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Metro: Last Light</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">4 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">26 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-50/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="35" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Modern Warfare 2</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">32 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-35/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="27" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Mortal Kombat</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">7 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">39 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-27/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="54" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Onimusha 3: Demon Siege</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">25 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-54/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="87" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Outlast</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">12 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-87/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="82" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">PlanetSide 2</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">50 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-82/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="94" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Plants vs Zombies 2</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">15 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-94/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="18" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Prey 2</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">2 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">11 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-18/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="17" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Rage</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">6 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">12 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-17/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="76" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Reset</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-76/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="23" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Resident Evil: Operation Raccoon City</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">2 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">11 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-23/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="31" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Resistance 3</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">28 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-31/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="36" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Serious Sam 3: BFE</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">9 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-36/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="63" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Shank 2</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">16 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-63/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="86" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">SimCity</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">16 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-86/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="77" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Sniper Elite V2</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">33 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-77/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="16" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Sobre o Projeto</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">5 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">74 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">161 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#900; width:78px">n&atilde;o publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-16/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="41" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Split/Second</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">29 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-41/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="83" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Star Wars 1313</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">23 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-83/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="32" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Star Wars: The Old Republic</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">2 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">28 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-32/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="43" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">StarCraft 2 - Heart of the Swarm</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">6 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">40 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-43/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="25" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">StarCraft 2 - Wings of Liberty</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">4 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">40 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-25/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="34" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Street Fighter X Tekken</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">29 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-34/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="91" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">The Bureau: XCOM Declassified</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">21 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-91/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="65" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">The Last of Us</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">4 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">22 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-65/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="71" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">The Walking Dead</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">3 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">15 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-71/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="84" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">The WarZ</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">26 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-84/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="39" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">The Witcher</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">22 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-39/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="66" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">The Witcher 2: Assassins of Kings</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">32 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-66/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="29" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Tom Clancy's Ghost Recon: Future Soldier</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">3 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">31 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-29/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="48" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Tomb Raider</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">8 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-48/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="57" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">TrackMania 2: Canyon</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">11 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-57/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="62" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Trine 2</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">19 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-62/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="33" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Twisted Metal</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">10 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-33/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="60" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Warhammer 40.000: Dawn of War II - Retribution</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">16 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-60/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="44" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Warhammer 40.000: Space Marine</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">3 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">17 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-44/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="80" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Watch Dogs</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">28 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-80/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="72" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">Worms Revolution</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">12 imagens</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-72/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="81" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">XCOM: Enemy Unknown</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 textos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">1 v&iacute;deos</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">41 imagens</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(img/miolo/listagem/listagem_div.jpg) repeat-y center right">                  <span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span>
+                  </td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:novo_game('pop-games-edita-81/index.html')"><img src="img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir este game do sistema?')"><img src="img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                          </table></td>
+            <td background="img/miolo/listagem/linha_lateral.jpg"><img src="img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+          </tr>
+          </form>
+        </table></td>
+      </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="10"><img src="img/miolo/listagem/paginacao_esq.jpg" width="10" height="36" /></td>
+            <td background="img/miolo/listagem/paginacao_bg.jpg">&nbsp;</td>
+            <td width="10"><img src="img/miolo/listagem/paginacao_dir.jpg" width="10" height="36" /></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+            </td>
+            <td>&nbsp;</td>
+          </tr>
+          <tr>
+            <td width="9"><img src="img/miolo/miolo_canto_inf_esq.jpg" width="9" height="9" /></td>
+            <td><img src="img/cabecalho/area_trabalho_sup_center.jpg" width="9" height="9" /></td>
+            <td width="9"><img src="img/miolo/miolo_canto_inf_dir.jpg" width="9" height="9" /></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table id="base" width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td>&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+</body>
+</html>

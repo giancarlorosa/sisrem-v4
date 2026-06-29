@@ -1,0 +1,290 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_artigo(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro deste artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para este artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título deste artigo');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo deste artigo');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO ARTIGO</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="27/07/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td>
+          <select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>Giancarlo Pereira da Rosa</option>
+                    </select>
+		</td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Principais novidades trazidas pela E3 e a Comic Con de 2012" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">O mês de Junho foi o mais importante para o mundo dos games, pois em Los Angeles ocorreu a maior feira de jogos, a E3. E com ela, uma enxurrada de novidades invadiram a imprensa E logo em seguida, tivemos também a Comic Con, que apesar de ser uma feira voltada para quadrinhos, filmes e séries, também é responsável por mais novidades sobre jogos.
+
+Assim, o intuito desta matéria não é fazer um resumão de tudo o que aconteceu, mas sim, destacar os jogos que mais chamaram a atenção, tanto por sua inovação, quanto por suas informações.
+
+Vamos a elas então!
+
+<hr>
+
+Apesar de ótimas novidades e também muitas informaçõe, o que realmente conseguiu me impressionar foi <b>Watchdogs</b>. Não que as apresentações de <b>Tomb Raider</b>, <b>FarCry 3</b>, entre outros, não tenham sido boas, mas acredito que este foi o jogo que mais trouxe inovação. A ideia de tudo no mundo estar conectado, e que todos nós somos apenas mais um perfil na rede foi uma das melhores ideias que estes eventos nos trouxeram. E o gameplay mostra muito seu potencial, dando ao jogador uma gama muito grade de possibilidades de finalizar seu objetivo.
+
+<[vid]208<[/vid]
+
+Outra ótima apresentação foi <b>Beyond: Two Souls</b>. O pessoal da Sony investe muito no quesito qualidade visual, fazendo com seus games sejam praticamente filmes interativos. Usando a mesma plataforma de <b>Heavy Rain</b>, um de seus grandes sucessos, <b>Beyond: Two Souls</b> promete trazer sentido a todas as escolhas feitas durante o desenrolar de seu enredo, onde as consequências de seus atos influenciam direto a história do jogo.
+
+<[vid]209<[/vid]
+
+Mas não pude deixar de notar a grande semelhança entre personagens presentes em outras séries, levando em consideração os vídeos do <b>Projeto Kara</b>, <b>Beyond: Two Souls</b> e <b>The Last of Us</b>, dando a impressão que a Sony não tem imaginação para criar seus personagens, o que claro, não tira a qualidade dos mesmos.
+
+<[vid]184<[/vid]
+
+Também tivemos o anúncio de <b>Injustice: Gods Among Us</b>, novidade que causou uma grande surpresa. Depois do fracasso de <b>Mortal Kombat vs Universo DC</b>, achei que seria bem difícil nascer um jogo de luta com os personagens da DC. 
+
+As lutas em múltiplos cenários foram reaproveitadas de seu antigo game, e ainda foram melhorados, fora que a qualidade gráfica do game impressiona muito. A proposta, como sempre, é muito boa, mas resta saber acertarão na medida. O que me faz acreditar neste sucesso é que a produtora do jogo é a mesma que desenvolveu <b>Mortal Kombat 9</b>, trazendo assim muito mais credibilidade.
+
+<[vid]201<[/vid]
+
+<hr>
+
+Outras informações também me deixaram bastante animado, como foi o caso de <b>Dead Space 3</b>. Para quem ainda não experimentou, não sabe o que está perdendo. Seu primeiro título foi muito bom, apostando na inovação, e seu segundo título, focou principalmente na ação frenética, onde os 2 jogos trouxeram uma ótima história, envolvente e emocionante. 
+
+Agora, seguindo a tendência do mercado, seu próximo título traz consigo um campanha cooperativa, e provavelmente um ótimo multiplayer. Os produtores do jogo comentaram que <b>Dead Space 3</b> será o jogo mais assustador da série, onde o modo cooperativo vem para não deixar os jogadores apavorados.
+
+A EA também não ficou para trás, trazendo seu novo <b>Medal of Honor: Warfighter</b>. Agora utilizando também a engine <b>Frostbite 2</b>, o game vem com a proposta de tentar trazer uma experiência diferente de <b>Battlefield 3</b>. Apesar do novo Battlefield ter oferecido uma campanha mais rica comparada a seus outros jogos, ainda sim deixou muito a desejar na história.
+
+Talvez seja a chance que a EA tem de criar algo que conquiste novos fãs. De qualquer forma o jogo traz consigo muitas semelhanças com seu rival <b>Modern Warfare</b>, onde a cena de arrombamento lembra muito os jogos da série. Não que isso seja ruim, pois pode ser uma estratégia da EA em converter mais jogadores, dando a eles o que a <b>Infinity Ward</b> não deu: Um novo jogo de guerra com uma engine completamente renovada, tirando a sensação de estar adquirindo uma DLC.
+
+<[vid]210<[/vid]
+
+Outro jogo que promete bastante para este ano é <b>Dishonored</b>, não por ser inovador, mas por apostar bastante em seu enredo. O game é uma mistura de <b>Bioshok</b> com elementos de furtividade e escalada, onde o personagem principal possui poderes paranormais que usará para cumprir com seus objetivos. O gameplay apresentado mostra que será possível completar sua missão de várias maneiras diferentes, dando uma gama muito grande de opções para o jogador.
+
+<[vid]211<[/vid]
+
+<hr>
+
+Apesar de ter muitas esperanças de receber maiores informações sobre <b>Fortnite</b>, a <b>Comic Con</b> não trouxe muita coisa concreta. O game pode ser uma ótima pedida para quem gosta de jogos que exigem estratégia, administração e construção. Sua proposta é algo do tipo <b>Minecraft</b>, com alguns incrementos, onde será possível destruir qualquer elemento do cenário, para adquirir peças e construir sua barricada. Mas ficamos apenas nisso. O que resta agora é esperar que os desenvolvedores liberem maiores informações sobre o game.
+
+<[vid]168<[/vid]
+
+E nossa musa dos games de aventura está de volta em <b>Tomb Raider</b>. <b>Lara Croft</b> está ganhando um novo jogo, com muito mais elementos de aventura. Trazendo um gameplay bem <b>sofrido</b>, nossa musa provavelmente passará por muitos <b>perrengues</b>. Os vídeos mostram que o jogo está bem trabalhado, apesar de muitos comentarem que é uma cópia de <b>Uncharted</b>.  Desde que <b>Tomb Raider</b> não seja mais um exclusivo, com certeza não me importo que seja uma cópia, basta trazer para os jogadores uma ótima experiência de jogo.
+
+Outro game que está tentando desfazer erros do passado é <b>FarCry 3</b>. Depois de um jogo com mapa aberto, mas sem ação, seu novo título aposta em uma aventura épica, com jogabilidade renovada. O jogo parece estar bastante frenético, trazendo a possibilidade de jogar cooperativo.
+
+<[vid]212<[/vid]
+
+<b>Call of Duty: Black Ops 2</b> também apareceu no evento, agora com uma proposta mais futurista. Quem não jogou seu primeiro título fica a dica: Joguem, pois a história é muito interessante. Apesar de não trazer novidades em relação a gráficos, não há como negar que a <b>Infinity Ward</b> é responsável pelas campanhas mais cinematográficas do mundo dos games. De qualquer forma, os produtores já avisaram que não vão trazer uma engine nova. Então fãs, esperem apenas por uma ótima história.
+
+<hr>
+
+Claro que as novidades não ficaram apenas por ai. O novo assessório da <b>Nintendo</b>, o <b>WiiU</b> foi criado para inovar, mais uma vez, como foi feito com o <b>Wii</b>. Mas parece que ele não conseguiu agregar muito valor ao seu produto. De todos os jogos que foram apresentados na feira, apenas um mostrou algo interessante. 
+
+<b>ZombiU</b> é uma proposta um pouco mais hardcore para o console da <b>Nintendo</b>, que até agora só trazia jogos casuais, e com a aplicação deste novo assessório, a experiência de jogo recebeu um aditivo bem interessante. Você usa o controle para se movimentar pelo cenário, e para verificar baús, mochilas e outros objetos fechados, você deve olhar para a tela do <b>WiiU</b>, e não para sua TV. Isso é bem legal, pois você tem que dar atenção a duas coisas em separado, uma vez que tem que ver o que está dentro do recipiente, e também se cuidar com a chegada de zumbis.
+
+<[vid]213<[/vid]
+
+<b>Transformers: Fall of Cybertron</b> também foi um título que me chamou bastante a atenção. Outros jogos da série não ganharam muito reconhecimento, mas parece que este vem com o intuito de mudar isso. Tendo sua mecânica de jogo dividida em classes, como segue tendência dos jogos atuais, além de uma campanha insitgante, seu multiplayer promete agradar a comunidade gamer com batalhas frenéticas.
+
+E para conquistar a atenção da comunidade, um trailer cinematográfico faz parte de um conjunto de informações feitas para deixar seu título em evidência.
+
+<[vid]214<[/vid]
+
+<b>Darksiders 2</b> apesar de ter sido anunciado a bastante tempo, não recebeu muitas informações relevantes nas conferências. Com um gameplay curto e algumas entrevistas, um Live Action vem para salvar trailers fracos, em relação ao seu antecessor.
+
+<hr>
+
+Os eventos também trouxeram aquilo que chamamos <b>mais do mesmo</b>!. Quando a franquia de um ótimo jogo chega ao seu fim, bate aquela saudade. E para curar esta solidão, muitas empresas costumam ressuscitar títulos que fizeram sucesso.
+
+Um destaque especial foi para <b>Halo 4</b>. Com certeza este foi um game que marcou uma geração, com um estilo inovador para sua época, sua história fez grande sucesso, garantindo assim uma legião de  fãs para sua franquia. Todo este sucesso fez com que várias continuações fossem criadas, onde seu último título foi Halo: Combat Evolved Anniversary.
+
+Agora, com uma campanha completamente nova, e gráficos de última geração, <b>Halo 4</b> será a chance que muitos jogadores não tiveram de conhecer este universo.
+
+Mas quando uma franquia deve assumir que acabou? Quando ela satura todo o seu conteúdo? Muitos podem discordar desta opinião, mas certos títulos alcançam seu pico e depois não conseguem mais apresentar nada de novo para seu usuário final, trazendo no fim apenas mais do mesmo. É o caso de <b>God of War 4</b> e <b>Gears of War 4</b>.
+
+Sem dúvidas, são ótimas franquias. Não tive a oportunidade de jogar <b>God of War</b> por não possuir um Playstation, mas nem por isso desconheço sua fama. Mas depois de 3 títulos, muito bem apresentados, acredito que a continuação da franquia vai trazer apenas mais do que já foi apresentado, sem maiores inovações.
+
+<b>Gears of War</b>, em sua trilogia, também foi um ótimo jogo, contendo uma história muito instigante. De qualquer forma a EA prometeu dar um fim em seu terceiro título. Apesar de bom, ele já não teve a mesma força de seu antecessor, apesar de trazer um modo multiplayer muito melhor. No fim, o game não teve um final tão épico quanto de seu primeiro jogo, e ainda por cima acaba trazendo um <b>THE ORIGINS</b>, muito cliché hoje em dia nos cinemas. Esperava que pelo menos a EA esperasse <b>esfriar o corpo</b> para lançar um novo título.
+
+Claro que esta notícia vai agradar muito os fãs da série. Só acho uma falta de imaginação ficar ressuscitando estes títulos enquanto o mercado está carente de inovações, como foram os lançamento, em sua época, destes 2 games de grande peso.
+
+<hr>
+
+Outro título que vai ganhar continuidade será <b>Crysis</b>, que na minha opinião pagou o maior papelão deste ano. Como diria um icônico personagem da TV, acredito com todas as minhas fichas, que o vazamento de <b>Crysis 3</b> foi <b>friamente calculado</b>. De  repente, um belo dia, vazou na loja da <b>Origin</b>, capa e valores, que até o momento não haviam especulado nada. O vazamento chegou a ser tão perfeito que fico me perguntando até onde a EA acha que somos idiotas a ponto de acreditar que um funcionário, sem querer, disponibilizou aquele conteúdo. Mas vamos deixar passar.
+
+Salvo isso o game parece estar muito interessante, contendo bastante ação e um cenário muito bonito. Tenho a esperança que seu próximo título não traga uma história tão enfadonha como foi em <b>Crysis 2</b>, que apesar bom, não trazia emoção ao jogar.
+
+E <b>Resident Evil 6</b>, conseguiu finalmente apagar a tragédia que foi <b>Operation: Rancon City</b>? A demo liberada na conferência trouxe opiniões divididas. É notável que a Capcon abandonou de vez a versão terror que foi originalmente seu título, mas partiu para inovações em sua jogabilidade que trazem prontos positivos. Uma destas inovações foi o fim do modo <b>Tanque</b>, que não permitia atirar e caminhar ao mesmo tempo, dando ao personagem muito mais fluidez.
+
+Mas uma grande reclamação de quem jogou foi sua câmera, que ao se aproximar demais do personagem acabou perdendo área útil de jogo. Alguns problemas gráficos também estragaram um pouco a experiência do game.
+
+Possivelmente não estará entre um dos melhores do ano, mas conseguirá apagar da memória os erros cometidos em <b>Operation: Rancon City</b>.
+
+E para finalizar, tivemos a volta de um game que marcou muita gente. Estou falando de <b>Need For Speed Most Wanted</b>. Para muitos, este foi um dos melhores títulos de corrida da série. Não sei se posso concordar com isso, mas assim como RE, é a chance da EA de apagar da memória o que foi <b>Need for Speed Run</b>, que não conseguiu agradar em nada os fãs.
+
+Bem, é isso! Muitos outros jogos e novidades não tiveram como ser comentadas aqui, pois afinal estamos resumindo o que aconteceu em 2 das maiores feiras de games do mundo. Mas acredito que muito do que foi falado terá o apoio de vocês. Algumas opiniões com certeza irão divergir das apresentadas, mas isso é ser individual, cada um com sua personalidade e opiniões próprias.
+
+E o que mais importa? É sem dúvidas que teremos ótimos títulos a nossa disposição muito em breve.
+
+
+Grande abraço da equipe GameIntro.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.novo_artigo_imagem_preview('pop-artigos-imagem-preview-29/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-artigos-edita-29-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="29" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_artigo(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro deste artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para este artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título deste artigo');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo deste artigo');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO ARTIGO</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="21/11/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td>
+          <select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>Giancarlo Pereira da Rosa</option>
+                    </select>
+		</td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Porque Zumbis fazem tanto sucesso?" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Você já notou como a temática zumbi consegue  se adaptar a qualquer ambiente, tanto no sentido figurado quanto no real?  Estamos falando do sucesso em livros, filmes, séries de TV, games, etc. Mas de  onde vem toda essa fama? Porque será que somos tão interessados neste assunto?  O que estas criaturas têm que nos intrigam a ponto de criarmos tantas obras  relacionadas?
+
+Para  isso, acho que é preciso entender um pouco de sua origem e quem sabe  conseguirmos criar algumas teorias.
+
+
+<h2>A  origem de tudo</h2>
+O zumbi é uma  criatura fictícia que apareceu nos livros e na cultura popular tipicamente como  um ser humano que foi trazido de volta dos mortos na forma de uma criatura  irracional. Estas criaturas tem origem em crenças vodu afro-caribenhas, que  contam histórias sobre trabalhadores controlados por um poderoso feiticeiro.  Segundo estas crenças, uma pessoa morta pode ser revivida por um sacerdote ou  feiticeiro, que permanece sob seu controle sem possuir vontade própria. 
+
+Mas a  popularização dos zumbis veio em 1968 com o filme "<strong>Night of the Living Dead </strong>" de <strong>George A. Romero </strong>. Na época o filme  custou 114 mil dólares para ser produzido e faturou mais de 12 milhões  domesticamente e 30 milhões internacionalmente. Apesar de não ter sido o  primeiro filme de zumbi e ter recebido fortes críticas por trazer conteúdo  explícito, "<strong>Night  of the Living Dead </strong>"  foi o progenitor de um subgênero de filmes de terror chamado "<strong>apocalipse zumbi </strong>", influenciando o  arquétipo moderno do zumbi na cultura popular.
+
+<[vid]238<[/vid]
+
+E desde  então muitas obras foram feitas baseados neste modelo criado por <strong>George A. Romero </strong>, não ficando apenas  nos filmes, mas também em livros, histórias em quadrinhos, séries de TV e  principalmente nos games, onde possuem um imenso sucesso. 
+
+
+<h2>O  inevitável domínio dos Zumbis</h2>
+Apocalipse  zumbi é um gênero possui tanta força que por onde passa, deixa sua marca, seja  na televisão, cinema ou nos jogos. Após anos dominando as telas de cinema,  inevitavelmente teríamos este domínio estendido para os jogos eletrônicos.
+
+É  incrível ver como esta temática consegue se adaptar a qualquer enredo criado,  quase como uma praga, ressuscitando jogos que por muitas vezes já estavam "<strong>mortos </strong>" para o mercado. Um  ótimo exemplo disso é <strong>DayZ</strong>, baseado em uma modificação para o <strong>Arma II </strong>, onde sua venda  estava em forte declínio. Após o lançamento da modificação, as vendas do jogo  subiram consideravelmente, pois todos queriam jogar este MOD, e para isso, era  necessário ter o jogo original instalado.
+
+<[vid]239<[/vid]
+
+<strong>DayZ </strong>é uma variação de um simulador de  guerra. Seu criador pegou a atmosfera original e aplicou nela a temática apocalíptica,  que foi um grande sucesso. Mas este não é o único jogo que realizou um "<strong>MIX </strong>". <strong>Call o Duty </strong>, já em vários  títulos, possui esta combinação, justamente com o intuito de estender a vida  útil do game.
+
+Claro  que não podemos nos esquecer de jogos que nasceram puramente desta temática. <strong>Left 4 Dead </strong> foi um game de grande  sucesso, desenvolvido pela <strong>Valve, </strong>onde seu objetivo era enfrentar a hordas quase  infinitas de infectados. <strong>Dead Island </strong>, com uma proposta mais "<strong>sobrevivencialista </strong>", colocava o jogador  em uma ilha paradisíaca também com o objetivo de se manter vivo.
+
+<[vid]240<[/vid]
+
+Mas o  que faz este tema ser tão relevante para muitas pessoas? Com sucesso quase  instantâneo onde passam, é tema de discussão em muitos sites, blogs e fóruns. E  tais discussões sempre levantam teorias sobre tal sucesso.
+
+
+<h2>Licença  poética para matar</h2>
+Alguns "<strong>filósofos </strong>" gostam de pensar que  a temática zumbi faz sucesso por causa do instinto natural do ser humano em ser  "<strong>agressivo </strong>", onde nossa própria  história prova isso. O zumbi nada mais é do que a descaracterização da pessoa  como ser humano, o transformando em uma criatura agressiva, sem direito a  pensamentos, dor, emoções, guiada por instintos básicos de alimentação, após  ser trazida da morte.
+
+Esta  descrição poderia tirar toda a culpa que uma pessoa teria ao assassinar outra,  uma vez que ela já não faz mais parte como ser. A alteração dos alicerces da  sociedade com a introdução destas criaturas iriam nos libertar da repressão  imposta por um infinidade de regras restritivas e punitivas, onde tomar para si  seria não só tolerado como necessário, simplificando nossa ideologia apenas a  sobrevivência.
+
+<[img]2217<[/img]
+
+O  cenário descrito acima, principalmente no que se refere a descaracterização da  pessoa como ser humano, serviria como um caminho alternativo para jogos  extremamente violentos, muito criticados hoje em dia, onde massacrar estas  criaturas possui uma aceitação muito maior do que atirar em outra pessoa, ou  animal, dentro de um jogo.
+
+Com uma  pressão muito menor da sociedade, os jogos de zumbi conseguem ser violentos, em  sua maioria, dando vazão para esta agressividade reprimida, acumulando grande  sucesso.
+
+
+<h2>Exercitando  o adormecido instinto de sobrevivência</h2> 
+Outra  teoria interessante seria o fato dos zumbis despertarem em nós um instinto de  sobrevivência a muito tempo adormecido, devido ao conforto da vida moderna.  Podemos usar como embasamento o fato de muitas pessoas hoje em dia participarem  de caçadas e pescarias para relembrar tempos em que sobreviver era uma questão  de contar com suas próprias habilidades.
+
+Geralmente  em um holocausto zumbi, o funcionamento da sociedade é brutalmente modificado,  colocando por terra todos os conceitos existentes, tendo como ótimo exemplo a  série "<strong>The  Walking Dead </strong>",  onde matar zumbis é justamente aquilo que deve ser evitado, uma vez que munição  é um item muito escasso, priorizando conflitos pessoais que o grupo enfrenta em  sua luta pela sobrevivência. Esta fórmula fez com que <strong>The Walking Dead </strong> virasse febre em  muitos países, caindo no gosto dos tele-espectadores.
+
+Com  isso, a onda de jogos de zumbi acabou aumentando significativamente,  alavancando a produção de novos títulos.
+
+O jogo <strong>DayZ </strong> é uma das provas de  que o sucesso dos zumbis pode vir sim do nosso instinto de sobrevivência. Sendo  uma produção <strong>Indie </strong>, o desenvolvedor,  contra todos os padrões impostos pelo mercado dos jogos, criou uma modificação  para o simulador de guerra <strong>Arma II </strong> focada justamente na questão da sobrevivência, dando  aos jogadores limitadas opções de armas, alimentos e água. Esta fórmula fez com  que os próprios jogadores completassem a atmosfera do game, criando algo muito  próximo do que é visto em "<strong>The Walking Dead </strong>", onde zumbis não são seu único problema, pois  outros jogadores, por estarem passando dificuldades, tendem a querer roubar  seus itens.
+
+<[vid]241<[/vid]
+
+A  questão da sobrevivência foi algo que ganhou uma relevância tão grande que  outros jogos em desenvolvimento também adotaram sua fórmula.
+
+
+<h2>O  alerta silencioso</h2>
+Pegando  carona no sucesso que os zumbis vem fazendo, muitas empresas e entidades não  governamentais acabaram criando kits de sobrevivência e treinamentos para  quando chegar a hora do holocausto.
+
+Muitos  acharam perda de tempo, outros um completo desperdício de energia, mas a verdade é que muitas pessoas se interessarem pelo kit e, de brincadeira ou  não, acabaram por adotá-lo. Sem saber, esta brincadeira fez com que  estas pessoas ficassem preparadas não só para este evento fictício, mas também  para eventos reais, como tempestades, enchentes e tsunamis.
+
+<[img]2218<[/img]
+
+A  expansão da quantidade de obras tratando sobre este assunto fez com que o  número de pessoas preparadas para esta hipotética ocorrência também  aumentasse. Entre os esforços incluídos nestas preparações estão a criação de  novas armas, distribuição de cartazes informando como sobreviver a este evento  e até mesmo reuniões de organizações não governamentais dedicadas a  administração de desastres, criando assim um movimento denominado "<strong>sobrevivencialismo </strong>".
+
+
+<h2>Os  grupos de sobrevivencialismo</h2> 
+O  sobrevivencialismo atua principalmente nos Estados Unidos e está ativamente se  preparando para possíveis rupturas, seja de ordem social, regional ou  internacional. Estas rupturas podem ser causadas por catástrofes naturais, pela  humanidade, emergências sanitárias, como epidemias, e eventos apocalípticos  inexplicáveis.
+
+Entre  os eventos inexplicáveis estão inclusos: invasões alienígenas, ira divina e é  claro, apocalipse zumbi. Os sobrevivencialistas recebem treinamento de autodefesa  e autossuficiência, aprendem a estocar água, comida e outros suprimentos.  Também aprendem a construir estruturas que ajudarão a sobreviver e a  desaparecer, ou seja, refúgios de sobrevivência ou abrigos subterrâneos.
+
+<[img]2219<[/img]
+
+O sobrevivencialismo,  para alguns países é visto como uma coisa muito séria, tanto que o governo da  Suíça, com seu sistema de milícia, é o mais preparado. Os Estados Unidos possuíam  um programa que teve início na década de 50, mas que foi interrompido nos anos  70. Este programa incluía abrigos oficiais e exercícios de duck and cover nas  escolas.
+
+
+<h2>O que concluímos?</h2>
+Saber  definir o que os torna famosos e tão difícil quando saber como geralmente  começa uma epidemia. E a onda dos zumbis já vem perdurando a algum tempo, onde  não há indicativos de que ela possa vir a perder força.
+
+Será  que similar ao que acontece nas histórias, passaremos por um longo período de  domínio destas criaturas, tendo a indústria do entretenimento eletrônico e a do  cinema explorando cada oportunidade até não sobrar nenhuma boa história, ou é  apenas uma modinha passageira, esperando apenas um novo vampiro adolescente que  brilha no sol tomar o seu lugar?
+
+Mas a  pergunta mais importante de todas: Realmente queremos que isso acabe, ou assim  está bom? Ótimas histórias, carnificina garantida nos games e muitas horas de  terror nos cinemas.
+
+Uma  coisa eu sei: Ainda espero um survivor ideal, e com a produção de jogos Indie e  novas ideias no mercado acredito que estamos mais perto daquilo que considero  um bom jogo de sobrevivência, como comentei em 
+<a href="http://gameintro.com.br/artigos_tela.php?id=27">A espera do survivor ideal</a>
+
+<strong style="color:#fff">E o que você acha? </strong>
+De tudo o que foi apresentado aqui, você possui alguma opinião que possa nos  ajudar a entender um pouco mais sobre este fenômeno? Então não deixe de  participar de nossa pesquisa <strong>Entendendo o fenômeno Zumbi </strong>.
+
+<strong style="color:#fff">Para  participar é bem simples:</strong>
+Basta você acessar o link abaixo e responder nossas perguntas. 
+<a href="http://gameintro.com.br/porque-zumbis-fazem-tanto-sucesso.php" title="Entendendo o fenômeno Zumbi" target="_blank">Entendendo o fenômeno Zumbi</a>
+
+Sua  participação é muito importante, pois é com ela que poderemos traçar um perfil  sobre este tema que é bastante emblemático. 
+
+O fim  pode estar próximo e será importante estarmos preparados. Desde já venho  treinando em mundos virtuais, jogando várias horas com meus amigos, discutindo  e estudando estratégias de sobrevivência. Brincadeira ou não, a diversão é  garantida.
+
+Um  grande abraço da equipe <strong>GameIntro.</strong>
+</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="32" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

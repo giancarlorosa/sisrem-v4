@@ -1,0 +1,225 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_artigo(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro deste artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para este artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título deste artigo');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo deste artigo');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO ARTIGO</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="17/04/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td>
+          <select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>Giancarlo Pereira da Rosa</option>
+                    </select>
+		</td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Especial Mortal Kombat" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Mortal Kombat é uma série criada por Ed Boon e John Tobias tendo seus primeiros jogos e atualizações desenvolvidas pela Midway Games e lançados inicialmente para as máquinas arcades. O game foi criado como uma resposta a Capcon que na época estava dominando os Arcades com seu jogo Street Fighter. Há algumas histórias de que MK foi criado em 1989 mas por causa de sua violência gratuíta e algumas polêmicas só pode ser levado para os arcades em 1991. Claro que foram exatamente estes motivos que impulsionaram sua fama histórica no mundo dos games.
+
+Seus primeiros títulos eram baseados em 2D e diferentemente de seus concorrentes não possuia personagens desenhados e sim digitalizados. 
+
+<[vid]52<[/vid]
+
+A facilidade em ser jogado contribuiu muito para atrair seu público, mas, o que mais chamava a atenção eram seus movimentos especiais e a grande quantidade de sangue e violência, que terminou assim de firmar este títulos entre os mais jogados.
+
+E foi graças a esta violência gratuita que ajudou na criação da ESRB (Entertainment Software Rating Board), organização que coloca a classificação etária indicada para jogos eletrônicos.
+
+Apesar de sua grande fama muitos criticavam a criação de seus personagens por apenas usar uma simples troca de paleta de cores onde com isso nasceram personagens famosos como 8 ninjas masculinos, 3 femininos e 3 cyberninjas.
+
+<[img]610<[/img]
+
+
+<b>SEGREDOS E CURIOSIDADES</b>
+Mortal Kombat possui muitos segredos e várias outras curiosidades em toda sua tragetória, mas algumas delas valem o destaque, como por exemplo, a origem do game. A série original seria baseado no artista Jean-Clade Van Damme que no fim das contas não deu muito certo.
+
+Mortal Kombat também ficou conhecido por ser um dos primeiros jogos de luta a trazer jogos secretos e Easter Eggs e alguns destes Easter Eggs foram causados por erros de programação. Talvez o mais famoso tenha sido o personagem Ermac. Ele estava presente na tela de Ranking e aparecia as vezes onde surgiram rumores que ele era um personagem secreto. Na verdade era um erro do sistema que misturava os ninjas causando um erro chamado Error Macro que o jogo abreviava de Ermac.
+
+Também surgiram Easter Eggs através de piadas internas da equipe como o "Toasty", que surgiu em Mortal Kombat 2. Quando os produtores venciam as lutas nos testes eles tinham costume de dizer Toasted (mais tarde Toasty) e isso acabou entrando no jogo com uma imagem de Dan Forden no canto da tela dizendo Toasty. Isso deu origem a outras piadas como em Mortal Kombat 4 onde os personagem davam gritos dizendo "That's nacho cheese!" e "I'm gonna throw you over there".
+
+<[vid]53<[/vid]
+
+
+<b>O RETORNO DE UMA GRANDE HISTÓRIA</b>
+No final das contas Mortal Kombat acabou perdendo muito de seu antigo prestígio frente a títulos tão bom quanto ele. E neste meio tempo, talvez o último título que foi bastante prestigiado pelos fãs foi Mortal Kombat Armagedon, onde na opinião de muitos é o melhor jogo da série, onde ele traz uma compilação de todos os outros games.
+
+Tentando trazer novidades e colocar seu nome na lista dos games mais jogados foi criado Mortal Kombat vs DC Universe onde por exigências da própria DC Comics teve seu nível de violência muito reduzido, pois ela não queria ver seus personagens com cabeças ou membros arrancados. Esta alteração causou muitas críticas, principalmente vinda de seus fãs.
+
+Então a Warner Bros lança sua 9ª versão da série com a proposta de trazer tudo aquilo que imortalizou o jogo como os comandos de simples excecução, jogabilidade totalmente 2D e trazendo de volta toda a violência que marcou uma época.
+
+O novo jogo será o primeiro M-rated (somente para adultos) da sétima geração de consoles. Também será o o primeiro título da série a trazer jogabilidade 2.5D, ou seja, jogabilidade 2D com gráficos 3D.
+
+Além de toda a brutalidade do game outra novidade muito interessante será a visão de raio X onde o lutador aplicará golpes que causam danos internos em seu oponente. Mas o mais interessante de tudo é que você poderá visualizar toda esta ação por uma visão de raio X onde são mostrados os ossos de seu oponente sendo esfacelados.
+
+<[vid]54<[/vid]
+
+E para tentar manter a vida útil do game várias outras novidades foram inseridas como uma barra de especiais onde terá 3 níveis, cada uma delas tornando seu movimento especial mais forte podendo assim revidar combos ou aplicando também o raio X.
+
+Os Fatalities voltaram com muito mais força, mantendo as clássicas sequências de botões para poder realizá-las. Também foi confirmado que cada personagem terá 2 fatalities diferentes.
+
+O sistema de combos foi reformulado quase terminando com os combos pré-programados, já que agora a missão de montar o combo é do jogador. Pode-se ligar quase todos os golpes tendo poucos golpes que não tem ligação ou combos já programados e alguns personagens podem usar armas durante eles. Além disso os combos podem ser ligados com o parceiro no modo Tag-Team, assim criando sequencias únicas com 2 personagens.
+
+Novos modos de jogo também foram inseridos, mantendo os clássicos Arcade e Versus Mode, mas adicionando Story Mode, Tag-Team, Challenge Tower e Online Mode.
+
+E para os jogadores do PS3 Kratos estará disponível como personagem jogável o que dividiu um pouco os fãs da série pois como explicar a aparição de um personagem do estilo de Kratos na série. Será que ele vai possuir uma história própria ou é apenas um bonus?
+
+<[vid]41<[/vid]
+
+
+A impressão que foi passada a nós é que Mortal Kombat vem para ficar. Totalmente reformulado, trazendo sua excência a algum tempo perdidada. Para aqueles que ainda não conhecem a série é a chance para conhecer, e para aqueles que são fãs ou que a tempos não jogam algum jogo da série fica uma ótima oportunidade para relembrar lutas memoráveis na frente da telinha.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="21" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

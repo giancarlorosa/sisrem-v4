@@ -1,0 +1,262 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="20/05/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Segunda edição do Dia do Jogo Justo" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Para que não lembra, ou até mesmo ainda não conhece, o Dia do Jogo Justo é um dia em que algumas lojas baixam o valor de alguns títulos a venda para um valor que seria o mesmo se removesse totalmente lucro que as empresas tem com ele, deixando mais justo o preço dos jogos em relação ao bolso do brasileiro, que ja sofre muito dia a dia com os altos impostos.
+
+<[img]744<[/img]
+
+A segunda estapa do do Dia do Jogo Justo vai acontecer nos dias 21, 22 e 23 de maio. O preço máximo dos jogos nestes dias não ultrapassará os R$ 99,90, onde este valor é o que é cobrado de impostos sobre cada um dos jogos.
+
+
+<b>Confira abaixo a lista de jogos disponíveis para estes dias:</b>
+Call of Duty Black Ops  (PS3 / Xbox 360)  R$99,90
+Castlevania Lords of Shadow  (PS3 / Xbox 360)  R$99,90
+Donkey Kong Country Returns  (Wii)  R$99,90
+Fallout New Vegas  (PS3 / X360)  R$99,90
+FlingSmash  (Wii)  R$99,90
+Golden Sun Dark Dawn  (DS)  R$99,90
+Marvel vs Capcom 3 Fate of Two Worlds  (PS3)  R$99,90
+Naruto Shippuden Ultimate Ninja Storm 2  (PS3 / X360)  R$99,90
+New Super Mario Bros  (Wii)  R$99,90
+Pro Evolution Soccer 2011  (PSP)  R$59,90
+Super Mario Galaxy 2  (Wii)  R$99,90
+The Legend of Zelda Spirit Tracks  (DS)  R$99,90
+Vanquish  (PS3 / X360)  R$99,90
+Wii Party  (Wii)  R$99,90
+
+Para aqueles que não sabem quais lojas estarão participando do Dia do Jogo Justo em sua cidade mas querem conferir de perto estes título, abaixo vai a lista das respectivas lojas por cidade:
+
+<STRONG>Alagoas
+</STRONG>- Maceió: <A target="_blank" href="http://www.estacaogames.net.br/">Estação Games</A>
+
+<STRONG>Bahia
+</STRONG>- Salvador: <A target="_blank" href="http://www.speedtechshop.com.br">Speed Tech</A> e <A target="_blank" href="http://www.uzgames.com.br">UZ Games</A>
+
+<STRONG>Ceara
+</STRONG>- Fortaleza: <A target="_blank" href="http://www.ovnigames.com.br">Ovni Games</A>
+
+<STRONG>Distrito Federal
+</STRONG>- Brasília: <A target="_blank" href="http://www.lojasupergames.com.br">Super Games</A>
+
+<STRONG>Maranhão
+</STRONG>- São Luís: <A target="_blank" href="http://www.quarupinforma.com">Quarup Games e Modelismo</A>
+
+<STRONG>Minas Gerais
+</STRONG>- Belo Horizonte: <A target="_blank" href="http://worldgamesbh.webs.com/">World Games</A> e <A target="_blank" href="http://www.eletrocell.com">Eletrocell (5 lojas)</A>
+
+<STRONG>Mato Grosso do Sul
+</STRONG>- Campo Grande: <A target="_blank" href="http://www.abraaogames.com.br">Abraão Games</A> e <A target="_blank" href="http://www.gamesquare.com.br">Game Square</A>
+
+<STRONG>Para
+</STRONG>- Belém: <A target="_blank" href="http://www.compgames.com.br">Comgames</A>
+
+<STRONG>Paraná
+</STRONG>- Londrina: <A target="_blank" href="http://www.megamamute.com.br">Microsens</A>
+- Curitiba: <A target="_blank" href="http://www.onlygames.com.br">Only Games (3 lojas)</A>
+
+<STRONG>Rio de Janeiro
+</STRONG>- Niterói: <A target="_blank" href="http://www.americanas.com.br/">Lojas Americanas</A>
+- Rio de Janeiro: <A target="_blank" href="http://www.gametechonline.com.br">Game Tech</A>, <A target="_blank" href="http://www.megalogame.com.br">Megalogame</A>, <A target="_blank" href="http://www.emocaovirtual.com.br">Emoção Virtual</A>, Netbox, <A target="_blank" href="http://www.uzgames.com.br">UZ Games</A> e <A target="_blank" href="http://www.americanas.com.br/">Lojas Americanas (5 lojas)</A>
+
+<STRONG>Rio Grande do Norte
+</STRONG>- Natal: <A target="_blank" href="http://www.magicgames.net.br">Magic Games</A>, <A target="_blank" href="http://www.miranda.com.br">Miranda</A> e <A target="_blank" href="http://www.ovnigames.com.br">Ovni Games
+  </A>
+
+<STRONG>Rio Grande do Sul
+</STRONG>- Porto Alegre: <A target="_blank" href="http://www.megamidia.net">Megamidia</A>, <A target="_blank" href="http://revolutiongames-poa.blogspot.com/">Revolution Store Games</A>, <A target="_blank" href="http://www.gamecenteronline.com.br">Game Center</A> e <A target="_blank" href="http://www.uzgames.com.br">UZ Games (2 lojas)</A>
+
+<STRONG>São Paulo
+</STRONG>- Americana: <A target="_blank" href="http://www.lojamastergames.com/">Master Games</A>
+  - Barueri (Alphaville): <A target="_blank" href="http://www.fourstore.com.br">Fourgames</A>, <A target="_blank" href="http://www.uzgames.com.br">UZ Games</A> e <A target="_blank" href="http://www.americanas.com.br/">Lojas Americanas</A>
+  - Campinas: <A target="_blank" href="http://www.bigboygames.com.br">Big Boy Games</A>
+  - Cotia: <A target="_blank" href="http://www.uzgames.com.br">UZ Games</A>
+  - Guaratingueta: <A target="_blank" href="http://www.americanas.com.br/">Lojas Americanas</A>
+  - Guarulhos: <A target="_blank" href="http://www.uzgames.com.br">UZ Games</A>
+  - Itaquaquecetuba: <A target="_blank" href="http://www.actiongame.com.br">Action Game</A>
+  - Itapeva: <A target="_blank" href="http://www.uzgames.com.br">UZ Games</A>
+  - Ribeirão Preto: <A target="_blank" href="http://www.bigshoprp.com.br">Big Shop</A>
+  - Santos: <A target="_blank" href="http://www.virtuagames.com.br">Virtual Games</A>
+  - São José dos Campos: <A target="_blank" href="http://www.uzgames.com.br">UZ Games</A>
+  - São Paulo (Capital): <A target="_blank" href="http://www.itechgames.com.br">Itech Games</A>, <A target="_blank" href="http://www.gamestore.com.br">Gamestore</A>, <A target="_blank" href="http://www.frontlinesvideogames.com.br">Frontlines Video Games</A>, Freeplay Games e Entretenimento, <A target="_blank" href="http://www.rocklaser.com.br">Rocklaser Games</A>, <A target="_blank" href="http://www.lojawwwgames.com.br/">WWW</A>, <A target="_blank" href="http://www.americanas.com.br/">Lojas Americanas (5 lojas)</A> e <A target="_blank" href="http://www.uzgames.com.br">UZ Games (16 lojas  Exceto unidade SP Marketing)</A>
+  - Sorocaba : <A target="_blank" href="http://www.worldgamessorocaba.com.br">World Games</A>, <A target="_blank" href="http://www.estacaoshop.com.br">Estação Shop</A> e <A target="_blank" href="http://www.uzgames.com.br">UZ Games</A>
+- Suzano: <A target="_blank" href="http://www.americanas.com.br/">Lojas Americanas</A>
+
+
+<STRONG>Vendas Online (para todo o Brasil)
+</STRONG><A target="_blank" href="http://www.walmart.com.br/">Wallmart</A>
+  <A target="_blank" href="http://games.pontofrio.com.br/">Ponto Frio</A>
+  <A target="_blank" href="http://www.megamamute.com.br">Megamamute</A>
+  <A target="_blank" href="http://www.datishop.com.br">Datishop</A>
+  <A target="_blank" href="http://www.estacaoshop.com.br">Estação Shop</A>
+  <A target="_blank" href="http://www.actiongame.com.br">Action Game</A>
+<A target="_blank" href="http://www.bigboygames.com.br">Big Boy Games</A>
+</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="36" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

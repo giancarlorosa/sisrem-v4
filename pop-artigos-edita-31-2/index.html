@@ -1,0 +1,213 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_artigo(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro deste artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para este artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título deste artigo');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo deste artigo');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO ARTIGO</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="15/10/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td>
+          <select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>Giancarlo Pereira da Rosa</option>
+                    </select>
+		</td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="A trágica morte do GAME OVER" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Dizem que sabemos que estamos ficando velho  quando começamos a nos lembrar com saudosismo do passado e falar a clássica  frase <strong>antigamente no meu tempo  não era assim! </strong>, claro que para  muitos isso é obvio, uma vez que hoje já não é mais como antigamente (nada  melhor do que uma boa dose de <strong>pleonasmo </strong>). De qualquer forma acredito que este  saudosismo vem me trazendo a algum tempo boas lembranças da época em que jogava  meu maravilhoso <strong>Super Nintendo </strong> que ganhei dos meus pais, depois de  trabalharem muito para conseguirem me proporcionar este entretenimento.
+
+Como a maioria dos gamers,  houveram dias em que troquei uma boa pelada (não entendam mal, quis dizer jogo  de futebol de várzea) por uma tarde de fases vencidas. Sou da época de jogos  como <strong>Nosferatu </strong>, <strong>Metal  Warriors </strong> e <strong>DoomTroopers </strong>,  possuíam um número de vidas bem escasso e <strong>Continues </strong>ainda mais  raros, onde explorar todo o cenário em busca deles era imprescindível. Naquele  tempo eu costumava iniciar o <strong>DoomTroopers </strong> no nível <strong>Brutal </strong>, com apenas <strong>1 vida </strong> e <strong>1 Continue </strong>, e conseguia terminá-lo com <strong>9 vidas </strong> e <strong>9 Continues </strong>. Lembro também que tanto <strong>Nosferatu </strong> quanto <strong>Metal Warriors </strong> não possuíam <strong>Continues </strong>,  onde morrer significava o fim tão temido, o <strong>GAME OVER </strong>.
+
+<[img]2102<[/img]
+
+Mas ninguém está livre da  evolução, e que bom que a vida é assim. Já nesta mesma época começaram a vir os  jogos com <strong>Saves </strong> e <strong>Passwords </strong>. Quem não se lembra do velho e bom <strong>Super Mário World </strong>, que para muitos é o melhor jogo da série, e sua antiga lenda  das mais de 100 fases que muitos comentam mas ninguém pode provar (sim, isso é  um desafio, e quem quiser provar pode nos encaminhar um email com o vídeo).  Também não posso deixar de fora o grandioso <strong>BlackThorne </strong>, ao qual  considero como o avô do <strong>Gears of  War </strong>, por mostrar ainda naquela  época, tiroteio com sistema de <strong>cover </strong>. Ele não possuia <strong>Saves </strong> em sua memória, mas tinha a possibilidade de inserir <strong>Password, </strong>que  garantia progressão para as fases conquistadas.
+
+<[img]2103<[/img]
+
+E com a vinda do <strong>Playstation 1 </strong> (sim, muitos nem devem mais se lembrar dele) o <strong>Memory Card </strong>acabou  ganhando uma ótima fama. Imagine só poder gravar as missões concluídas e  continuar a jogatina em outro dia, ou garantir que nada de ruim aconteça e o  faça voltar ao início.
+
+Desde então tem sido assim,  nunca mais ouvi falar do tão temido <strong>GAME  OVER </strong>. Esta palavra que assombrou  muitas gerações foi simplesmente substituída por um simples <strong>VOCÊ MORREU </strong>,  ou muitas vezes nem isso, trazendo o jogador de volta ao último <strong>Auto Save </strong>.
+
+<[img]2104<[/img]
+
+Na história da evolução muitas  coisas acabam desaparecendo para dar lugar a outras mais importantes, e por  este motivo acho que nunca mais o veremos em ação. Com a indústria dos jogos  nos inundando a cada dia com mais e mais novidades não há tempo para isso,  afinal quem vai querer reiniciar seu game após perder todos seus <strong>Continues </strong> tendo uma fila de outros jogos para serem finalizados batendo a porta.
+
+E também como foi comentado em  uma matéria anterior, <a href="http://gameintro.com.br/artigos_tela.php?id=30" title="Os jogos na era dos gamers  FROUXOS" target="_blank">Os jogos na era dos gamers  FROUXOS</a>,  a dificuldade de tais games pode fazer com que espante os jogadores, ameaçando  os lucros da indústria dos games.
+
+Mas será que isso não acaba  tirando toda a emoção de uma campanha? Sem o medo de ter que reiniciar todo o  game, muitos jogadores nem sabem o significado da frase <strong>VOCÊ MORREU </strong>,  atribuindo este evento como uma coisa normal, sem maiores problemas, afinal de  contas você pode continuar de onde parou. Costumo comparar jogos de video game  com <strong>Pocker </strong>. Jogar apostando feijões não traz emoção  alguma aos jogadores, pois sem nada a perder é fácil para qualquer um apostar  tudo o que tem. Para os games é a mesma coisa, um jogador pode se aventurar sem  medo algum, levando seu personagem a situações impossíveis e batalhas  irracionais, sempre na tentativa e erro, pois ele sabe que se morrer terá o  amparo do <strong>Save </strong> / <strong>Auto  Save </strong>, podendo continuar  exatamente de onde parou.
+
+<[img]2105<[/img]
+
+Claro que nem tudo está  perdido. Graças ao desenvolvimento <strong>Indie </strong>, muitos jogadores estão conseguindo se  expressar utilizando <strong>MODs </strong> e mostrar o que são jogos de verdade. Um  ótimo exemplo disso é <strong>DayZ </strong> onde morrer significa perder tudo. Na mesma  onda, <strong>WarZ </strong>faz com que seu personagem fique inacessível  por 24h (nada confirmado ainda), apesar de poder criar até 5 personagens em uma  mesma conta. <strong>DarkSouls </strong>também parece assustar seus jogadores com  tamanha dificuldade apresentada. 
+
+Ainda sim, não há mais o  assustador <strong>GAME OVER </strong>!
+
+<[img]2106<[/img]
+
+Tenho que admitir, não há mais  esperanças para ele. A evolução veio e acabou tirando o emprego de mais um.  Temos ótimas mecânicas de jogo, com sistemas revolucionários e histórias que  são dignas de receberem um Oscar. E no meio de tantas estrelas, ele, o <strong>GAME OVER, </strong>acabou  se tornando um vilão idoso que não consegue mais assustar ninguém, tendo que  pedir sua aposentadoria e assistir a garotada do "<strong>VOCÊ MORREU </strong>"  jogar por horas seguidas sem saber o valor do verdadeiro desafio.
+
+Por este motivo, não me resta  mais nada a fazer a não ser me despedir.
+Adeus<strong> GAME OVER </strong>,  você era demais.
+  
+<hr>
+  
+<h2>Nossa singela homenagem ao  saudoso GAME OVER</h2>
+
+<[vid]226<[/vid]</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="31" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

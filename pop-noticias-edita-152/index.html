@@ -1,0 +1,233 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="03/05/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Steam mais caro? Mais impostos? Como assim, Moacyr?" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Semana passada, tivemos um importante episódio da novela Jogo Justo. Vídeos, entrevistas e notícias inundaram a web. Não é preciso dizer que não foi nada bem recepsionado pela comunidade gamer. O site Baixakijogos criou uma matéria muito boa, que acaba resumindo tudo o que está acontecendo neste momento.
+
+Por este motivo gostaríamos que repassar esta matéria adiante para manter nossa comunidade sempre bem informada.
+
+Caso queiram conferir a matéria diretamente no site do Baixakijogos, deixamos o link em nossa fonte, no topo da matéria.
+
+<hr />
+
+No meio de tudo isso, uma carta aberta apareceu para relatar as intenções da ACIGAMES. Diante de tanta falácia, eu não poderia deixar de dar uma opinião sobre toda a polêmica levantada quanto ao mercado de jogos digitais.
+
+De início, Moacyr Alves Junior dava a impressão de que tinha a intenção de defender o consumidor e buscar preços baixos com a redução de impostos. Agora, ele se contradiz com um discurso de que é necessário gerar impostos e estabelecer uma regulamentação para o Steam aqui no Brasil. Afinal, a ideia é beneficiar o consumidor ou o governo?
+
+<b>O começo do problema</b>
+
+<[vid]182<[/vid]
+
+Só que aí eu fui nomeado pro governo. E adivinha qual a primeira coisa que eu vou fazer? Aqui, a minha primeira reunião vai ser sobre regulamentar a questão digital do mercado de jogos, disse Moacyr em entrevista ao programa Checkpoint. Ah, você quer vender no Brasil? Você tem que ter servidor aqui no Brasil, pra dar emprego pro teu, pro nosso pessoal aqui do Brasil, pra gerar imposto aqui no Brasil, continua o presidente da ACIGAMES.
+
+A declaração de Moacyr gerou revolta em muita gente, e não é para menos! Eu, como jogador e consumidor assíduo do Steam, fiquei indignado com as ideias propostas pelo paladino defensor dos jogadores. Porém, a decepção não foi tão grande, afinal, as duas edições do programa Jogo Justo não deram muito certo, portanto, eu não acreditava muito neste especialista.
+
+<[vid]183<[/vid]
+
+Se pararmos para pensar, é óbvio que ele faria algo desse tipo, pois a tal ACIGAMES lucra com seus associados, portanto, quanto mais os lojistas vendem, mais o Moacyr recebe. Agora, é impressionante a contradição dele, ainda mais que ele pretende lutar com um mercado que já coexiste e só traz benefícios para a indústria de jogos!
+
+<b>Afinal, Steam é ilegal?</b>
+Deixando a revolta de lado, vamos pensar quanto à ilegalidade dos serviços digitais. Em pesquisa rápida, encontrei uma publicação de 2009 do site Convergência Digital, na qual está explícito que a venda de softwares via download digital não é ilegal. Confira o trecho que esclarece quanto à isenção de impostos para vendas online:
+
+<i>A Secretaria da Receita Federal voltou a informar aos contribuintes (empresas do setor de software não identificadas pelo fisco) que, de acordo com a legislação em vigor, 'não há base legal para a incidência do Imposto de Importação, bem como da Cofins/Importação e do PIS/Importação - na aquisição de software de prateleira, se transferido ao adquirente por meio eletrônico (download)'.</i>
+
+Além disso, é preciso lembrar que todos os jogos adquiridos via Steam são taxados pelo IOF (Imposto Sobre Operações de Câmbio)  valor estipulado em 6,38% sobre o preço do produto. Para piorar a situação, o serviço americano conta sim com servidores brasileiros (algo que Moacyr só descobriu agora) e tem um SAC em português.
+
+É engraçado ver que um homem que se julga profissional do ramo tenha tão pouco conhecimento de causa. A compra de jogos no Steam está longe de ser algo ilegal, pois todos os produtos ofertados são negociados diretamente com desenvolvedoras e distribuidoras.
+
+<[img]1688<[/img]
+
+O pior de tudo é que o senhor Moacyr não percebe que uma possível alteração nesse setor resultaria no aumento de jogos piratas. Ou seja, todo o trabalho que o Steam desenvolveu no combate à ilegalidade seria jogado pelo ralo, isso sem contar com a enorme decepção que todos os gamers brasileiros teriam com as compras que efetuaram previamente através do serviço.
+
+<b>O pedido de desculpas tardio</b>
+Em uma postagem no Facebook, Moacyr tentou se retratar antes da publicação da tal carta aberta. Confira o que ele disse:
+
+<[img]1687<[/img]
+
+Como podemos ver, ele tenta voltar atrás dizendo que foi mal-interpretado. Além disso, deixa claro que não tem intenção alguma de taxar o Steam e não pretende fazer isso. Por fim, ele vem pedir desculpas, porque, de tão informado que é, relata que não sabia da presença de servidores do Steam no Brasil.
+
+O que é possível concluir disso? É óbvio que o Ministério da Cultura teve uma péssima atitude em escolher o Moacyr como conselheiro, afinal, ele não se posiciona em defesa do consumidor e tenta defender a indústria de lojistas querendo atacar outro ramo de grande interesse dos jogadores. Apesar de não lucrar nada com seu cargo de conselheiro, fica claro que ele quer mostrar serviço com suas ideias prematuras de gerar impostos.
+
+<b>Quando o lixo é jogado no ventilador...</b>
+Para finalizar, vale salientar que o Nuuvem, serviço brasileiro de venda de jogos digitais, não é mais um associado da ACIGAMES. Quando contatado pelo site PlayTV, Thiago Diniz, CEO da companhia, relatou que devemos evitar qualquer imposição de novos impostos, e no que depender da Nuuvem iremos tentar dialogar para que ninguém seja prejudicado com qualquer projeto que possa vir a surgir.
+
+<[img]1686<[/img]
+
+Enfim, está mais do que claro que os planos de Moacyr foram por água abaixo. E ao contrário do que ele disse, o PC vai durar muito sim! As empresas têm interesse no mercado digital brasileiro, mas ninguém vai entrar nessa onda de mais impostos e regulamentação para algo que já funciona muito bem!</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.nova_noticia_imagem_preview('pop-noticias-imagem-preview-152/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-noticias-edita-152-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="Baixakijogos" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.baixakijogos.com.br/noticias/23888-coluna-steam-mais-caro-mais-impostos-como-assim-moacyr" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="152" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

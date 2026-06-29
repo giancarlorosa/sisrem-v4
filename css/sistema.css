@@ -1,0 +1,301 @@
+body { /*estilo geral do corpo do site*/
+	margin:0;
+	padding:0;
+	background:#082033 url(../img/background.jpg) repeat-x center top;
+	font-family:Tahoma, Geneva, sans-serif;
+	font-size:12px;
+	color:#333;
+}
+
+#site { /*estilo do container que abriga todo o sistema*/
+	width:95%;
+}
+
+/* ######################################################################################################## */
+/* ############                                                                                ############ */
+/* ############   ESTILOS DOS ITENS DO CABEÇALHO                                               ############ */
+/* ############                                                                                ############ */
+/* ######################################################################################################## */
+
+	#cabecalho #usuario_logado { /*estilo do usuario logado*/
+		color:#A1BBD0;
+		background:#145589;
+		font-size:10px;
+		padding:0 4px;
+	}
+
+	/* ############################################################################################## */
+	/* ############   Opções do usuário logado                                           ############ */
+	/* ############################################################################################## */
+		
+		#cabecalho .menu_opcoes_usuario { /*estilo das opções do usuário logado. [TOPO À DIREITA]*/
+			color:#FFF;
+			font-size:10px;
+			padding-right:7px;
+		}
+		
+		#cabecalho .menu_opcoes_usuario a { /*estilo dos links [Ajuda e Meus dados]*/
+			text-decoration:underline;
+		}
+		
+		#cabecalho .menu_opcoes_usuario_logout { /*estilo do link Logout*/
+			color:#79AE18;
+			text-decoration:none;
+			font-size:10px;
+			font-weight:bold;
+		}
+		
+		#cabecalho .menu_opcoes_usuario_logout:hover { /*estilo do link Logout com mouse por cima*/
+			text-decoration:underline;
+		}
+		
+	/* ############################################################################################## */
+	/* ##################################################   fim da área de opções do usuário logado   */
+	
+									  /*   ###   ###   ###   ###   */
+	
+	/* ############################################################################################## */
+	/* ############   Menu principal do sistema                                          ############ */
+	/* ############################################################################################## */
+		
+		#cabecalho .menu { /*estilo dos menus de primeiro nível*/
+			margin-right:3px;
+		}
+		
+		#cabecalho .menu a { /*estilo dos links do menu*/
+			font-family:Arial, Helvetica, sans-serif;
+			font-size:11px;
+			font-weight:bold;
+			text-decoration:none;
+			color:#B5BDC2;
+			padding:0 8px;
+		}
+		
+		#cabecalho .menu img { /*esconde as imagens dos cantos*/
+			display:none;
+		}
+		
+		#cabecalho .menu_current { /*estilo do menu selecionado, ou atual*/
+			background:#FFF;
+			font-family:Arial, Helvetica, sans-serif;
+			font-size:11px;
+			font-weight:bold;
+			text-decoration:none;
+			color:#092E48;
+			margin-right:3px;
+		}
+		
+		#cabecalho .menu_current strong { /*apenas define padding para preenchimento*/
+			padding:0 5px;
+		}
+		
+	/* ############################################################################################## */
+	/* ####################################################################   fim do menu principal   */
+	
+									  /*   ###   ###   ###   ###   */
+	
+	/* ############################################################################################## */
+	/* ############   Menu secundário do sistema                                         ############ */
+	/* ############################################################################################## */
+	
+		#cabecalho #menu_02 ul { /*estilo do menu segundário*/
+			list-style:none;
+			padding:0;
+			margin:0;
+		}
+		
+		#cabecalho #menu_02 ul li { /*estilo dos itens do menu*/
+			float:left;
+		}
+		
+		#cabecalho #menu_02 ul li a { /*estilo dos links dos itens do menu*/
+			font-size:11px;
+			text-decoration:none;
+			color:#092E48;
+			display:block;
+			padding:7px;
+			margin:0 3px;
+		}
+		
+		#cabecalho #menu_02 ul li a:hover { /*estilo do link do item que tiver o mouse por cima*/
+			background:#B0BCC5;
+		}
+		
+		#cabecalho #menu_02 .current { /*estilo do menu ativo*/
+			background:#092E48;
+			font-size:11px;
+			color:#FFF;
+			display:block;
+			position:relative;
+			padding:7px;
+			margin:0 3px;
+		}
+		
+		#cabecalho #menu_02 .indicador { /*estilo do indicador do menu selecionado*/
+			background:url(../img/cabecalho/menu_03_indicador.jpg) no-repeat;
+			position:absolute;
+			bottom:-16px;
+			left:40%;
+			width:16px;
+			height:16px
+		}
+		
+	/* ############################################################################################## */
+	/* ###################################################################   fim do menu secundário   */
+	
+									  /*   ###   ###   ###   ###   */
+	
+	/* ############################################################################################## */
+	/* ############   Menu de último nível                                               ############ */
+	/* ############################################################################################## */
+		
+		#cabecalho #menu_03 { /*estilo do menu de último nível (estilo apenas para dar margem de topo)*/
+			margin-top:3px;
+		}
+		
+		#cabecalho #menu_03 ul { /*estilo do menu de último nível*/
+			list-style:none;
+			padding:0;
+			margin:0;
+		}
+		
+		#cabecalho #menu_03 ul li { /*estilo dos itens dos menu de último nível*/
+			float:left;
+		}
+		
+		#cabecalho #menu_03 ul li a { /*estilo dos links do menu de último nível*/
+			text-decoration:none;
+			display:block;
+			font-size:10px;
+			color:#FFF;
+			padding:3px;
+			margin:0 5px;
+		}
+		
+		#cabecalho #menu_03 ul li a:hover { /*estilo do menu quando o mouse esta por cima*/
+			background:#6B99B9;
+		}
+		
+		#cabecalho #menu_03 .current { /*estilo do menu selecionado*/
+			font-size:10px;
+			font-weight:bold;
+			display:block;
+			color:#092E48;
+			padding:3px;
+			margin:0 5px;
+		}
+		
+	/* ############################################################################################## */
+	/* ##############################################################   fim do menu de último nível   */
+	
+									  /*   ###   ###   ###   ###   */
+	
+	/* ############################################################################################## */
+	/* ############   Tracker                                                            ############ */
+	/* ############################################################################################## */
+	
+		#cabecalho #tracker { /*estilo do caminho do usuário (tracker)*/
+			font-family:Arial, Helvetica, sans-serif;
+			font-size:11px;
+			padding-left:10px;
+		}
+		
+		#cabecalho #tracker a { /*estilo dos links do tracker*/
+			text-decoration:none;
+			color:#082D47;
+			font-family:Arial, Helvetica, sans-serif;
+			font-size:11px;
+		}
+		
+		#cabecalho #tracker a:hover { /*estilo quando passa o mouse por cima do tracker*/
+			text-decoration:underline;
+		}
+		
+	/* ############################################################################################## */
+	/* ###########################################################################   fim do tracker   */
+
+
+
+/* ######################################################################################################## */
+/* ############                                                                                ############ */
+/* ############   ESTILOS DOS ITENS DO MIOLO                                                   ############ */
+/* ############                                                                                ############ */
+/* ######################################################################################################## */
+
+	/* ############################################################################################## */
+	/* ############   Listagem                                                           ############ */
+	/* ############################################################################################## */
+	
+		#miolo #titulo_listagem { /*estilo do título da listagem*/
+			font-family:Verdana, Geneva, sans-serif;
+			font-size:14px;
+			font-weight:bold;
+			color: #092E48;
+			position:relative;
+			margin-top:4px;
+			margin-left:3px;
+		}
+
+		#miolo #titulo_listagem_sombra { /*estilo da sombra do título da listagem*/
+			font-family:Verdana, Geneva, sans-serif;
+			font-size:14px;
+			font-weight:bold;
+			color:#fff;
+			left:-1px;
+			top:-1px;
+			position:absolute;
+		}
+		
+		#miolo #titulo_pagina { /*estilo do título da página, que fica acima da listagem*/
+			font-family:Verdana, Geneva, sans-serif;
+			font-size:15px;
+			font-weight:bold;
+			color:#092E48;
+			padding-bottom:5px;
+			padding-left:5px;
+		}
+	
+									  /*   ###   ###   ###   ###   */
+	
+	/* ############################################################################################## */
+	/* ############   EDIÇÃO POPUP                                               ############ */
+	/* ############################################################################################## */
+		
+		#subopts { /*estilo do menu de último nível (estilo apenas para dar margem de topo)*/
+			margin-top:3px;
+		}
+		
+		#subopts ul { /*estilo do menu de último nível*/
+			list-style:none;
+			padding:0;
+			margin:0;
+		}
+		
+		#subopts ul li { /*estilo dos itens dos menu de último nível*/
+			float:left;
+		}
+		
+		#subopts ul li a { /*estilo dos links do menu de último nível*/
+			text-decoration:none;
+			display:block;
+			font-size:10px;
+			color:#FFF;
+			padding:3px;
+			margin:0 5px;
+		}
+		
+		#subopts ul li a:hover { /*estilo do menu quando o mouse esta por cima*/
+			background:#6B99B9;
+		}
+		
+		#subopts .current { /*estilo do menu selecionado*/
+			font-size:10px;
+			font-weight:bold;
+			display:block;
+			color:#092E48;
+			padding:3px;
+			margin:0 5px;
+		}
+		
+	/* ############################################################################################## */
+	/* ##############################################################   fim do menu de último nível   */

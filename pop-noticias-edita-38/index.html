@@ -1,0 +1,214 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="21/05/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Zumbis também precisam de férias" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Dead Island já fez história no mundo dos games. Sim, o game ainda nem chegou a ser lançado e, sinceramente, até o momento, tínhamos poucas informações sobre sua jogabilidade em geral. Mas graças a um trailer espetacular, a obra da Techland  a mesma equipe por trás da série Call of Juarez  conseguiu conquistar não somente ao público gamer, mas também a todos que se interessam por um bom filme e, principalmente, por zumbis.
+
+Agora, chega a hora de conhecer um pouco mais sobre o apocalipse zumbi em perspectiva de primeira pessoa. Será que a obra final vai fazer jus ao excelente trailer que fez com que Dead Island ficasse famoso no mundo todo?
+
+<[vid]27<[/vid]
+
+<b>Ainda há esperança</b>
+Dead Island se passa numa espécie de paraíso tropical  que já não é mais tão paraíso assim. O belíssimo local acaba se transformando num verdadeiro pesadelo real, com pessoas em decomposição caminhando e se alimentando da carne de quem ainda tenta sobreviver.
+
+Durante sua aventura, o jogador terá de controlar diversos personagens diferentes. Uma delas é Xian Mei, uma das ex-empregadas de um dos gigantescos hotéis do local. Aparentemente, Mei é extremamente habilidosa com as lâminas, já que carrega uma espécie de espada para acabar com os zumbis. Além da ágil donzela, você terá acesso a outros três heróis durante o game: um fortão, um líder e um cara capaz de resolver qualquer parada.
+
+Sendo assim, não é um exagero comparar Dead Island com o ótimo Left 4 Dead, já que a proposta é bem parecida. Um dos diferenciais aqui é a interação com outras pessoas não infectadas, que podem ser encontradas em locais obscuros enquanto choram ou a céu aberto, lutando pela sobrevivência.
+
+<[img]748<[/img]
+Mas, tome cuidado, pois existem muitos humanos que já não são mais tão humanos assim. Estamos falando dos zumbis, é claro. Os mortos-vivos estão por toda parte em Dead Island e é necessário um pouco de estratégia e cautela para finalizar essas criaturas sem sair infectado.
+
+<b>Conservando energia</b>
+Basicamente, o combate do game gira em torno da preservação de estamina (resistência). O jogador pode atacar, saltar, correr e realizar outras ações para dar um fim em uma ou várias criaturas. Entretanto, tudo isso consome energia de sua barra de estamina  você deve sempre manter os olhos nela para não ficar cansado quando não deve. Caso as coisas compliquem e seu personagem esteja exausto, você pode enchê-la novamente ao caminhar lentamente. Só tome cuidado, pois sem estamina você não pode nem ao mesmo se defender dos oponentes.
+
+Uma boa tática para conservar energia é utilizar armas projéteis. O jogador tem a chance de lançar facas, machados e facões contra os zumbis, causando um ataque efetivo e que suga bem menos stamina do que as pancadas corporais. E o melhor: você pode retirar sua arma da cabeça dos cadáveres quando o trabalho estiver completo.
+
+<[img]749<[/img]
+
+Infelizmente, existem momentos que nem facas, machados e espadas podem te salvar. E é aqui que você terá de utilizar as habilidades especiais dos personagens. No caso de Mei, a personagem apresenta o fury, que aumenta sua adrenalina e deixa a heroína extremamente furiosa, tornando-a mais ágil e forte e sem causar maior impacto na resistência. Você ainda vê contornos vermelhos nos inimigos para que nenhum deles possa escapar. Mas faça um bom uso dessa habilidade, já que ela demora em recarregar.
+
+<b>Do jeito que os fãs gostam</b>
+Um dos fatos mais bacanas de Dead Island é a variedade de tipos de zumbis. O jogo apresenta desde os clássicos mortos-vivos lentos até as criaturas que correm mais rápido do que maratonistas. Há ainda aberrações que surpreendem e podem causar um belo estrago em qualquer coisa que cruze o caminho.
+
+E as missões? O título traz uma série de objetivos variados e alguns deles já se mostram bem criativos. Em um dos casos, o jogador deve ajudar um grupo de sobreviventes a parar o barulho causado por um sino da torre de uma igreja, que toca continuamente, chamando a atençã, chamando a atençcontinuamentecontinuamente e chaobreviventes a desligar seu caminho.orais. o de qualquer criatura que passe por perto. É claro que nem tudo será tão simples como deveria e você provavelmente vai encontrar zumbis ainda mais aterrorizantes em situações como essas  os famosos chefões.
+
+<[img]750<[/img]
+
+Dead Island tem tudo para ser um excelente jogo de ação com boas doses de Survival Horror. Mesmo sendo um FPS, o título da Techland consegue trazer vários elementos característicos dos games clássicos que envolvem zumbis, incluindo até mesmo os saudosos mortos-vivos que não são tão ágeis. Além disso, espere por escassez de recursos e muita brutalidade na tela. O paraíso dos mortos chega ao Xbox 360, PlayStation 3 e PC no final deste ano.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.nova_noticia_imagem_preview('pop-noticias-imagem-preview-38/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-noticias-edita-38-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="Baixakijogos" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.baixakijogos.com.br/pc/dead-island/previas/9414" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="38" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

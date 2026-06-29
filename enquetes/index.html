@@ -1,0 +1,362 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>GameIntro Administração (DESENVOLVIMENTO)</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table border="0" align="center" cellpadding="0" cellspacing="0" id="site">
+  <tr>
+    <td><table id="cabecalho" width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="50%" height="30" valign="bottom"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td width="5"><img src="../img/cabecalho/usuario_logado_esq.jpg" width="5" height="20" /></td>
+                    <td id="usuario_logado">logado como <strong>Giancarlo Pereira da Rosa</strong></td>
+                    <td width="5"><img src="../img/cabecalho/usuario_logado_dir.jpg" width="5" height="20" /></td>
+                  </tr>
+                </table></td>
+                <td align="right"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td><a href="#" class="menu_opcoes_usuario">Ajuda</a></td>
+                    <td class="menu_opcoes_usuario">|</td>
+                    <td><a href="#" class="menu_opcoes_usuario">Meus dados</a></td>
+                    <td class="menu_opcoes_usuario">|</td>
+                    <td><a href="../pop-usuarios/index.html" rel="prettyPhoto" class="menu_opcoes_usuario">Usu&aacute;rios</a></td>
+                    <td class="menu_opcoes_usuario">|</td>
+                    <td><a href="#" class="menu_opcoes_usuario_logout">Logout</a></td>
+                  </tr>
+                </table></td>
+              </tr>
+            </table></td>
+          </tr>
+          <tr>
+            <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="250" height="80"><img src="../img/cabecalho/sistema_logo.jpg" width="203" height="80" /></td>
+                <td align="right" valign="bottom"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td><table class="menu_current" width="0%" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="5" height="25" valign="top"><img src="../img/cabecalho/menu_canto_esq.jpg" width="5" height="5" /></td>
+                        <td><strong>SITE</strong></td>
+                        <td width="5" height="25" valign="top"><img src="../img/cabecalho/menu_canto_dir.jpg" width="5" height="5" /></td>
+                        </tr>
+                    </table></td>
+                    <td width="30">&nbsp;</td>
+                  </tr>
+                </table></td>
+              </tr>
+            </table></td>
+          </tr>
+          <tr>
+            <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="9" valign="top" bgcolor="#FFFFFF"><img src="../img/cabecalho/area_trabalho_sup_esq.jpg" width="9" height="9" /></td>
+                <td bgcolor="#FFFFFF"><img src="../img/cabecalho/area_trabalho_sup_center.jpg" width="9" height="9" /></td>
+                <td width="9" valign="top" bgcolor="#FFFFFF"><img src="../img/cabecalho/area_trabalho_sup_dir.jpg" width="9" height="9" /></td>
+              </tr>
+              <tr>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+                <td bgcolor="#FFFFFF"><table width="100%" border="0" cellspacing="0" cellpadding="0" id="menu_02">
+                  <tr>
+                    <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+                    <td align="right" background="../img/cabecalho/menu_02_bg.jpg">
+                      
+                      <ul>
+                        
+                        <li><a href="../index.html">Games</a></li>                        <li><a href="../capas/index.html">Capas</a></li>						<li><a href="../noticias/index.html">Notícias</a></li>                        <li><a href="../artigos/index.html">Artigos</a></li>                        <li class="current"><div class="indicador"></div>Enquetes</li>                        
+                        </ul>
+                      
+                      </td>
+                    <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+                    </tr>
+                  </table></td>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+              </tr>
+                                          <tr>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+                <td bgcolor="#FFFFFF"><table width="100%" border="0" cellspacing="0" cellpadding="0" id="menu_03">
+                  <tr>
+                    <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+                    <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+                      <li class="current">Listagem de enquetes</li>                      <li><a href="javascript:nova_pergunta('pop-enquetes-perguntas/index.html')">Listagem de Perguntas</a></li>                      <li></li>
+                    </ul></td>
+                    <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+                  </tr>
+                </table></td>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+              </tr>
+                            <tr>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+                <td bgcolor="#FFFFFF">&nbsp;</td>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+              </tr>
+              <tr>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+                <td bgcolor="#FFFFFF" id="tracker"><a href="#">T&iacute;tulos</a> &raquo; <strong>
+                                </strong></td>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+              </tr>
+              <tr>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+                <td height="40" bgcolor="#FFFFFF">&nbsp;</td>
+                <td valign="top" bgcolor="#FFFFFF">&nbsp;</td>
+              </tr>
+            </table></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table id="miolo" width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td bgcolor="#FFFFFF"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td>&nbsp;</td>
+            <td>
+            
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td id="titulo_pagina">Enquetes</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="10"><img src="../img/miolo/listagem/titulo_esq.jpg" width="10" height="36" /></td>
+            <td background="../img/miolo/listagem/titulo_bg.jpg"><div id="titulo_listagem">
+              <div id="titulo_listagem_sombra">Listagem de Enquetes</div>
+              Listagem de Enquetes</div></td>
+            <td width="10"><img src="../img/miolo/listagem/titulo_dir.jpg" width="10" height="36" /></td>
+          </tr>
+        </table></td>
+      </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <form name="list_titulo" id="list_titulo" data-sgen="inert" action="#" onsubmit="return false;">
+          <tr>
+            <td width="2" background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+            <td height="26" background="../img/miolo/listagem/botoes_up_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="5">&nbsp;</td>
+                <td><a href="javascript:nova_enquete('pop-enquetes-edita/index.html')"><img src="../img/miolo/listagem/bt_inserir_novo.jpg" width="91" height="26" border="0" /></a></td>
+                <td><img src="../img/miolo/listagem/botoes_div.jpg" width="6" height="26" /></td>
+                <td><input type="image" src="../img/miolo/listagem/bt_deletar_selecionados.jpg" width="130" height="26" /></td>
+                <td><img src="../img/miolo/listagem/botoes_div.jpg" width="6" height="26" /></td>
+              </tr>
+            </table></td>
+            <td width="2" background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+          </tr>
+          <tr>
+            <td background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+            <td style="background:url(../img/miolo/listagem/listagem_cab_bg.jpg) repeat-x top center;"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="50" align="center" style="background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><label>
+                  <input type="checkbox" name="check_pai" id="check_pai" onclick="checkall(this.id,this.form.id)"  />
+                </label></td>
+                <td height="24" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>Pergunta da Enquete</strong></td>
+                <td width="100" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>Data</strong></td>
+                <td width="100" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>Respostas</strong></td>
+                <td width="80" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>Votos</strong></td>
+                <td width="100" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>Coment&aacute;rios</strong></td>
+                <td width="100" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><strong>Status</strong></td>
+                <td width="130" style="padding-left:8px"><strong>A&ccedil;&otilde;es</strong></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="17" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Quantos jogos você possui que ainda não conseguiu jogar?</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">18/03/2013</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">5 respostas</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">16 votos</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span></td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:nova_enquete('pop-enquetes-edita-17/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir esta enquete do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="16" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Estamos realmente na era do gamers FROUXOS?</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">17/09/2012</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">3 respostas</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">5 votos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span></td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:nova_enquete('pop-enquetes-edita-16/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir esta enquete do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="15" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Qual destes jogos foi a melhor surpresa?</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">28/07/2012</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">8 respostas</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">2 votos</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span></td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:nova_enquete('pop-enquetes-edita-15/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir esta enquete do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="14" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Qual sua opinião sobre a teorias levantadas referentes ao final de Mass Effect 3?</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">23/05/2012</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">5 respostas</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">2 votos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span></td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:nova_enquete('pop-enquetes-edita-14/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir esta enquete do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="13" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Que estilo de survivor um game de zumbi deveria se basear?</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">15/03/2012</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">5 respostas</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">0 votos</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span></td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:nova_enquete('pop-enquetes-edita-13/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir esta enquete do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="12" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Quantos jogos da série Battlefield você já jogou?</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">27/09/2011</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">6 respostas</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">14 votos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span></td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:nova_enquete('pop-enquetes-edita-12/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir esta enquete do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="11" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Qual destes 2 títulos você pretende comprar?</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">14/07/2011</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">4 respostas</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">7 votos</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span></td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:nova_enquete('pop-enquetes-edita-11/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir esta enquete do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#E3E3E3 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="10" class="itemlist" /></td>
+                <td height="30" bgcolor="#EEEEEE" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Qual sua opinião sobre o game Brink?</td>
+                <td style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">21/05/2011</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">6 respostas</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">4 votos</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px;background:#F4F4F4 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span></td>
+                <td bgcolor="#F7F7F7" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:nova_enquete('pop-enquetes-edita-10/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir esta enquete do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                            <tr>
+                <td align="center" style="background:#F3F3F3 url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><input type="checkbox" name="ITEM[]" id="ITEM[]" value="9" class="itemlist" /></td>
+                <td height="30" style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">Qual sua primeira impressão sobre nosso projeto?</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">28/03/2011</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">4 respostas</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">18 votos</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right">13 coments</td>
+                <td style="padding-left:8px;background:url(../img/miolo/listagem/listagem_div.jpg) repeat-y center right"><span style="display:block; padding:2px 4px; color:#FFF; background:#090; width:78px">publicado</span></td>
+                <td style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding-right:10px"><a href="javascript:nova_enquete('pop-enquetes-edita-9/index.html')"><img src="../img/miolo/listagem/bt_editar.gif" width="46" height="15" border="0" /></a></td>
+                    <td><a href="#" onclick="return confirm('Deseja excluir esta enquete do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                    </tr>
+                </table></td>
+              </tr>
+                          </table></td>
+            <td background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+          </tr>
+          </form>
+        </table></td>
+      </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="10"><img src="../img/miolo/listagem/paginacao_esq.jpg" width="10" height="36" /></td>
+            <td background="../img/miolo/listagem/paginacao_bg.jpg">&nbsp;</td>
+            <td width="10"><img src="../img/miolo/listagem/paginacao_dir.jpg" width="10" height="36" /></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+            </td>
+            <td>&nbsp;</td>
+          </tr>
+          <tr>
+            <td width="9"><img src="../img/miolo/miolo_canto_inf_esq.jpg" width="9" height="9" /></td>
+            <td><img src="../img/cabecalho/area_trabalho_sup_center.jpg" width="9" height="9" /></td>
+            <td width="9"><img src="../img/miolo/miolo_canto_inf_dir.jpg" width="9" height="9" /></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table id="base" width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td>&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+</body>
+</html>

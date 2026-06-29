@@ -1,0 +1,209 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="19/09/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Um novo conceito de liberdade de jogo" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">A Arkane Studios, companhia baseada na cidade francesa de Lyon, não tem um histórico extenso de criação de jogos. Ainda assim, seus dois games lançamentos anteriores (Dark Messiah of Might and Magic e Arx Fatalis) compartilham vários trejeitos com Dishonored, sendo o principal a liberdade oferecida ao jogador.
+
+Uma prova disso é que, durante a PAX, a companhia levou a mesma demonstração oferecida que esteve presente na gamescom (a missão da Lady Boyle). Enquanto cada veículo teve uma hora para testar o jogo, ainda assim novas informações vieram a tona (inclusive para os próprios desenvolvedores).
+
+<[vid]222<[/vid]
+
+Em Dishonored, os jogadores assumem o controle de Corvo, um assassino que foi preso após a imperatriz para a qual ele trabalhava como guarda-costas foi assassinada. Uma vez livre, ele usará todos os seus poderes sobrenaturais (como invocar ratos e possuir seres vivos) na busca pelo verdadeiro autor do crime: Lord Ragent.
+
+Pois a missão da demonstração que esteve presente na PAX, o jogador encontra-se no meio do caminho dessa vingança. A Lady Boyle que empresta seu nome à missão é nada menos que a amante de Lord Ragent, e, por conta disso, o alvo de Corvo no episódio.
+
+
+<h2>Um objetivo, liberdade total</h2>
+Durante a PAX, os jornalistas que testaram Dishonored tiveram uma hora para testar o jogo no evento e tentar enfrentar Lady Boyle. O mais interessante de juntar o relato de vários deles é notar como uma única missão já demonstra o potencial de variação do título.
+
+<[img]2059<[/img]
+
+De acordo com Bob Mackey, do site 1UP, o game é bem sucedido em apresentar todas as ferramentas que o personagem tem a sua disposição para conquistar seus objetivos. Como jogador irá utilizar isso para completar a missão, contudo, é algo bastante diferente.
+
+No caso, Corvo precisa se infiltrar durante uma festa aristocrática na qual Lady Byron estará presente. Além do desafio de encontrar Lady Byron (há três irmãs que compartilham o mesmo sobrenome e é necessário descobrir qual delas é o alvo), é preciso tomar cuidado com a forma como será executada a missão.
+
+<[img]2057<[/img]
+
+Mackey, por exemplo, cita o fato de o segundo andar não estar disponível para os convidados. Desse modo, qualquer tentativa de entrar no local será combatida violentamente pelos guardas. Além disso, diferentemente de outros jogos, a memória dos NPCs não se apaga com o tempo. Por conta disso, se um guarda o vir tentando se esgueirar para uma área proibida, pode apostar que ele continuará suspeitando de você durante o restante do evento.
+
+
+<h2>Usando a criatividade para superar dificuldades</h2>
+Se o jogo oferece bastante liberdade para o jogador, assim como alguns poderes bastante bacanas (como as habilidades de parar o tempo por alguns segundos e de possuir animais), o game não ameniza seu o nível de desafio.
+
+A dificuldade criada aqui, no entanto, não é realizada com inimigos apelativos.  No caso, a é a mudança de alguns sistemas que já estão se tornando bastante familiares aos jogadores que aumenta o desafio. Além dos guardas e outros personagens lembrarem-se de suas ações, cada missão contará com um número limitado de poções de vida. Caso elas tenham acabado e você não consiga terminar a fase, a saída provavelmente será reiniciá-la.
+
+<[img]2058<[/img]
+
+Para superar isso, os jogadores precisarão usar toda a criatividade. Em entrevista ao site VG24/7, o produtor executivo do game, Julien Roby, demonstrou um exemplo criado por um dos funcionários da Arkane que estavam testando o jogo.
+
+Para eliminar um grupo de guardas, o funcionário invocou alguns ratos, grudou uma granada em um deles e depois o possuiu para levá-lo para perto dos adversários (saindo de dentro dele antes da explosão acontecer). Essa bomba remota não estava inclusa nos planos iniciais dos desenvolvedores, mas é uma forma válida de manipular as ferramentas criadas por estes a seu favor.
+
+Todos os desafios e possibilidades de Dishonored serão revelados para o grande público a partir do dia 9 de outubro, quando o game será lançado pela Bethesda para PC, PlayStation 3 e Xbox 360.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="Baixakijogos" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.baixakijogos.com.br/ps3/dishonored/previas/10048" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="177" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

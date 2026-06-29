@@ -1,0 +1,340 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_artigo(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro deste artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para este artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título deste artigo');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo deste artigo');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO ARTIGO</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="26/09/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td>
+          <select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>Giancarlo Pereira da Rosa</option>
+                    </select>
+		</td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Retrospectiva Battlefield: O Antes, o agora e o depois" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Em 2011 fomos privilegiados com uma das batalhas mais importantes do ramo do entretenimento eletrônico. Battlefield 3 contra Modern Warfare 3. Sem sombra de dúvida 2 títulos marcantes para qualquer gamer. Até mesmo para a data de lançamento dos 2 títulos houve uma disputa. E por alguns dias de diferença Battlefield 3 sai na vantagem, tanto se tratando na versão beta quanto no lançamento final. Então aproveitando esta data tão especial decidimos preparar para você uma pequena retrospectiva de todos estes anos de Battlefield. Afinal de contas não foi do dia para a noite que este título se tornou tão popular.
+
+<[img]1252<[/img]
+
+<b>BATTLEFIELD 1942</b>
+A série de jogos Battlefield surgiu em 2002, com o lançamento do primeiro jogo da série, Battlefield 1942, que usava como cenário a Segunda Guerra Mundial. Este jogo foi muito inovador para a época, pois além de apresentar gráficos extraodinários, no mesmo jogo se podia lutar na infantaria, entrar e batalhar em tanques, aviões e até barcos, sem contar os inúmeros módulos de combate criados no jogo, como metralhadoras espalhadas pelo mapa e lançadores de mísseis de porta-aviões, coisas que na época eram inimagináveis para apenas um jogo de computador.
+
+O sucesso do jogo foi tanto que teve duas expansões. Battlefield 1942: The Road To Rome, tendo como cenário a Itália, na parte final da Segunda Guerra Mundial, onde foram inclusos alguns novos mapas e exercitos e Battlefield 1942: The Secret Weapons of WWII que recriou um vasto arsenal de armas, aviões, misseis e veículos no jogo, baseado em criações ultra secretas desenvolvidas pelos Aliados e pelo Eixo durante a guerra, que incluem desde mísseis que você pode direcionar à jet packs (sim, os famosos jet packs de hidrogênio, para voar por um curto período de tempo) e caças supersônicos.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1259<[/img]
+
+<b>BATTLEFIELD VIETNAM</b>
+Utilizando a mesma engine que o Battlefield 1942, a EA Games, novamente em parceria com a Digital Illusions, lança em 2004 um novo jogo da série Battlefield, Battlefield Vietnam. Contando com novas armas, exércitos, veículos e agora caças e helicópteros, Battlefield Vietnam faz sua fama, mas não tão grande como a de seu antecessor. O jogo, como o próprio nome diz, será focado na guerra do Vietnam (1958 - 1975) contendo diversos mapas que recriam com originalidade a geografia e clima do Vietnam. Todos as missões (ou mapas) são baseados em passagens reais da guerra.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1263<[/img]
+
+<b>BATTLEFIELD 2</b>
+Com uma nova e mais revolucionária engine de jogo, outra vez na parceria EA Games/Digital Illusions, é lançado em 2005 o jogo do ano, Battlefield 2. Com três exércitos disponíveis: EUA, MEC (oriente médio) e China, o novo jogo implanta uma infinidade de novidades, como jogo on-line ranqueado, com patentes, medalhas, faixas e armas disponíveis para serem ganhas à medida que você avança no multiplayer. O jogo envolve também novos tanques de guerra anfíbios, helicópteros, caças, veículos de transporte, barcos módulos, mísseis teleguiados, novos mapas urbanos e de território aberto localizados na china e do oriente médio.
+
+Alem disso, os kits foram reformulados, agora incluem as forças especiais, que são especializadas em atacar discretamente e sabotagem (armados com metralhadoras leves e precisas, explosivos C4 e pistolas silenciadas), kit de assalto, para os que gostam mais de batalhas (armados com metralhadores equipadas com lanças granadas e granadas de fumaça), médicos, que podem recuperar a saúde dos parceiros de time e agora "ressuscitar" com um desfibrilador os jogadores desmaiados, ou seja, que não sofreram dano suficiente para morrer, também estão disponíveis os engenheiros, que podem plantar minas e reparar veículos danificados, o kit de suporte, que supri os parceiros com munição (são os mais lerdos por portarem pesadas metralhadoras de 200 balas, mas em compensação são os mais resistentes a tiros e danos) e por fim o kit antitanque.
+
+<[img]1264<[/img]
+
+No mesmo ano de 2005, foi lançada a expansão Battlefield 2: Special Forces. O jogo é focado em ataques silenciosos e ações furtivas. Traz 6 exércitos com armamentos e objetivos distintos: os Seal da Marinha (Navy Seals) dos Estados Unidos, os ingleses da SAS (Special Air Services), os russos da Spetznaz, os árabes representados pelo MEC, os Insurgents (também árabes) e os Rebels, representando os rebeldes chechênios. Além dos exércitos o jogo trás inúmeras novas armas, veículos e mapas, tais como visão noturna, granada de efeito moral, um gancho para subir em paredes e quadriciclos.
+
+Em 2006 foi colocada a venda o "booster pack" Battlefield 2: Euro Force, que inclui no jogo o exército europeu (EU), que luta ao lado dos EUA contra os Chineses e os Árabes. Esta expansão só pode ser comprada baixando diretamente do site do Battlefield. Nela estão incluidos três novos mapas, novas armas e novos veículos.
+
+No mesmo ano, foi lançado um novo "booster pack", Battlefield 2: Armored Fury, que assim como o Euro Forces, também só poderá ser baixado do site do Battlefield. A expansão possui batalhas dentro do próprio Estados Unidos. Sendo invadidos pelo MEC e as forças Chinesas, esse "boost pack" possui 3 mapas novos (Operation Midninght Sun, Operation Harvest e Operation Road Rage) e 8 novos veículos.
+
+Lançado em 2005, Battlefield 2: Modern Combat, foi o segundo jogo da série para plataformas sem ser computador, Modern Combat, foi lançado unicamente para video games. Primeiramente para os video-games da 6ª geração (Playstation 2 e X-Box), e para o console de 7ª geração (X-Box 360). O cenário é praticamente o mesmo que o do Battlefield 2, porém com algumas pequenas modificações na parte gráfica.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1266<[/img]
+
+<b>BATTLEFIELD 2142</b>
+Anunciado em 2006, Battlefield 2142 foi lançado em 10 de Outubro de 2006. O jogo é, assim como o Battlefield Vietnam, um "remake" de seu antecessor, ou seja, usa a mesma engine de jogo que o Battlefield 2. O jogo retrata uma guerra no futuro, mais precisamente em 2142, onde o mundo estará devastado, e recursos naturais serão primordiais para todos. Nesse cenário caótico, um novo tipo de jogo foi adicionado, o "modo titan", que ao contrario do famoso "modo conquest", não é necessário dominar bandeiras, e sim destruir a nave-mãe adversária. Alem dessa novidade, o jogo conta com inúmeros veículos novos, novos kits, novas armas e muitos mapas.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1270<[/img]
+
+<b>BATTLEFIELD HEROES</b>
+Battlefield Heroes é mais novo jogo da EA e DICE. Ele é o primeiro jogo da série a levar um gráfico puxado para o "cartoon", e completamente grátis. A DICE resolveu publicar um jogo que leve os usuários da plataforma "PC" (Computador), ao extremo, trazendo mais e mais fans. Battlefield Heroes traz aos jogadores diversão, boa jogabilidade e principalmente muitos risos. Você poderá escolher a roupa e o estilo de seu personagem. Com certeza este jogo traz muita diversão!
+
+<hr style="border:solid 1px #666666">
+
+<[img]1273<[/img]
+
+<b>BATTLEFIELD: BAD COMPANY</b>
+A história conta uma guerra num cenário fictício em 2010, e você acabou de entrar como um soldado nas forças armadas que estão combatendo tropas Russas. O humor negro toma conta do título e você irá rir do seu batalhão B-Company milhares de vezes, as armas são inúmeras, além das coletáveis, armas exclusivas que só podem ser vistas uma vez no jogo, em uma fase específica.Os veículos são variados como todo os títulos da série, tais eles como: "Tanque, veiculo de ataque leve, Hummers, Helicópteros, e Barcos".
+
+<hr style="border:solid 1px #666666">
+
+<[img]1287<[/img]
+
+<b>BATTLEFIELD 1943: PACIFIC</b>
+Este título recente, foi lançado oficialmente somente para as plataformas Xbox 360 e Playstation 3 no dia 9 de Setembro de 2009. Este episódio da série se passa na segunda guerra mundial, continuando o primeiro título da série: Battlefield 1942. Todos os mapas até agora apresentados do jogo são: Iwo Jima, Coral Sea, e Wake insland. 
+
+<hr style="border:solid 1px #666666">
+
+<[img]1276<[/img]
+
+<b>BATTLEFIELD: BAD COMPANY 2</b>
+O jogo que teve seu lançamento em 2010, retorna ao Bad Company, título de sucesso em crítica. A trama é a mesma com os mesmos soldados e na mesma época só que em outro cenário. O jogo também apresente um clima mais sério (comparado ao título antecessor) e faz o estilo Battlefield 2 com mapas estratégicos cheios de veículos. Graças ao Frostbite, o cenário do jogo será 95% destrutivo. Este jogo é o primeiro da série a dar suporte ao novo DirectX 11, da microsoft, o que o deixou com gráficos e efeitos ainda mais impressionantes dos que os visto no Bad Company.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1288<[/img]
+
+<b>BATTLEFIELD: BAD COMPANY 2: VIETNAM</b>
+Pacote de expansão para o jogo que tem lugar durante a Guerra do Vietnã. Foi lançado em 18 de dezembro de 2010 para o Microsoft Windows através da loja EA e em 21 de dezembro para PlayStation 3 e Xbox 360. O pacote de expansão contém 5 novos mapas, seis novos veículos, e 15 novas armas. Ele também inclui 49 faixas de música contemporânea que pode ser ouvido através de um rádio no jogo, bem como overs nova voz tanto para as forças americanas e vietnamitas, com base na comunicação autêntica da guerra do Vietnã. Dez novos Xbox Live realizações / PSN troféus também estão disponíveis para desbloquear.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1279<[/img]
+
+<b>BATTLEFIELD PLAY4FREE</b>
+É o último Battlefield lançado. E este segue a mesma ideia do Batlefield Heroes, onde é um jogo gratuito. Porém para obter armas especiais, itens e entre outros benefícios é preciso pagar. Este jogo foi lançado em 2011, porém teve sua fase Beta lançado em 2010, no qual era preciso ter uma Key para jogar, ele usa a mesma engine do Battlefield 2 com pequenas melhorias e mais leve. Neste Battlefield assim com no Heroes não tem como jogar Off-Line, apenas Multiplayer e requer uma pequena extensão no Mozilla Firefox para jogar.
+
+<hr style="border:solid 1px #666666">
+
+<[img]1281<[/img]
+
+<b>BATTLEFIELD 3</b>
+Battlefield 3 está previsto para ser lançado em 25 de outubro de 2011 para Microsoft Windows (PC), PlayStation 3 e Xbox 360. Apesar de seu nome, é o décimo primeiro jogo da franquia Battlefield, e a seqüência direta de Battlefield 2, lançado em 2005. Possui nova engine Frostbite 2, além de seu multiplayer seu para, até, 64 jogadores (no PC) e nos consoles contarão apenas com um multiplayer de 24 jogadores, também agora, como o Crysis 2, dará para ver o pé do seu soldado e o jogo tem ajuda da movimentação dos jogos de esporte como Fifa 11.
+
+<hr style="border:solid 1px #666666">
+
+LINHA DO TEMPO
+
+<[img]1289<[/img]
+
+<strong>2002 - Battlefield 1942</strong> 
+10 de Setembro de 2002
+<i>Baseado na Segunda Guerra Mundial foi muito inovador para a época pois apresentava gráficos extraodinários e combate i veículos.</i>
+
+<strong>2003 - The Road To Rome</strong>
+02 de Fevereiro de 2003
+<i>Baseado no final da Segunda Guerra, tendo como cenário a Itália, ganhou alguns novos mapas e exércitos.</i>
+
+<strong>2003 - Battlefield 1942: The Secret Weapons of WWII</strong>
+04 de Setembro de 2003
+<i>Recriou um vasto arcenal baseado nas armas ultra secretas desenvolvidas pelos aliados e pelo Eixo incluindo até o famoso Jet Pack.</i>
+
+<strong>2004 - Battlefield Vietnam</strong>
+14 de Março de 2004
+<i>Focado na Gerra do Vietnam usou passagens reais i sua trama, mas não fez tanto sucesso como seus antecessores.</i>
+
+<strong>2005 - Battlefield 2</strong>
+21 de Junho de 2005
+<i>Utilizou uma revolucionária Engine trazendo uma infinidades de novidades como veículos, classes de soldados e novos mapas</i>
+
+<strong>2005 - Battlefield 2: Special Forces</strong>
+21 de Junho de 2005
+<i>Focado i ataques silenciosos e ações furtivas, traz 6 exercitos com armamentos e objetivos distintos.</i>
+
+<strong>2005 - Battlefield 2: Modern Combat</strong>
+25 de Outubro de 2005
+<i>Segundo jogo da série para plataformas si ser computador, Modern Combat, foi lançado unicamente para video games. Primeiramente para os video-games da 6ª geração (Playstation 2 e X-Box), e para o console de 7ª geração (X-Box 360).</i>
+
+<strong>2006 - Battlefield 2: Euro Force</strong>
+<i>Inclui no jogo o exército europeu que luta ao lado dos EUA contra os Chineses e os Árabes.</i>
+
+<strong>2006 - Battlefield 2: Armored Fury</strong>
+<i>A expansão possui batalhas dentro do proprio Estados Unidos onde é invadido pelo MEC e as forças Chinesas.</i>
+
+<strong>2006 - Battlefield 2142</strong>
+10 de Outubro de 2006
+<i>Assim como o Battlefield Vietnam, um "riake" de seu antecessor, utilizando a mesma engine de Battlefield 2.</i>
+
+<strong>2008 - Battlefield: Bad Company</strong>
+23 de Junho de 2008
+<i>O humor negro é um ponto forte do game, baseado num cenário fictício i 2010, assunimindo um tropa que luta contra tropas russas.</i>
+
+<strong>2009 - Battlefield Heroes</strong>
+25 de Junho de 2009
+<i>Primeiro jogo da série a levar um gráfico puxado para o "cartoon", e completamente grátis.</i>
+
+<strong>2010 - Battlefield: Bad Company 2</strong>
+02 de Março de 2010
+<i>Sucesso i críticas apresente um clima mais sério (comparado ao título antecessor) e faz o estilo Battlefield 2 com mapas estratégicos cheios de veículos. Graças ao Frostbite, o cenário do jogo será 95% destrutivo.</i>
+
+<strong>2010 - Battlefield: Bad Company 2 Vietnam</strong>
+18 de Dezembrom de 2010
+<i>Pacote de expanção ambientado na guerra do Vietnam traz 5 novos mapas, seis novos veículos, e 15 novas armas.</i>
+
+<strong>2011 - Battlefield Play4Free</strong>
+04 de Abril de 2011
+<i>Seguindo a mesma ideia do Batlefield Heroes, o jogo é gratuito, porém para obter armas especiais, itens e entre outros beneficios é preciso pagar.</i>
+
+<strong>2011 - Battlefield 3</strong>
+25 de Outubro de 2011
+<i>Irá reintroduzir vários elientos ausentes do Bad Company incluindo aviões de combate, a posição prona e 64 jogadores batalhas no PC.</i></textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.novo_artigo_imagem_preview('pop-artigos-imagem-preview-25/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-artigos-edita-25-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="25" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

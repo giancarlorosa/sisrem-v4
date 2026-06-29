@@ -1,0 +1,244 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="27/07/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="E se os nomes dos jogos fossem traduzidos para o português?" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Metal Gear Rising, Far Cry, Left 4 Dead e Splinter Cell. Os nomes, quando ouvidos em inglês, são pomposos e parecem demonstrar um jogo imponente e repleto de desafios. Diferente do que acontece com os filmes, que têm os seus títulos traduzidos ou adaptados para o nosso idioma, os títulos dos jogos de video game permanecem com seu nome original inalterado.
+
+Mas você já parou para pensar o que esses nomes realmente significam? Imagine que os títulos de jogos para PlayStation 3, ou Estação de Jogo 3, e Xbox 360, também conhecido como Xcaixa 360, pudessem ser traduzidos ao pé da letra ou, quando muito, com algumas pequenas modificações para melhor se adaptarem à nossa língua. Qual seria o resultado disso? Será que você compraria alguns dos títulos abaixo?
+
+
+<b style="color:#FFF">Parque do Sul: Ripa da Verdade</b>
+A série animada South Park é um dos desenhos de maior sucesso na TV, mas o título original nunca foi traduzido no Brasil. Afinal, Parque do Sul não parece soar também quanto o mesmo nome em inglês, não é mesmo? Mas na nossa proposta de traduzir os jogos ao pé da letra em nosso país, resolvemos radicalizar com o game South Park: Stick of Truth.
+
+O pedaço de pau que Cartman segura durante o jogo, chamado "stick" na versão em inglês, podria ser traduzido como "pau", "ripa", "graveto" ou algo assim. Agora, fale a verdade para nós: você se animou com esse "novo" game em versão genuinamente nacional?
+
+<[img]1867<[/img]
+<hr>
+
+<b style="color:#FFF">Esquerda 4 Morto</b>
+Isso faz algum sentido para você? A tradução literal de Left 4 Dead dá a impressão de que se trata de um jogo de xadrez ou algo do gênero, com os números indicando em quais casas as peças devem pular. Convenhamos, com certeza não ia vender muito bem por não ter nenhum apelo comercial.
+
+Sim, sabemos que a tradução correta seria Deixado Para Morrer, mas ainda assim, que graça teria um jogo com nome de filme feito para TV, daqueles que passam de madrugada no SBT? Você consegue ver alguma relação direta com zumbis e Esquerda 4 Morto? Nós também não.
+
+<[img]1868<[/img]
+<hr>
+
+<b style="color:#FFF">Chora Longe 2</b>
+Jacó Entalhador, também conhecido como Jack Carver, personagem principal de Chora Longe, não está presente em Chora Longe 2. Pelo título, sobre o que poderia ser o jogo? Pense muito bem antes de responder. Afinal, a tradução literal não faria sentido algum para o público brasileiro.
+
+Muito diferente do que o título em português presume, Far Cry 2 se passa na selva africana e trata-se de um FPS. Provavelmente você nunca deve ter associado o termo Far Cry com qualquer tradução que seja, mas ainda assim é um nome que soa muito bem para um jogo de ação e tiro, não é mesmo?
+
+<[img]1869<[/img]
+<hr>
+
+<b style="color:#FFF">A Célula Lascada de Tom Clancy: Convicção</b>
+A franquia Tom Clancy já tem uma longa tradição relacionada a jogos de espionagem. Mas o que dizer de um game cujo título seria A Célula Lascada de Tom Clancy: Convicção, tradução direta de Splinter Cell: Conviction? Certamente não era bem isso que você estava esperando da série, não é mesmo?
+
+Além desse título, a franquia poderia incluir outros jogos como Célula Lascada: Lista Negra, Célula Lascada: Amanhã Pandora, Célula Lascada: Teoria do Caos e Célula Lascada: Agente Duplo. Você se animaria a comprar algum deles?
+
+<[img]1870<[/img]
+<hr>
+
+<b style="color:#FFF">O Diabo Pode Chorar: Dante Acordou</b>
+É difícil saber quem terá mais vontade de chorar com um título desses: o demônio, Dante ou os jogadores. A série Devil May Cry, em tradução direta, muito provavelmente não seria um sucesso de vendas com esse título no Brasil.
+
+O game, lançado em 2005, é considerado um dos mais interessantes da franquia. Se o Diabo já pode chorar porque Dante acordou, é sinal de que ele estava cuidando com carinho para ele continuar dormindo ou será que ele ficou triste porque Dante vai acordar muito zangado? Com a palavra, os jogadores.
+
+<[img]1871<[/img]
+<hr>
+
+<b style="color:#FFF">Chamada do Dever: A Melhor Hora</b>
+A série Call of Duty é uma das franquias mais bem-sucedidas da história dos video games. É questão de honra para todo gamer que se preze dedicar pelos menos uma hora em sua vida para o jogo. Essa talvez seja a principal Chamada do Dever que você deve atender.
+
+A melhor hora? Essa você pode escolher. A tradução literal para o português, também nesse caso, faz com que o nome do game perca um pouco do seu impacto, mas nem por isso o título deixa de ser promissor. Vamos lá cumprir com a nossa obrigação e jogar mais um pouquinho?
+
+<[img]1872<[/img]
+<hr>
+
+<b style="color:#FFF">Engrenagem de Metal Crescendo: Revingança</b>
+Não importa qual é o seu argumento: nada é capaz de justificar a tradução literal de Metal Gear Rising: Revengeance para o português. Algo como "Engrenagem de Metal Crescendo: Revingança" nem sequer pode ser considerado o título de alguma coisa, quem dirá de um jogo de video game.
+
+Embora você possa se "revingar" de alguém, dificilmente você usaria esse termo, uma vez que ele soa quase absurdo em nossa língua. Agora Engrenagens de Metal Crescendo, nem mesmo em inglês, se levarmos o sentido ao pé da letra, tem alguma explicação. Mas soa bonito e achamos que você compraria o jogo só pela diversão.
+
+<[img]1873<[/img]
+<hr>
+
+<b style="color:#FFF">Mundo do Ofício de Guerra</b>
+Quem diria que World of Warcraft, um dos games mais amados pelos nerds do mundo todo, teria seu título em português transformado em um jogo de construir guerras? O game é muito mais do que isso, mas para quem visse apenas a caixinha de WoW na prateleira da loja, certamente não haveria muitos motivos para se empolgar.
+
+Os títulos das expansões também não deixam por menos. A Cruzada Queimada, Indignação do Rei Lich, Cataclisma e Névoas de Pandaria. Será que com títulos assim o game seria um sucesso no Brasil? Duvidamos muito.
+
+<[img]1874<[/img]
+<hr>
+
+<b style="color:#FFF">Atenção: </b>este artigo foi extraído do quadro "<b>Erro 404</b>", publicado semanalmente no Baixaki e Tecmundo com o objetivo de trazer um texto divertido aos leitores do site. Algumas das informações publicadas aqui são fictícias, ou seja, não correspondem à realidade.
+
+Para mais informações, acesse o link de nossa fonte.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="TecMundo" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.tecmundo.com.br/erro-404/27292-erro-404-e-se-os-nomes-dos-jogos-fossem-traduzidos-para-o-portugues-ilustracao-.htm" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="173" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

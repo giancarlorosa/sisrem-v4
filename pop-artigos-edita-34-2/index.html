@@ -1,0 +1,233 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_artigo(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro deste artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para este artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título deste artigo');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo deste artigo');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO ARTIGO</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="27/05/2013" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td>
+          <select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>Giancarlo Pereira da Rosa</option>
+                    </select>
+		</td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Putz, não entendi o final do game! E agora?" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Quantas vezes você já passou por esta situação? Após muitas horas  investidas em um game você acaba encontrando um final que não faz sentido algum  a primeira vista, então pensa: Todo trabalho foi jogado fora! Mas calma, há  solução. 
+    
+Muitos que estão lendo esta matéria não tiveram o privilégio de  experimentar do saudoso <strong>BlackThorne</strong> da <strong>Blizzard</strong>, ou <strong>DoomTroopers</strong>,  todos do <strong>Super Nintendo</strong>. Apesar de possuírem ótimas histórias, o que  realmente importava era a <strong>paulera</strong>! Claro que já existiam pessoas que  como eu davam grande importância para a narrativa do título, mas naquela época  elas não possuíam uma complexidade tão grande, não sendo difícil de absorver os  acontecimentos finais. 
+    
+<[vid]266<[/vid]
+    
+Com o tempo as narrativas foram evoluindo junto com os próprios jogos,  tando que hoje em dia muitos diretores estão migrando dos cinemas para os  jogos, e isso com certeza enriqueceu muito este mundo, trazendo jogos com  universos incríveis e histórias épicas. Só que em alguns casos a história é tão  profunda e complexa que o final acaba se tornando um tapa em nossa cara. 
+    
+
+<h2>Certo, o jogo acabou mas... o que aconteceu?</h2>
+Não foi nem um ou duas vezes que isso me aconteceu. Após horas  investidas em um jogo você percebe que não conseguiu entender o final. Mas  calma, junto com as dificuldades vieram as soluções. 
+    
+Como vivemos na era da informação não é difícil procurar respostas para  suas dúvidas em vários lugares pela internet e é isso que torna a experiência  de jogar cada vez mais incrível. 
+    
+Um ótimo exemplo disso é o jogo <strong>Bioshock Infinite</strong>. Você assume o  papel de um personagem que tem como objetivo resgatar uma pessoa em uma <strong>cidade  voadora</strong>!. Até ai não é tão difícil de compreender o que se passa, o  problema todo começa quando você participa de viagens no tempo e realidades  alternativas. A partir dai é uma sequência de eventos que fazem um belo milk  shake de sua mente e o jogam em um vortex temporal sem chances de voltar  (Entendeu alguma coisa? Nem eu!). 
+    
+<[vid]267<[/vid]
+    
+E os 10min finais são ainda mais complexos, pois você é bombardeado com  inúmeras informações e acontecimentos que tem ligação direta com tudo o que  você já jogou, sendo que se passou algo despercebido isso vai acabar fazendo  falta para compreender o encerramento da história. 
+    
+Minha sorte é que não fui o único a me sentir assim, e por este motivo  pessoas criaram comunidades para entender este complexo final apresentado. E  posso dizer com certeza que foi um dos games com história mais bem elaborada  que já tive o prazer de jogar. 
+    
+
+<h2>E quando o final não é o suficiente?</h2>
+Tem por vezes os casos em que o final não agrada os fãs. A <strong>Bioware</strong> criou um universo tão rico com o jogo <strong>Mass Effect</strong> que é difícil não  criar um vínculo pessoal com o título. Sob o comando de uma nave espacial  chamada <strong>Normandy </strong>você tem a missão de impedir a destruição de todos os  seres biológicos por uma raça tecnológica chamada <strong>Reapers</strong>. 
+    
+Toda sua trilogia é baseada em escolhas que você faz, mas depois de  vários momentos épicos, o final é simplesmente incoerente e destrutivo no que  se refere as escolhas feitas, pois elas não fazem diferença no último título. 
+    
+A comunidade do jogo não gostou nem um pouco disso, e não é para menos.  Vídeos de protesto, análises baixas e muitas críticas tiveram um pico muito  alto na época de seu lançamento. Mas isso acabou criando um evento bem  interessante que foi a teorização de um final alternativo, desenvolvido pelos  próprios fãs insatisfeitos com o desfecho da história. 
+    
+<a href="http://gameintro.com.br/artigos_tela.php?id=28" title="Conheças as teorias sobre o verdadeiro final do jogo" target="_blank">A  verdade por trás do final de Mass Effect 3</a>
+    
+Não há dúvidas que de a maioria dos jogadores preferem este final doque  o proposto pela <strong>Bioware</strong>. 
+    
+O que leva a pensar o porque foi feito isso. Porque o final do game foi  tão mal desenvolvido, deixando várias brechas sem explicação? Será que faltou  imaginação da <strong>Bioware</strong> pra finalizar o jogo ou ainda, será que eles  possuem uma carta na manga para fazer um gancho para um jogo ainda mais  espetacular? 
+    
+Por enquanto fico com o final alternativo. 
+    
+
+<h2>O inglês e a diferença entre culturas</h2>
+Ainda existem outros itens que potencializam, muitas vezes, a falta de  compreensão do final de um game. Como a maioria dos jogos vem com a lingua  inglesa como padrão, entender o que é dito durante o jogo é bem difícil,  fazendo com que tenhamos que deduzir o que acontece. Até mesmo para quem possui  conhecimentos da língua inglesa, mas não tem uma boa fluência, acaba tendo  dificuldades para acompanhar os diálogos, pois geralmente são muito rápidos e  além de traduzir em tempo real, você ainda tem que prestar atenção nos  acontecimentos que o cercam. 
+    
+<[vid]268<[/vid]
+    
+Esta realidade está mudando aos poucos. Muitas empresas já estão vendo o  Brasil como mercado e lançando ótimas traduções. Apesar de serem poucos títulos  ainda sim é um ótimo começo. 
+    
+Claro que isso não resolve todo nosso problema. Algumas vezes a diferença  entre culturas nos impede de entendermos algumas piadas ou gírias específicas  de um país. 
+    
+
+<h2>Conclusão</h2>
+A evolução dos jogos acabou trazendo narrativas muito mais ricas e  difíceis de serem entendidas em alguns casos, mas nada que uma pequena pesquisa  na internet não resolva este problema. 
+    
+Mesmo tendo um mercado cada vez mais dominado por jogos casuais ainda  temos o público hardcore fiel, que quer tirar o máximo de informações do jogo,  destrinchando cada segredo ou lendo todos os docs do game. 
+    
+Acredito que a tendência é termos mais jogos com temáticas profundas e  complexas, e com isso, mais grupos de debates. 
+    
+E isso, na minha opinião, separa os jogadores casuais dos verdadeiros  gamers. 
+    
+    
+Um abraço da equipe <strong>GameIntro</strong>.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="34" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

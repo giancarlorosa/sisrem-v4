@@ -1,0 +1,689 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+var SGEN_IMG={"0": {"10": "pop-games-imagens-game0-categoria10/index.html", "_first": "pop-games-imagens-game0-categoria10/index.html", "3": "pop-games-imagens-game0-categoria3/index.html", "5": "pop-games-imagens-game0-categoria5/index.html"}, "16": {"7": "pop-games-imagens-game16-categoria7/index.html", "_first": "pop-games-imagens-game16-categoria7/index.html", "8": "pop-games-imagens-game16-categoria8/index.html"}, "17": {"10": "pop-games-imagens-game17-categoria10/index.html", "_first": "pop-games-imagens-game17-categoria10/index.html", "3": "pop-games-imagens-game17-categoria3/index.html", "5": "pop-games-imagens-game17-categoria5/index.html"}, "18": {"10": "pop-games-imagens-game18-categoria10/index.html", "_first": "pop-games-imagens-game18-categoria10/index.html", "3": "pop-games-imagens-game18-categoria3/index.html", "5": "pop-games-imagens-game18-categoria5/index.html"}, "19": {"1": "pop-games-imagens-game19-categoria1/index.html", "_first": "pop-games-imagens-game19-categoria1/index.html", "10": "pop-games-imagens-game19-categoria10/index.html", "3": "pop-games-imagens-game19-categoria3/index.html", "5": "pop-games-imagens-game19-categoria5/index.html"}, "20": {"1": "pop-games-imagens-game20-categoria1/index.html", "_first": "pop-games-imagens-game20-categoria1/index.html", "10": "pop-games-imagens-game20-categoria10/index.html", "3": "pop-games-imagens-game20-categoria3/index.html", "5": "pop-games-imagens-game20-categoria5/index.html", "8": "pop-games-imagens-game20-categoria8/index.html"}, "21": {"1": "pop-games-imagens-game21-categoria1/index.html", "_first": "pop-games-imagens-game21-categoria1/index.html", "10": "pop-games-imagens-game21-categoria10/index.html", "3": "pop-games-imagens-game21-categoria3/index.html", "5": "pop-games-imagens-game21-categoria5/index.html", "8": "pop-games-imagens-game21-categoria8/index.html"}, "22": {"1": "pop-games-imagens-game22-categoria1/index.html", "_first": "pop-games-imagens-game22-categoria1/index.html", "3": "pop-games-imagens-game22-categoria3/index.html", "5": "pop-games-imagens-game22-categoria5/index.html", "7": "pop-games-imagens-game22-categoria7/index.html", "8": "pop-games-imagens-game22-categoria8/index.html"}, "23": {"1": "pop-games-imagens-game23-categoria1/index.html", "_first": "pop-games-imagens-game23-categoria1/index.html", "10": "pop-games-imagens-game23-categoria10/index.html", "3": "pop-games-imagens-game23-categoria3/index.html", "5": "pop-games-imagens-game23-categoria5/index.html", "8": "pop-games-imagens-game23-categoria8/index.html"}, "24": {"1": "pop-games-imagens-game24-categoria1/index.html", "_first": "pop-games-imagens-game24-categoria1/index.html", "3": "pop-games-imagens-game24-categoria3/index.html", "5": "pop-games-imagens-game24-categoria5/index.html"}, "25": {"1": "pop-games-imagens-game25-categoria1/index.html", "_first": "pop-games-imagens-game25-categoria1/index.html", "10": "pop-games-imagens-game25-categoria10/index.html", "3": "pop-games-imagens-game25-categoria3/index.html", "5": "pop-games-imagens-game25-categoria5/index.html", "8": "pop-games-imagens-game25-categoria8/index.html"}, "26": {"1": "pop-games-imagens-game26-categoria1/index.html", "_first": "pop-games-imagens-game26-categoria1/index.html", "10": "pop-games-imagens-game26-categoria10/index.html", "3": "pop-games-imagens-game26-categoria3/index.html", "5": "pop-games-imagens-game26-categoria5/index.html"}, "27": {"1": "pop-games-imagens-game27-categoria1/index.html", "_first": "pop-games-imagens-game27-categoria1/index.html", "10": "pop-games-imagens-game27-categoria10/index.html", "3": "pop-games-imagens-game27-categoria3/index.html", "5": "pop-games-imagens-game27-categoria5/index.html", "7": "pop-games-imagens-game27-categoria7/index.html"}, "28": {"1": "pop-games-imagens-game28-categoria1/index.html", "_first": "pop-games-imagens-game28-categoria1/index.html", "10": "pop-games-imagens-game28-categoria10/index.html", "3": "pop-games-imagens-game28-categoria3/index.html", "5": "pop-games-imagens-game28-categoria5/index.html", "8": "pop-games-imagens-game28-categoria8/index.html"}, "29": {"1": "pop-games-imagens-game29-categoria1/index.html", "_first": "pop-games-imagens-game29-categoria1/index.html", "10": "pop-games-imagens-game29-categoria10/index.html", "3": "pop-games-imagens-game29-categoria3/index.html", "5": "pop-games-imagens-game29-categoria5/index.html"}, "30": {"1": "pop-games-imagens-game30-categoria1/index.html", "_first": "pop-games-imagens-game30-categoria1/index.html", "3": "pop-games-imagens-game30-categoria3/index.html", "5": "pop-games-imagens-game30-categoria5/index.html"}, "31": {"1": "pop-games-imagens-game31-categoria1/index.html", "_first": "pop-games-imagens-game31-categoria1/index.html", "10": "pop-games-imagens-game31-categoria10/index.html", "3": "pop-games-imagens-game31-categoria3/index.html", "5": "pop-games-imagens-game31-categoria5/index.html"}, "32": {"1": "pop-games-imagens-game32-categoria1/index.html", "_first": "pop-games-imagens-game32-categoria1/index.html", "10": "pop-games-imagens-game32-categoria10/index.html", "3": "pop-games-imagens-game32-categoria3/index.html", "5": "pop-games-imagens-game32-categoria5/index.html"}, "33": {"1": "pop-games-imagens-game33-categoria1/index.html", "_first": "pop-games-imagens-game33-categoria1/index.html", "10": "pop-games-imagens-game33-categoria10/index.html", "3": "pop-games-imagens-game33-categoria3/index.html", "5": "pop-games-imagens-game33-categoria5/index.html"}, "34": {"1": "pop-games-imagens-game34-categoria1/index.html", "_first": "pop-games-imagens-game34-categoria1/index.html", "10": "pop-games-imagens-game34-categoria10/index.html", "3": "pop-games-imagens-game34-categoria3/index.html", "5": "pop-games-imagens-game34-categoria5/index.html"}, "35": {"1": "pop-games-imagens-game35-categoria1/index.html", "_first": "pop-games-imagens-game35-categoria1/index.html", "10": "pop-games-imagens-game35-categoria10/index.html", "3": "pop-games-imagens-game35-categoria3/index.html", "5": "pop-games-imagens-game35-categoria5/index.html"}, "36": {"10": "pop-games-imagens-game36-categoria10/index.html", "_first": "pop-games-imagens-game36-categoria10/index.html", "3": "pop-games-imagens-game36-categoria3/index.html", "5": "pop-games-imagens-game36-categoria5/index.html"}, "37": {"1": "pop-games-imagens-game37-categoria1/index.html", "_first": "pop-games-imagens-game37-categoria1/index.html", "10": "pop-games-imagens-game37-categoria10/index.html", "3": "pop-games-imagens-game37-categoria3/index.html", "5": "pop-games-imagens-game37-categoria5/index.html"}, "38": {"1": "pop-games-imagens-game38-categoria1/index.html", "_first": "pop-games-imagens-game38-categoria1/index.html", "10": "pop-games-imagens-game38-categoria10/index.html", "3": "pop-games-imagens-game38-categoria3/index.html", "5": "pop-games-imagens-game38-categoria5/index.html"}, "39": {"1": "pop-games-imagens-game39-categoria1/index.html", "_first": "pop-games-imagens-game39-categoria1/index.html", "10": "pop-games-imagens-game39-categoria10/index.html", "3": "pop-games-imagens-game39-categoria3/index.html", "5": "pop-games-imagens-game39-categoria5/index.html"}, "40": {"1": "pop-games-imagens-game40-categoria1/index.html", "_first": "pop-games-imagens-game40-categoria1/index.html", "10": "pop-games-imagens-game40-categoria10/index.html", "3": "pop-games-imagens-game40-categoria3/index.html", "5": "pop-games-imagens-game40-categoria5/index.html"}, "41": {"1": "pop-games-imagens-game41-categoria1/index.html", "_first": "pop-games-imagens-game41-categoria1/index.html", "10": "pop-games-imagens-game41-categoria10/index.html", "3": "pop-games-imagens-game41-categoria3/index.html", "5": "pop-games-imagens-game41-categoria5/index.html"}, "42": {"1": "pop-games-imagens-game42-categoria1/index.html", "_first": "pop-games-imagens-game42-categoria1/index.html", "3": "pop-games-imagens-game42-categoria3/index.html", "5": "pop-games-imagens-game42-categoria5/index.html"}, "43": {"1": "pop-games-imagens-game43-categoria1/index.html", "_first": "pop-games-imagens-game43-categoria1/index.html", "10": "pop-games-imagens-game43-categoria10/index.html", "3": "pop-games-imagens-game43-categoria3/index.html", "5": "pop-games-imagens-game43-categoria5/index.html", "7": "pop-games-imagens-game43-categoria7/index.html", "8": "pop-games-imagens-game43-categoria8/index.html"}, "44": {"1": "pop-games-imagens-game44-categoria1/index.html", "_first": "pop-games-imagens-game44-categoria1/index.html", "10": "pop-games-imagens-game44-categoria10/index.html", "3": "pop-games-imagens-game44-categoria3/index.html", "5": "pop-games-imagens-game44-categoria5/index.html", "8": "pop-games-imagens-game44-categoria8/index.html"}, "45": {"1": "pop-games-imagens-game45-categoria1/index.html", "_first": "pop-games-imagens-game45-categoria1/index.html", "10": "pop-games-imagens-game45-categoria10/index.html", "3": "pop-games-imagens-game45-categoria3/index.html", "5": "pop-games-imagens-game45-categoria5/index.html", "8": "pop-games-imagens-game45-categoria8/index.html"}, "46": {"1": "pop-games-imagens-game46-categoria1/index.html", "_first": "pop-games-imagens-game46-categoria1/index.html", "10": "pop-games-imagens-game46-categoria10/index.html", "3": "pop-games-imagens-game46-categoria3/index.html", "5": "pop-games-imagens-game46-categoria5/index.html"}, "47": {"1": "pop-games-imagens-game47-categoria1/index.html", "_first": "pop-games-imagens-game47-categoria1/index.html", "10": "pop-games-imagens-game47-categoria10/index.html", "3": "pop-games-imagens-game47-categoria3/index.html", "5": "pop-games-imagens-game47-categoria5/index.html"}, "48": {"10": "pop-games-imagens-game48-categoria10/index.html", "_first": "pop-games-imagens-game48-categoria10/index.html", "3": "pop-games-imagens-game48-categoria3/index.html", "5": "pop-games-imagens-game48-categoria5/index.html"}, "49": {"5": "pop-games-imagens-game49-categoria5/index.html", "_first": "pop-games-imagens-game49-categoria5/index.html"}, "50": {"1": "pop-games-imagens-game50-categoria1/index.html", "_first": "pop-games-imagens-game50-categoria1/index.html", "10": "pop-games-imagens-game50-categoria10/index.html", "3": "pop-games-imagens-game50-categoria3/index.html", "5": "pop-games-imagens-game50-categoria5/index.html"}, "51": {"10": "pop-games-imagens-game51-categoria10/index.html", "_first": "pop-games-imagens-game51-categoria10/index.html", "3": "pop-games-imagens-game51-categoria3/index.html", "5": "pop-games-imagens-game51-categoria5/index.html"}, "52": {"1": "pop-games-imagens-game52-categoria1/index.html", "_first": "pop-games-imagens-game52-categoria1/index.html", "10": "pop-games-imagens-game52-categoria10/index.html", "3": "pop-games-imagens-game52-categoria3/index.html", "5": "pop-games-imagens-game52-categoria5/index.html"}, "53": {"1": "pop-games-imagens-game53-categoria1/index.html", "_first": "pop-games-imagens-game53-categoria1/index.html", "10": "pop-games-imagens-game53-categoria10/index.html", "3": "pop-games-imagens-game53-categoria3/index.html", "5": "pop-games-imagens-game53-categoria5/index.html"}, "54": {"1": "pop-games-imagens-game54-categoria1/index.html", "_first": "pop-games-imagens-game54-categoria1/index.html", "3": "pop-games-imagens-game54-categoria3/index.html", "5": "pop-games-imagens-game54-categoria5/index.html"}, "55": {"1": "pop-games-imagens-game55-categoria1/index.html", "_first": "pop-games-imagens-game55-categoria1/index.html", "10": "pop-games-imagens-game55-categoria10/index.html", "3": "pop-games-imagens-game55-categoria3/index.html", "5": "pop-games-imagens-game55-categoria5/index.html", "8": "pop-games-imagens-game55-categoria8/index.html"}, "56": {"10": "pop-games-imagens-game56-categoria10/index.html", "_first": "pop-games-imagens-game56-categoria10/index.html", "3": "pop-games-imagens-game56-categoria3/index.html", "5": "pop-games-imagens-game56-categoria5/index.html"}, "57": {"3": "pop-games-imagens-game57-categoria3/index.html", "_first": "pop-games-imagens-game57-categoria3/index.html", "5": "pop-games-imagens-game57-categoria5/index.html"}, "58": {"1": "pop-games-imagens-game58-categoria1/index.html", "_first": "pop-games-imagens-game58-categoria1/index.html", "10": "pop-games-imagens-game58-categoria10/index.html", "3": "pop-games-imagens-game58-categoria3/index.html", "5": "pop-games-imagens-game58-categoria5/index.html"}, "59": {"1": "pop-games-imagens-game59-categoria1/index.html", "_first": "pop-games-imagens-game59-categoria1/index.html", "10": "pop-games-imagens-game59-categoria10/index.html", "3": "pop-games-imagens-game59-categoria3/index.html", "5": "pop-games-imagens-game59-categoria5/index.html"}, "60": {"1": "pop-games-imagens-game60-categoria1/index.html", "_first": "pop-games-imagens-game60-categoria1/index.html", "3": "pop-games-imagens-game60-categoria3/index.html", "5": "pop-games-imagens-game60-categoria5/index.html"}, "61": {"3": "pop-games-imagens-game61-categoria3/index.html", "_first": "pop-games-imagens-game61-categoria3/index.html", "5": "pop-games-imagens-game61-categoria5/index.html"}, "62": {"1": "pop-games-imagens-game62-categoria1/index.html", "_first": "pop-games-imagens-game62-categoria1/index.html", "10": "pop-games-imagens-game62-categoria10/index.html", "3": "pop-games-imagens-game62-categoria3/index.html", "5": "pop-games-imagens-game62-categoria5/index.html"}, "63": {"10": "pop-games-imagens-game63-categoria10/index.html", "_first": "pop-games-imagens-game63-categoria10/index.html", "3": "pop-games-imagens-game63-categoria3/index.html", "5": "pop-games-imagens-game63-categoria5/index.html"}, "64": {"1": "pop-games-imagens-game64-categoria1/index.html", "_first": "pop-games-imagens-game64-categoria1/index.html", "10": "pop-games-imagens-game64-categoria10/index.html", "3": "pop-games-imagens-game64-categoria3/index.html", "5": "pop-games-imagens-game64-categoria5/index.html"}, "65": {"10": "pop-games-imagens-game65-categoria10/index.html", "_first": "pop-games-imagens-game65-categoria10/index.html", "3": "pop-games-imagens-game65-categoria3/index.html", "5": "pop-games-imagens-game65-categoria5/index.html"}, "66": {"1": "pop-games-imagens-game66-categoria1/index.html", "_first": "pop-games-imagens-game66-categoria1/index.html", "10": "pop-games-imagens-game66-categoria10/index.html", "3": "pop-games-imagens-game66-categoria3/index.html", "5": "pop-games-imagens-game66-categoria5/index.html"}, "67": {"1": "pop-games-imagens-game67-categoria1/index.html", "_first": "pop-games-imagens-game67-categoria1/index.html", "10": "pop-games-imagens-game67-categoria10/index.html", "3": "pop-games-imagens-game67-categoria3/index.html", "5": "pop-games-imagens-game67-categoria5/index.html"}, "68": {"1": "pop-games-imagens-game68-categoria1/index.html", "_first": "pop-games-imagens-game68-categoria1/index.html", "10": "pop-games-imagens-game68-categoria10/index.html", "3": "pop-games-imagens-game68-categoria3/index.html", "5": "pop-games-imagens-game68-categoria5/index.html", "7": "pop-games-imagens-game68-categoria7/index.html"}, "69": {"1": "pop-games-imagens-game69-categoria1/index.html", "_first": "pop-games-imagens-game69-categoria1/index.html", "10": "pop-games-imagens-game69-categoria10/index.html", "3": "pop-games-imagens-game69-categoria3/index.html", "5": "pop-games-imagens-game69-categoria5/index.html"}, "70": {"10": "pop-games-imagens-game70-categoria10/index.html", "_first": "pop-games-imagens-game70-categoria10/index.html", "3": "pop-games-imagens-game70-categoria3/index.html", "5": "pop-games-imagens-game70-categoria5/index.html"}, "71": {"1": "pop-games-imagens-game71-categoria1/index.html", "_first": "pop-games-imagens-game71-categoria1/index.html", "10": "pop-games-imagens-game71-categoria10/index.html", "3": "pop-games-imagens-game71-categoria3/index.html", "5": "pop-games-imagens-game71-categoria5/index.html", "8": "pop-games-imagens-game71-categoria8/index.html"}, "72": {"3": "pop-games-imagens-game72-categoria3/index.html", "_first": "pop-games-imagens-game72-categoria3/index.html", "5": "pop-games-imagens-game72-categoria5/index.html"}, "73": {"1": "pop-games-imagens-game73-categoria1/index.html", "_first": "pop-games-imagens-game73-categoria1/index.html", "10": "pop-games-imagens-game73-categoria10/index.html", "3": "pop-games-imagens-game73-categoria3/index.html", "5": "pop-games-imagens-game73-categoria5/index.html"}, "74": {"10": "pop-games-imagens-game74-categoria10/index.html", "_first": "pop-games-imagens-game74-categoria10/index.html", "3": "pop-games-imagens-game74-categoria3/index.html", "5": "pop-games-imagens-game74-categoria5/index.html"}, "75": {"1": "pop-games-imagens-game75-categoria1/index.html", "_first": "pop-games-imagens-game75-categoria1/index.html", "10": "pop-games-imagens-game75-categoria10/index.html", "3": "pop-games-imagens-game75-categoria3/index.html", "5": "pop-games-imagens-game75-categoria5/index.html"}, "76": {"5": "pop-games-imagens-game76-categoria5/index.html", "_first": "pop-games-imagens-game76-categoria5/index.html"}, "77": {"10": "pop-games-imagens-game77-categoria10/index.html", "_first": "pop-games-imagens-game77-categoria10/index.html", "3": "pop-games-imagens-game77-categoria3/index.html", "5": "pop-games-imagens-game77-categoria5/index.html"}, "78": {"1": "pop-games-imagens-game78-categoria1/index.html", "_first": "pop-games-imagens-game78-categoria1/index.html", "10": "pop-games-imagens-game78-categoria10/index.html", "3": "pop-games-imagens-game78-categoria3/index.html", "5": "pop-games-imagens-game78-categoria5/index.html"}, "79": {"1": "pop-games-imagens-game79-categoria1/index.html", "_first": "pop-games-imagens-game79-categoria1/index.html", "10": "pop-games-imagens-game79-categoria10/index.html", "3": "pop-games-imagens-game79-categoria3/index.html", "5": "pop-games-imagens-game79-categoria5/index.html"}, "8": {"1": "pop-games-imagens-game8-categoria1/index.html", "_first": "pop-games-imagens-game8-categoria1/index.html"}, "80": {"1": "pop-games-imagens-game80-categoria1/index.html", "_first": "pop-games-imagens-game80-categoria1/index.html", "10": "pop-games-imagens-game80-categoria10/index.html", "3": "pop-games-imagens-game80-categoria3/index.html", "5": "pop-games-imagens-game80-categoria5/index.html"}, "81": {"10": "pop-games-imagens-game81-categoria10/index.html", "_first": "pop-games-imagens-game81-categoria10/index.html", "3": "pop-games-imagens-game81-categoria3/index.html", "5": "pop-games-imagens-game81-categoria5/index.html"}, "82": {"1": "pop-games-imagens-game82-categoria1/index.html", "_first": "pop-games-imagens-game82-categoria1/index.html", "10": "pop-games-imagens-game82-categoria10/index.html", "3": "pop-games-imagens-game82-categoria3/index.html", "5": "pop-games-imagens-game82-categoria5/index.html"}, "83": {"1": "pop-games-imagens-game83-categoria1/index.html", "_first": "pop-games-imagens-game83-categoria1/index.html", "10": "pop-games-imagens-game83-categoria10/index.html", "3": "pop-games-imagens-game83-categoria3/index.html", "5": "pop-games-imagens-game83-categoria5/index.html"}, "84": {"10": "pop-games-imagens-game84-categoria10/index.html", "_first": "pop-games-imagens-game84-categoria10/index.html", "3": "pop-games-imagens-game84-categoria3/index.html", "5": "pop-games-imagens-game84-categoria5/index.html", "8": "pop-games-imagens-game84-categoria8/index.html"}, "85": {"10": "pop-games-imagens-game85-categoria10/index.html", "_first": "pop-games-imagens-game85-categoria10/index.html", "5": "pop-games-imagens-game85-categoria5/index.html"}, "86": {"3": "pop-games-imagens-game86-categoria3/index.html", "_first": "pop-games-imagens-game86-categoria3/index.html", "5": "pop-games-imagens-game86-categoria5/index.html"}, "87": {"10": "pop-games-imagens-game87-categoria10/index.html", "_first": "pop-games-imagens-game87-categoria10/index.html", "5": "pop-games-imagens-game87-categoria5/index.html"}, "88": {"1": "pop-games-imagens-game88-categoria1/index.html", "_first": "pop-games-imagens-game88-categoria1/index.html", "10": "pop-games-imagens-game88-categoria10/index.html", "3": "pop-games-imagens-game88-categoria3/index.html", "5": "pop-games-imagens-game88-categoria5/index.html"}, "89": {"1": "pop-games-imagens-game89-categoria1/index.html", "_first": "pop-games-imagens-game89-categoria1/index.html", "10": "pop-games-imagens-game89-categoria10/index.html", "3": "pop-games-imagens-game89-categoria3/index.html", "5": "pop-games-imagens-game89-categoria5/index.html"}, "90": {"1": "pop-games-imagens-game90-categoria1/index.html", "_first": "pop-games-imagens-game90-categoria1/index.html", "10": "pop-games-imagens-game90-categoria10/index.html", "3": "pop-games-imagens-game90-categoria3/index.html", "5": "pop-games-imagens-game90-categoria5/index.html"}, "91": {"1": "pop-games-imagens-game91-categoria1/index.html", "_first": "pop-games-imagens-game91-categoria1/index.html", "10": "pop-games-imagens-game91-categoria10/index.html", "3": "pop-games-imagens-game91-categoria3/index.html", "5": "pop-games-imagens-game91-categoria5/index.html"}, "92": {"1": "pop-games-imagens-game92-categoria1/index.html", "_first": "pop-games-imagens-game92-categoria1/index.html", "10": "pop-games-imagens-game92-categoria10/index.html", "5": "pop-games-imagens-game92-categoria5/index.html"}, "93": {"1": "pop-games-imagens-game93-categoria1/index.html", "_first": "pop-games-imagens-game93-categoria1/index.html", "10": "pop-games-imagens-game93-categoria10/index.html", "3": "pop-games-imagens-game93-categoria3/index.html", "5": "pop-games-imagens-game93-categoria5/index.html"}, "94": {"1": "pop-games-imagens-game94-categoria1/index.html", "_first": "pop-games-imagens-game94-categoria1/index.html", "10": "pop-games-imagens-game94-categoria10/index.html", "3": "pop-games-imagens-game94-categoria3/index.html", "5": "pop-games-imagens-game94-categoria5/index.html"}};
+var SGEN_CURGAME='16';
+function sgenImgGame(v){var g=SGEN_IMG[v];if(g&&g._first)window.location.href=SGEN_ROOT+g._first;}
+function sgenImgCat(v){var g=SGEN_IMG[SGEN_CURGAME];if(g&&g[v])window.location.href=SGEN_ROOT+g[v];}
+</script>
+</head>
+
+<body>
+<table id="miolo" width="98%" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="10"><img src="../img/miolo/listagem/titulo_esq.jpg" width="10" height="36" /></td>
+            <td background="../img/miolo/listagem/titulo_bg.jpg"><div id="titulo_listagem">
+              <div id="titulo_listagem_sombra">Listagem de Imagens</div>
+              Listagem de Imagens</div></td>
+            <td width="10"><img src="../img/miolo/listagem/titulo_dir.jpg" width="10" height="36" /></td>
+            </tr>
+          </table></td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+            <td height="40" style="background:url(../img/miolo/listagem/botoes_up_bg.jpg) #E6E6E6 repeat-x center bottom"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="5">&nbsp;</td>
+                <td>&nbsp;</td>
+                <td><select name="id_game" id="id_game" style="width:400px" onchange="sgenImgGame(this.value)">
+                  <option value="">Selecione um game</option>
+                                    <option value="47" >
+                    Age of Empires Online                    </option>
+                                    <option value="88" >
+                    Aliens: Colonial Marines                    </option>
+                                    <option value="61" >
+                    Anno 2070                    </option>
+                                    <option value="73" >
+                    Assassin's Creed 3                    </option>
+                                    <option value="67" >
+                    Asuras Wrath                    </option>
+                                    <option value="92" >
+                    Batman: Arkham Origins                    </option>
+                                    <option value="22" >
+                    Battlefield 3                    </option>
+                                    <option value="90" >
+                    Battlefield 4                    </option>
+                                    <option value="40" >
+                    Battlefield: Bad Company 2                    </option>
+                                    <option value="19" >
+                    Bioshock Infinite                    </option>
+                                    <option value="37" >
+                    Brink                    </option>
+                                    <option value="53" >
+                    Call of Duty 4: Modern Warfare                    </option>
+                                    <option value="59" >
+                    Call of Duty: Black Ops                    </option>
+                                    <option value="78" >
+                    Call of Duty: Black Ops 2                    </option>
+                                    <option value="52" >
+                    Call of Duty: Modern Warfare 3                    </option>
+                                    <option value="21" >
+                    Cryssis 2                    </option>
+                                    <option value="46" >
+                    Darksiders                    </option>
+                                    <option value="49" >
+                    Darksiders 2                    </option>
+                                    <option value="30" >
+                    DC Universe Online                    </option>
+                                    <option value="20" >
+                    Dead Island                    </option>
+                                    <option value="24" >
+                    Dead Space 2                    </option>
+                                    <option value="93" >
+                    Destiny                    </option>
+                                    <option value="38" >
+                    Deus Ex: Human Revolution                    </option>
+                                    <option value="45" >
+                    Diablo III                    </option>
+                                    <option value="75" >
+                    Dishonored                    </option>
+                                    <option value="26" >
+                    Duke Nukem Forever                    </option>
+                                    <option value="55" >
+                    Gears of War 3                    </option>
+                                    <option value="69" >
+                    Halo 4                    </option>
+                                    <option value="56" >
+                    Hard Reset                    </option>
+                                    <option value="64" >
+                    I Am Alive                    </option>
+                                    <option value="79" >
+                    Injustice: Gods Among Us                    </option>
+                                    <option value="58" >
+                    Knights Contract                    </option>
+                                    <option value="89" >
+                    Krater                    </option>
+                                    <option value="42" >
+                    Left 4 Dead                    </option>
+                                    <option value="74" >
+                    Lost Planet 3                    </option>
+                                    <option value="51" >
+                    Lucius                    </option>
+                                    <option value="68" >
+                    Mass Effect 3                    </option>
+                                    <option value="28" >
+                    Max Payne 3                    </option>
+                                    <option value="70" >
+                    Mercenary Ops                    </option>
+                                    <option value="85" >
+                    Metal Gear Solid: Ground Zeroes                    </option>
+                                    <option value="50" >
+                    Metro: Last Light                    </option>
+                                    <option value="35" >
+                    Modern Warfare 2                    </option>
+                                    <option value="27" >
+                    Mortal Kombat                    </option>
+                                    <option value="54" >
+                    Onimusha 3: Demon Siege                    </option>
+                                    <option value="87" >
+                    Outlast                    </option>
+                                    <option value="82" >
+                    PlanetSide 2                    </option>
+                                    <option value="94" >
+                    Plants vs Zombies 2                    </option>
+                                    <option value="18" >
+                    Prey 2                    </option>
+                                    <option value="17" >
+                    Rage                    </option>
+                                    <option value="76" >
+                    Reset                    </option>
+                                    <option value="23" >
+                    Resident Evil: Operation Raccoon City                    </option>
+                                    <option value="31" >
+                    Resistance 3                    </option>
+                                    <option value="36" >
+                    Serious Sam 3: BFE                    </option>
+                                    <option value="63" >
+                    Shank 2                    </option>
+                                    <option value="86" >
+                    SimCity                    </option>
+                                    <option value="77" >
+                    Sniper Elite V2                    </option>
+                                    <option value="16" selected>
+                    Sobre o Projeto                    </option>
+                                    <option value="41" >
+                    Split/Second                    </option>
+                                    <option value="83" >
+                    Star Wars 1313                    </option>
+                                    <option value="32" >
+                    Star Wars: The Old Republic                    </option>
+                                    <option value="43" >
+                    StarCraft 2 - Heart of the Swarm                    </option>
+                                    <option value="25" >
+                    StarCraft 2 - Wings of Liberty                    </option>
+                                    <option value="34" >
+                    Street Fighter X Tekken                    </option>
+                                    <option value="91" >
+                    The Bureau: XCOM Declassified                    </option>
+                                    <option value="65" >
+                    The Last of Us                    </option>
+                                    <option value="71" >
+                    The Walking Dead                    </option>
+                                    <option value="84" >
+                    The WarZ                    </option>
+                                    <option value="39" >
+                    The Witcher                    </option>
+                                    <option value="66" >
+                    The Witcher 2: Assassins of Kings                    </option>
+                                    <option value="29" >
+                    Tom Clancy's Ghost Recon: Future Soldier                    </option>
+                                    <option value="48" >
+                    Tomb Raider                    </option>
+                                    <option value="57" >
+                    TrackMania 2: Canyon                    </option>
+                                    <option value="62" >
+                    Trine 2                    </option>
+                                    <option value="33" >
+                    Twisted Metal                    </option>
+                                    <option value="60" >
+                    Warhammer 40.000: Dawn of War II - Retribution                    </option>
+                                    <option value="44" >
+                    Warhammer 40.000: Space Marine                    </option>
+                                    <option value="80" >
+                    Watch Dogs                    </option>
+                                    <option value="72" >
+                    Worms Revolution                    </option>
+                                    <option value="81" >
+                    XCOM: Enemy Unknown                    </option>
+                                    </select></td>
+                <td width="5">&nbsp;</td>
+                <td><select name="id_categoria" id="id_categoria" style="width:250px" onchange="sgenImgCat(this.value)">
+                  <option value="">Selecione uma categoria</option>
+                  <optgroup label="Categorias Normais">
+                                    <option value="1" >
+                    Artwork                    </option>
+                                    <option value="9" >
+                    Concept Art                    </option>
+                                    <option value="10" >
+                    Diversos                    </option>
+                                    <option value="3" >
+                    Gameplay                    </option>
+                                    <optgroup label="Categorias Especiais">
+                                        <option value="7" selected>
+                      Imagens Artigos                      </option>
+                                        <option value="5" >
+                      Imagens Destaque                      </option>
+                                        <option value="8" >
+                      Imagens Notícias                      </option>
+                                        </optgroup>
+                  </select></td>
+                </tr>
+              </table></td>
+            <td background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+          </tr>
+          <tr>
+            <td width="2" background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+            <td height="26" background="../img/miolo/listagem/botoes_up_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="5">&nbsp;</td>
+                <td><a href="javascript:top.nova_imagem_edita('queued-photo-uploader-standalone-showcase-from-digitarald-de/index.html')"><img src="../img/miolo/listagem/bt_inserir_novo.jpg" width="91" height="26" border="0" /></a></td>
+                <td><img src="../img/miolo/listagem/botoes_div.jpg" width="6" height="26" /></td>
+                </tr>
+              </table></td>
+            <td width="2" background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+          </tr>
+          <tr>
+            <td background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+            <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                            <tr>
+                <td width="100" style="padding:5px"><table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                  <tr>
+                    <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1353510920.jpg" alt="" width="120" height="57" border="0" /></td>
+                    </tr>
+                  <tr>
+                    <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="46" style="padding-right:10px">&nbsp;</td>
+                        <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                    </tr>
+                  </table></td>
+                <td width="100" style="padding:5px">
+                                    <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1353510641.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1353510142.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1350349415.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1350349414.jpg" alt="" width="120" height="57" border="0" /></td>
+                    </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                    </tr>
+                  </table>
+                  </td>
+                </tr>
+                            <tr>
+                <td width="100" style="padding:5px"><table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                  <tr>
+                    <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1350349413.jpg" alt="" width="120" height="57" border="0" /></td>
+                    </tr>
+                  <tr>
+                    <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="46" style="padding-right:10px">&nbsp;</td>
+                        <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                    </tr>
+                  </table></td>
+                <td width="100" style="padding:5px">
+                                    <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1350349410.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1350349406.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1347674202.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1347674041.jpg" alt="" width="120" height="57" border="0" /></td>
+                    </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                    </tr>
+                  </table>
+                  </td>
+                </tr>
+                            <tr>
+                <td width="100" style="padding:5px"><table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                  <tr>
+                    <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1347673872.jpg" alt="" width="120" height="57" border="0" /></td>
+                    </tr>
+                  <tr>
+                    <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="46" style="padding-right:10px">&nbsp;</td>
+                        <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                    </tr>
+                  </table></td>
+                <td width="100" style="padding:5px">
+                                    <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1347673751.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1347673577.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1347673334.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1331741319.jpg" alt="" width="120" height="57" border="0" /></td>
+                    </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                    </tr>
+                  </table>
+                  </td>
+                </tr>
+                            <tr>
+                <td width="100" style="padding:5px"><table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                  <tr>
+                    <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1331741317.jpg" alt="" width="120" height="57" border="0" /></td>
+                    </tr>
+                  <tr>
+                    <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="46" style="padding-right:10px">&nbsp;</td>
+                        <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                    </tr>
+                  </table></td>
+                <td width="100" style="padding:5px">
+                                    <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1331741316.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1331741314.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1331741312.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1331741311.jpg" alt="" width="120" height="57" border="0" /></td>
+                    </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                    </tr>
+                  </table>
+                  </td>
+                </tr>
+                            <tr>
+                <td width="100" style="padding:5px"><table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                  <tr>
+                    <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1331741309.jpg" alt="" width="120" height="57" border="0" /></td>
+                    </tr>
+                  <tr>
+                    <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="46" style="padding-right:10px">&nbsp;</td>
+                        <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                    </tr>
+                  </table></td>
+                <td width="100" style="padding:5px">
+                                    <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1331686259.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1331685867.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1331685459.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1331685117.jpg" alt="" width="120" height="57" border="0" /></td>
+                    </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                    </tr>
+                  </table>
+                  </td>
+                </tr>
+                            <tr>
+                <td width="100" style="padding:5px"><table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                  <tr>
+                    <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1331683132.jpg" alt="" width="120" height="57" border="0" /></td>
+                    </tr>
+                  <tr>
+                    <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="46" style="padding-right:10px">&nbsp;</td>
+                        <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                    </tr>
+                  </table></td>
+                <td width="100" style="padding:5px">
+                                    <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1311552802.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px">                  <table width="0%" border="0" cellspacing="0" cellpadding="0" style="border:solid 1px #CFD0D2">
+                    <tr>
+                      <td width="120" height="24" bgcolor="#F4F4F4" style="padding:4px"><img src="../images/games/imagens/thumb/1311552584.jpg" alt="" width="120" height="57" border="0" /></td>
+                      </tr>
+                    <tr>
+                      <td height="27" style="padding-left:8px"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="46" style="padding-right:10px">&nbsp;</td>
+                          <td><a href="#" onclick="return confirm('Deseja excluir esta imagem do sistema?')"><img src="../img/miolo/listagem/bt_excluir.gif" width="48" height="15" border="0" /></a></td>
+                        </tr>
+                      </table></td>
+                      </tr>
+                    </table>
+                  </td>
+                <td width="100" style="padding:5px"></td>
+                <td width="100" style="padding:5px"></td>
+                </tr>
+                            </table></td>
+            <td background="../img/miolo/listagem/linha_lateral.jpg"><img src="../img/miolo/listagem/linha_lateral.jpg" width="2" height="4" /></td>
+            </tr>
+          </table></td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="10"><img src="../img/miolo/listagem/paginacao_esq.jpg" width="10" height="36" /></td>
+            <td background="../img/miolo/listagem/paginacao_bg.jpg">&nbsp;</td>
+            <td width="10"><img src="../img/miolo/listagem/paginacao_dir.jpg" width="10" height="36" /></td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+</body>
+</html>

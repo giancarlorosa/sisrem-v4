@@ -1,0 +1,294 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="02/12/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Eurogamer é primeiro site a indicar os melhores jogos do ano" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">A eurogamer.dk foi o primeiro site a revelar os melhores jogos de 2011 em todas as plataformas: PC, XBOX 360, PS3, WII, PSP e nos outros consoles.
+
+Abaixo listagem resumida dos games separados por suas respectivas categorias. Cada game foi classificado em Primeiro, Segundo e Terceiro lugar baseado na avaliação e em sua categoria.
+
+Você poderá conferir mais detalhes em: <a href="http://n4g.com/news/895663/game-of-the-year-2011-eurogamer-dk" target="_blank">N4G</a>
+
+<strong>Melhor Jogo de Tiro FPS de 2011</strong> 
+<strong>Primeiro Lugar:</strong> Battlefield 3
+<strong>Segundo Lugar:</strong> Call of Duty: Modern Warfare 3
+<strong>Terceiro Lugar:</strong> F.3.A.R
+
+<strong>Melhor Jogo de ação e aventura de 2011</strong>
+<strong>Primeiro Lugar:</strong> Batman: Arkham City
+<strong>Segundo Lugar:</strong> El Shaddai: Ascension of the Metatron
+<strong>Terceiro Lugar:</strong> The Legend of Zelda: Skyward Sword
+
+<strong>Melhor RPG de 2011</strong>
+<strong>Primeiro Lugar:</strong> The Elder Scrolls V: Skyrim
+<strong>Segundo Lugar:</strong> Deus Ex: Human Revolution
+<strong>Terceiro Lugar:</strong> Xenoblade Chronicles
+
+<strong>Melhor PUZZLE ADVENTURE</strong>
+<strong>Primeiro Lugar:</strong> Portal 2
+<strong>Segundo Lugar:</strong> LA Noire
+<strong>Terceiro Lugar:</strong> Where Is My Heart?
+
+<strong>Melhor Jogo de corrida de 2011</strong>
+<strong>Primeiro Lugar:</strong> Forza Motorsport 4
+<strong>Segundo Lugar:</strong> Trackmania 2: Canyon
+<strong>Terceiro Lugar:</strong> Shift 2 Unleashed
+
+<strong>Melhor Jogo de plataforma</strong>
+LittleBigPlanet 2
+Outland
+Rayman Origins
+
+<strong>Melhor RPG online</strong>
+<strong>Primeiro Lugar:</strong> Star Wars: The Old Republic
+<strong>Segundo Lugar:</strong> Rift
+<strong>Terceiro Lugar:</strong> Age Of Conan Unchained
+
+<strong>Melhor RTS</strong>
+<strong>Primeiro Lugar:</strong> Total War: Shogun 2
+<strong>Segundo Lugar:</strong> Warhammer 40.000: Dawn of War II - Retribution
+<strong>Terceiro Lugar:</strong> Tropico 4
+
+<strong>Melhor Jogo por download Digital</strong>
+<strong>Primeiro Lugar:</strong> Bastion
+<strong>Segundo Lugar:</strong> Renegade Ops
+<strong>Terceiro Lugar:</strong> From Dust
+
+<strong>Melhor TPS</strong>
+<strong>Primeiro Lugar:</strong> Uncharted 3: Drake's Deception
+<strong>Segundo Lugar:</strong> Warhammer 40.000: Space Marine
+<strong>Terceiro Lugar:</strong> Gears of War 3
+
+<strong>Melhor Jogo de Esportes</strong>
+<strong>Primeiro Lugar:</strong> FIFA 12
+<strong>Segundo Lugar:</strong> Football Manager 2012
+<strong>Terceiro Lugar:</strong> Madden NFL 12
+
+
+Outros Prêmios:
+
+<strong>Melhor produtora de jogos de 2011</strong>
+<strong>Primeiro Lugar:</strong>Bethesda
+<strong>Segundo Lugar:</strong>Valve
+<strong>Terceiro Lugar:</strong> EA
+
+<strong>Melhor versão demo</strong>
+<strong>Primeiro Lugar:</strong> Warhammer 40k: Space Marine
+<strong>Segundo Lugar:</strong> Renegade Ops
+<strong>Terceiro Lugar:</strong> FIFA 12
+
+<strong>Melhor som / ambiente</strong>
+<strong>Primeiro Lugar:</strong> Battlefield 3
+<strong>Segundo Lugar:</strong> The Elder Scrolls V: Skyrim
+<strong>Terceiro Lugar:</strong> Portal 2
+
+<strong>Melhor expressão grafica</strong>
+<strong>Primeiro Lugar:</strong> El Shaddai: Ascension of the Metatron
+<strong>Segundo Lugar:</strong> Child of Eden
+<strong>Terceiro Lugar:</strong> Uncharted 3
+
+<strong>Melhor expressão Musical</strong>
+<strong>Primeiro Lugar:</strong> The Elder Scrolls V: Skyrim
+<strong>Segundo Lugar:</strong> Dark Souls
+<strong>Terceiro Lugar:</strong> The Legend of Zelda: Ocarina of Time 3D
+
+<strong>Melhor atuação de voz</strong>
+<strong>Primeiro Lugar:</strong> Logan Cunningham (Bastion)
+<strong>Segundo Lugar:</strong> Stephen Merchant (Portal 2)
+<strong>Terceiro Lugar:</strong> Nolan North (Uncharted 3)
+
+<strong>Maior relevância</strong>
+<strong>Primeiro Lugar:</strong> Hitman: Absolution
+<strong>Segundo Lugar:</strong> Grand Theft Auto V
+<strong>Terceiro Lugar:</strong> Syndicate
+
+<strong>Desapontamentos do ano</strong>
+<strong>Primeiro Lugar:</strong> Duke Nukem Forever
+<strong>Segundo Lugar:</strong> Dragon Age II
+<strong>Terceiro Lugar:</strong> Rage
+
+<strong>PR flop deste ano</strong>
+<strong>Primeiro Lugar:</strong> O escândolo do hackeamento da Playstation Network
+<strong>Segundo Lugar:</strong> Duke Nukem Forever
+Kinect and Move
+
+<strong>Jogos atrasados</strong>
+<strong>Primeiro Lugar:</strong>Diablo III
+<strong>Segundo Lugar:</strong> Mass Effect 3
+<strong>Terceiro Lugar:</strong> Half-Life 2: Episode 3 </textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.nova_noticia_imagem_preview('pop-noticias-imagem-preview-115/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-noticias-edita-115-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="GameVicio" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.gamevicio.com/i/noticias/104/104125-melhor-jogo-do-ano-de-2011-eurogamer-dk/index.html" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="115" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

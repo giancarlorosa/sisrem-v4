@@ -1,0 +1,192 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="11/06/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Veja na íntegra a Microsoft na conferência da E3" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Dando continuidade a E3, a conferência da Microsoft, apesar de ter apresentado ótimos títulos e um belo show de Usher, deu bastante ênfase para seu conhecido Kinect e também apresentou seu novo projeto, o Smart Glass, uma resposta a criação do Wii U da Nintendo e o Air Play da Apple, com a promessa de aprofundar ainda mais a experiência do usuário.
+
+<[vid]195<[/vid]
+
+O Smart Glass vem com a proposta de criar um ecossistema de entretenimento, integrando conteúdo entre seu Xbox 360, PC, TV, Smartphones e Tablets, indo além do mundo dos games. Os primeiros detalhes sobre o projeto estão inclusos o compartilhamento de vídeos, músicas e outros conteúdos. Mas esta experiência é muito mais profunda. Na apresentação do projeto foi possível notar que o mapa de Westeros era mostrado no celular enquanto era assistido Game of Thrones através da app da HOB para Xbox. E não para por ai. Mesmo com controles de voz, é possível usar seu próprio Smartphone como controle para o Xbox, ou até mesmo a TV. É a Microsoft tentando eliminar de vez os convencionais controles.
+
+Ainda nesta linha da interatividade, o Kinect ganhou também algumas inovações, como comando de voz e conteúdos que vão além dos games, como serviços de filmes, esportes e músicas. Ao que parece, o acessório da Microsoft está dando um passo a mais para sua própria evolução.
+
+Mas não se preocupe que também houve lançamento na área dos games. Apesar deste grande destaque que o projeto Smart Glass recebeu, junto com as inovações para o Kinect, a Microsoft também liberou alguns títulos novos para apreciação.
+
+Um bom destaque foi para o saudoso Master Chief. Para quem não jogou os games da série não sabe o que está perdendo. Agora com gráficos remodelados e belíssimos cenários, aqueles que não tiveram a oportunidade de encarnar um dos personagens mais marcantes do games vão poder fazer isso em grande estilo. E para os que já conhecem, será a chance de voltar aos bons tempos, só que com uma engine completamente atualizada.
+Não podemos esquecer de Tomb Raider, um clássico. Após alguns títulos sem muita expressão, parece que nossa queria Lara Croft vai ganhar um Reboot. Seguindo os games de última geração, os cenários serão de tirar o fôlego de qualquer jogador. Mas um dos pontos que chamou bastante a atenção foi a relevância que seu personagem ganhou. Lara Croft perdeu aquele aspecto que modelagem fria e robótica para ganhar muito mais vida, apesar de alguns movimentos ainda parecerem um pouco estranhos.
+
+Também foi apresentado na conferência o novo título da Capcom, Resident Evil 6. É notável a modificação de seu gênero, perdendo a categoria Survivor Terror, e partindo mais para um game de ação em terceira pessoa. Depois de ter perdido muitos pontos com seu Resident Evil: Operation Raccoon City, agora tem uma nova chance de fazer a coisa certa. Mesmo não sendo mais a fórmula clássica que o consagrou, parece que baseado em seu quarto título, a jogabilidade melhorada, junto a excelentes gráficos e uma nova história, misturando personagens de vários títulos da série, prometem deixar em evidência este ótimo título que marcou gerações.
+
+Call of Duty: Black Ops 2 também deu as caras com um gameplay em um futuro não muito distante. Clichês?? demais? Talvez... mas uma coisa não se pode negar: Suas campanhas sempre foram extraordinárias. E seu novo título promete trazer toda esta qualidade Single Player que sempre tiveram, liderados ainda pelo famoso personagem Mason, protagonista do primeiro game. Apesar de ainda não apresentar uma engine nova, como os fãs esperam, o game promete ser muito intenso, com armas futuristas e também com opção de escolha de missões ao longo do jogo. Pelo menos ao que parece, será possível em certas ocasiões escolher o caminho a seguir.
+
+Splinter Cell também ganhou uma remodelagem em sua jogabilidade. Com a promessa de ser um dos games mais ambiciosos da série, o gameplay apresentado mostrou muito ação e uma novidade também: Kill in Motion. Você poderá marcar os inimigos e sair de seu cover, em câmera lenta, matando todos enquanto se movimenta. Com certeza muito interessante.
+
+E para finalizar, obviamente não poderíamos deixar de falar de Gears of War. Tendo sua trilogia finalizada parece que a Epic Games decidiu fazer algo comum nos cinemas, ou seja, criar o início da série, uma história antes do primeiro título. Para quem é fã de Gears of War, com certeza é uma ótima notícia, mas o que se pode esperar de histórias como esta? De qualquer forma, foi apresentado também seu novo multiplayer, que agora será baseado em classes de jogadores, seguindo a tendência do mercado.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="163" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

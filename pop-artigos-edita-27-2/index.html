@@ -1,0 +1,318 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_artigo(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro deste artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para este artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título deste artigo');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo deste artigo');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO ARTIGO</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="14/03/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td>
+          <select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>Giancarlo Pereira da Rosa</option>
+                    </select>
+		</td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="A espera do survivor ideal" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Zumbis sempre foram um tema de grande repercussão, principalmente se tratando de games. Dificilmente estas criaturas não nos proporcionam ótimas horas de jogo, com sua fórmula já bem conhecida. 
+
+Navegando pela web, me deparei com um infográfico da <a href="http://www.tecmundo.com.br/" target="_blank" title="TecMundo">TecMundo</a> muito interessante, onde apresenta 7 regras básicas para sobreviver a um holocausto Zumbi. Além de muito bem criado, também é bastante engraçado, lembrando muito o filme <b>Zumbilândia</b>.
+
+Mas a verdadeira questão que me veio a cabeça foi o porque as produtoras não investem em um survivor digno dos clássicos filmes de zumbis. Do que eles realmente tem medo?
+
+Será que um jogo criado a risca nestas regras não teria graça alguma? Vagar por horas sem qualquer tipo de ação, apenas procurando alimentos enquanto tenta se manter fora de perigo não parece uma fórmula que atraia aos gamers, consequentemente as produtoras, mesmo tendo como base o grande sucesso de <b>MineCraft</b>, onde o objetivo do jogo é simplesmente a exploração.
+
+De fato acredito que falta no mercado um bom survivor, que realmente seja desafiador, onde não exista apenas matança descontrolada de prodres, mas sim, jogar pensando a frente, poupando munição, procurando sempre uma forma de se manter a salvo.
+
+Uma das esperanças que tive foi o anúncio de <b>Dead Island</b>, onde justamente prometia tudo isso. Nada de heróis, nada de soldados super treinados, armados até os dentes, mas sim, pessoas comuns tentando sobreviver.
+
+Pena que a realidade foi bem diferente. Algumas das regras mais básicas, em se tratando do universo dos Zumbis, foram simplesmente ignoradas. Inovar sempre é importante, mas procure inovar com responsabilidade e sabedoria. 
+
+Então baseado neste ótimo infográfico, gostaria de idealizar, o que na minha opinião, seria um ótimo jogo de zumbi. 
+
+
+<[img]1545<[/img]
+
+Uma das regras mais básicas no universo dos Zumbis é o <b>Tiro na Cabeça</b>. Não há um filme, livro, que eu conheça, que esta técnica não seja indicada. 
+
+Mas <b>Dead Island</b> ignorou completamente esta regra. Mesmo armado com uma calibre 12, um tiro a queima roupa, diretamente na cabeça, não é o suficiente para estourar os miolos de um zumbi, o que na minha opinião, foi um erro imperdoável da produtora.
+
+Há muitos outros jogos de zumbis que também não é possível fazer isso, mas acredito que pela proposta inovadora de <b>Dead Island</b>, a crítica tem muito mais peso.
+
+Diferente da <b>Techland</b>, a <b>Valve</b> com seu glorioso <b>Left 4 Dead</b> acertou na mosca neste quesito. A mecânica de seu game é muito bem feita, principalmente se tratando dos tiroteios.
+
+<hr />
+
+<[img]1546<[/img]
+
+Muito comum em filmes, evitar aglomerações é vital para a sobrevivência em um holocausto Zumbi.
+
+Para a <b>Valve</b>, que acabei de elogiar, este ponto é simplesmente retirado. Em nome de seu tiroteio intenso, o game sempre acaba levando o personagem justamente para os centros mais populosos, afinal, você está lá justamente pela emoção, e não pela sobrevivência.
+
+Acredito que foram poucos os jogos que conheço, que presaram por este ponto. Talvez os primeiros <b>Resident Evil</b> fossem assim, pois como munição era realmente escassa, desviar de seus inimigos era uma vantagem e tanto.
+
+<hr />
+
+<[img]1547<[/img]
+
+Infelizmente, a fórmula mais procurada pelas desenvolvedoras é simplesmente ação. Apesar do anúncio de alguns títulos terem aparecido na mídia com muita força, esta é uma das regras que em jogos de zumbi nunca pude presenciar.
+
+Apesar de <b>Call of Duty - Black Ops</b>, em seu modo Zumbi, ser possível fechar as portas com madeira, para tentar atrasar o avanço do inimigo, não tive o prazer de experimentar nenhum jogo onde você tivesse que fortificar um abrigo para continuar vivo.
+
+Talvez uma das cenas que melhor poderia ilustrar o que penso seria uma fase de <b>Resident Evil 4</b>, onde você deve sobreviver a um ataque dos chamados <b>Ganados</b> dentro de uma casa, sendo possível empurrar móveis para as portas e tentar impedir o avanço do inimigo.
+
+<[vid]167<[/vid]
+
+Claro que não seria exatamente desta maneira minha ideia de fortificação, mas nem tudo está perdido. A pouco tempo, um game baseado no mundo de <b>Minecraft</b> foi anunciado com uma proposta muito interessante. Tendo poucas informações sobre este título, o que se sabe até agora é que tudo pode ser construído, e também destruído. 
+
+Este tipo de elemento, dentro de um survivor de grandes proporções, seria muito interessante, onde fortificar uma casa, por exemplo, seria excencial para passar uma noite seguro.
+
+<[vid]168<[/vid]
+
+<hr />
+
+<[img]1548<[/img]
+
+A utilização de veículos sempre foi um coadjuvante nestes tipos de história. Navegar de um ponto a outro do mapa, a procura de comida e suprimentos, geralmente é feito a pé, justamente para forçar o personagem a ter confrontos.
+
+<b>Dead Island</b>, por outro lado, mostrou uma proposta bem inovadora. No game você tem a possibilidade de utilizar veículos para buscar alimentos e outros suprimentos para os sobreviventes. 
+
+<hr />
+
+<[img]1549<[/img]
+
+Geralmente, uma única pessoa é capaz de acabar com hordas infinitas de inimigos. <b>Dead Island</b>, apesar de ter prometido justamente o contrário, mostra um personagem capaz de milagres, dignos do grande Deus dos filmes de ação. Para <b>Left 4 Dead</b> não é preciso nem lançar comentários.
+
+Hoje em dia, existem títulos que buscam justamente corrigir este ponto, como o exemplo de <b>I Am Alive</b>. No game você deve avaliar a situação e ver se realmente vale partir para o combate, pois dependendo, não será possível enfrentar todo mundo. A questão de ameaçar o inimigo, também é muito interessante.
+
+<b>The Last of Us</b> também traz uma temática bem parecida, pelo menos em seu trailer.
+
+<[vid]151<[/vid]
+
+
+Ainda sim não há um título específico de zumbis onde preza por esta regra.
+
+<hr />
+
+<[img]1550<[/img]
+
+Quanto esta regra não tenho como realizar muitos comentários. Apesar de ser muito feito em filmes, nos jogos ela não é muito vista. 
+
+Afinal de contas, quem vai querer manter um zumbi preso?
+
+<hr />
+
+<[img]1551<[/img]
+
+Mesmo presente na maioria dos survivors existentes hoje, esta regra não é bem aplicada nos jogos. Talvez tirando o primeiro <b>Redident Evil</b>, atualmente é possível carregar uma quantidade quase infinita de itens. Em <b>Dead Island</b>, o personagem parece ter um portal temporal para carregar todos os seus apetrechos. É possível carregar mais de 30 itens de uma vez só. Então onde está o elemento survivor aqui? 
+
+<hr />
+
+<[img]1544<[/img]
+
+<b>Então o que realmente quero?</b>
+
+Na minha opinião, um verdadeiro jogo de zumbi deveria seguir a seguinte fórmula:
+Cenário 100% aberto e livre para exploração, assim como acontece em <b>MineCraft</b>,  completamente desolado, sem qualquer contato com pessoas, afinal de contas, todas estão mortas. 
+
+Você é apenas uma pessoa comum, está sozinho e atordoado, não sabe o que fazer. Não sabe empunhar uma arma corretamente, ou fazer uma ligação direta em um carro. Mas nada que não possa ser aprendido.
+
+Talvez um belo exemplo disso fosse o método usado pela <b>Maxis</b> em <b>The Sims</b>, onde seus personagens estudavam, para aprender a fazer as tarefas. Porque não abrir o capô de um carro e tentar entender como ele funciona? Ou quem sabe ler um manual ou livro sobre mecânica para aprender sobre o funcionamento de um motor. Assim se ganha nível sobre itens aprendidos.
+
+Transformaria também a tarefa de ligar ou consertar itens em mini-games, como os que estão presentes em <b>BioShock</b>. Mini-games mais difícies que o normal, dependendo da complexidade do item. O personagem poderia aprender a ultrapassá-los com manuais que estariam espalhados pelo cenário. Assim torna o game mais interativo.
+
+<[img]1542<[/img]
+
+Ainda se baseando na produtora <b>Maxis</b>, acredito que seria interessante o personagens ter níveis físicos, como <b>saúde</b>, <b>fome</b>, <b>higiene</b>, <b>energia</b> e <b>psicológico</b>. Estes atributos dariam ao jogador outros objetivos além de apenas matar zumbis. A <b>fome</b> faria com que ele procurasse comida, o forçando a explorar áreas do mapa ainda desconhecidas. A <b>energia</b> o levaria a procurar um abrigo para passar a noite e descansar, pois dorminr na rua seria muito perigoso. A <b>higiene</b> estaria diretamente atrelada a <b>saúde</b>, e o <b>psicológico</b> poderia ser a capacidade do personagem de se manter bem diante das dificuldades, controlando assim suas emoções em situações de risco.
+
+<[img]1541<[/img]
+
+O jogo também não transformaria o personagem em algo <b>deuseficado</b>, ou seja, ele não faria nada que um ser humano normal não pudesse fazer. Além de limitações físicas, o personagem poderia apenas carregar um número limitado de itens, onde até mesmo o peso deles influenciara a forma como ele se movimenta. Adicionando estes elementos ao jogo, faríamos com que o personagem evitasse aglomerações, pois com reais limitações físicas, e itens escassos, pensaria 2 vezes antes de iniciar um confronto.
+
+Mesmo tendo falado tão mal sobre <b>Dead Island</b>, salvaria algumas mecânicas criadas por ele. Meu game seria em primeira pessoa, pois assim acredito que passa bem a sensação de estar inserido na história do jogo. Usaria também a forma como ele tratou a utilização dos veículos, como por exemplo poder transportar itens nos carros para um lugar seguro.
+
+<[vid]166<[/vid]
+
+Mas a mecânica de tiro eu importaria de <b>Dead Space</b>, onde atirar nos membros inferiores poderia atrasar o avanço do inimigo, mas nunca esquecendo, que com um pouco de habilidade, tiro na cabeça o torna extremamente fatal.
+
+É claro que armamento e munição seriam itens bem raros de serem encontrados, onde mesmo os tendo, talvez não valesse a pena realizar este disparo. Então apesar de ficar com a mecâmica de tiro de <b>Dead Space</b>, ainda sim acho que ficou muito interessante como foi tratado a luta corporral em <b>Dead Island</b>. Talvez uma combinação entre os dois seria perfeito.
+
+<[img]1540<[/img]
+
+E por fim, porque não poder encontrar outros sobreviventes? É claro que você estaria com seu emocional bem abalado, afinal de contas quanto tempo você passou se defendendo sozinho? E também quem garante que a pessoa não quer te eliminar para ficar com seus itens?
+
+<b>Em resumo:</b> 
+- Cenário 100% livre para exploração
+- Tiro em diferentes área do corpo teriam danos variados
+- Personagem evolui a medida que aprende coisas novas
+- Procurar comida e abrigo seriam o objetivo principal do jogo
+
+São estes tipos de escolhas e ações, que na minha opinião, faltam para trazer um verdadeiro survivor a todos que gostam de zumbis. Alguns podem até não concordar com minhas ideias, mas como comentei anteriormente, este é meu jogo ideal de zumbis.
+
+Gostaria de acreditar que o game <b>The Walking Dead</b> pudesse trazer tudo isso. Mas seguindo a lógica de que os games baseados em filmes e séries dificilmente ficam bons, e também pela pouca publicidade que ele vem recebendo, não acredito que seja desta vez que saia meu <b>Second Live</b> de zumbi.
+
+E você, tem alguma opinião diferente desta?
+<b>Compartilhe ela conosco!</b>
+
+Para quem quiser conferir o infográfico da TecMundo na íntegra, acesse o link abaixo:
+<a href="http://www.tecmundo.com.br/infografico/17404-como-sobreviver-a-um-ataque-zumbi-infografico-.htm" target="_blank" title="Como sobreviver a um ataque zumbi (infográfico)">http://www.tecmundo.com.br/infografico/17404-como-sobreviver-a-um-ataque-zumbi-infografico-.htm</a>
+
+Grande abraço
+<b>Equipe GameIntro.</b></textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="TecMundo" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.tecmundo.com.br/infografico/17404-como-sobreviver-a-um-ataque-zumbi-infografico-.htm" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="27" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

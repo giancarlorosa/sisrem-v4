@@ -1,0 +1,52 @@
+/* ######################################################################################################## */
+/* ############                                                                                ############ */
+/* ############   ESTILOS DOS ITENS DO CABEÇALHO                                               ############ */
+/* ############                                                                                ############ */
+/* ######################################################################################################## */
+
+	.campo_nome { /*estilo dos nomes dos campos*/
+		font-family:Tahoma, Geneva, sans-serif;
+		font-size:10px;
+		font-weight:bold;
+		color:#092E48;
+		display:block;
+		padding:15px 0 3px 3px;
+	}
+	
+	.clean_input { /*estilo dos botões sem estilo, como botões em imagens*/
+		padding:0;
+		border:none;
+	}
+	
+	input { /*estilo dos inputs do site*/
+		padding:4px;
+		font-family:Verdana, Geneva, sans-serif;
+		font-size:11px;
+		color:#333;
+		border:solid 3px #CCC;
+	}
+
+	select { /*estilo dos inputs do site*/
+		padding:4px;
+		font-family:Verdana, Geneva, sans-serif;
+		font-size:11px;
+		color:#333;
+		border:solid 3px #CCC;
+	}
+	
+	textarea { /*estilo dos inputs do site*/
+		padding:4px;
+		font-family:Verdana, Geneva, sans-serif;
+		font-size:11px;
+		color:#333;
+		border:solid 3px #CCC;
+	}
+
+	/* ############################################################################################## */
+	/* ##################################################   fim da área de opções do usuário logado   */
+	
+									  /*   ###   ###   ###   ###   */
+	
+	/* ############################################################################################## */
+	/* ############   Menu principal do sistema                                          ############ */
+	/* ############################################################################################## */

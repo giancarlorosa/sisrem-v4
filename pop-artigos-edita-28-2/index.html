@@ -1,0 +1,382 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_artigo(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro deste artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para este artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título deste artigo');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo deste artigo');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO ARTIGO</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="20/05/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td>
+          <select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>Giancarlo Pereira da Rosa</option>
+                    </select>
+		</td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="A verdade por trás do final de Mass Effect 3" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Uma onda de comentários negativos fez com que fãs da série procurassem respostas para um final sem nexo  e lacunas no final de Mass Effect 3. E o que isso resultou? Em uma teoria muito bem amparada. Mas para conhecê-la você terá que acompanhar nossa matéria até o final e tirar suas próprias conclusões.
+
+Mas tome muito cuidado, você que ainda não finalizou o jogo. Todo o texto abaixo é baseado em SPOILERS. Por isso, caso você ainda não tenha terminado o game, NÃO CONTINUE LENDO ESTA MATÉRIA! 
+
+Para os demais, aproveitem o texto, e não deixem de comentar no final!.
+
+<hr style=border:solid 1px #fff; margin:0 />
+
+<[img]1723<[/img]
+
+<hr style=border:solid 1px #fff />
+
+Em novembro de 2007, a Bioware lança um dos jogos que posteriormente, seria marca registrada de sua empresa. Seu enredo passa em 2183, 35 anos após a raça humana ter descoberto em marte, ruinas de uma antiga raça exploradora, chamada de Protheans.
+
+Baseando-se nesta tecnologia recem descoberta, a humanidade aprendeu os segredos da física de massa e elemento zero, desbloqueando viagens mais rápida que a velocidade da luz. Assim deu-se início a uma jornada pelas estrelas, conhecendo outras raças e estabelecendo uma nova sociedade.
+
+Você acaba assumindo o personagem Shepard, Comandante da nave SSV Normandy, responsável pela missão de recuperar uma recente descoberta Prothean no planeta Eden Prime. A missão era para que Shepard pudesse se adaptar ao seu novo cargo de Espectro (Spectre), mas descobre-se que há uma nave alienígena não identificada realizando ataques à colônia.
+
+É a partir deste momento que começa a jornada de um dos personagens mais marcantes do mundo dos games.
+
+A proposta da Bioware era muito boa. Game baseado em uma triologia, onde cada decisão que seu perosnagem toma, influencia diretamente o conteúdo do enredo. No final de cada game, é possível guardar seus Saves, para importar no próximo título, dando assim, continuidade a sua história.
+
+O anúncio do terceiro título da série deixou muitos fãs em alvoroço, pois era dito pela Bioware, o fim da triologia, colocando um ponto final na história do protagonista Shepard, e toda sua tripulação. Mas ao que parece, alguma coisa não saiu como esperado.
+
+Após vários jogadores terem finalizado a triologia, uma onda de comentários negativos começou a inundar a rede. A principal reclamação era de que o final não possuia nexo algum. As escolhas feitas por Shepard nos título anteriores pareciam não surtar efeito no último game.
+
+Mas toda esta polêmica fez com que fãs da série realizassem uma investigação, juntando vários documentos espalhados pela internet, estudando acontecimentos dos títulos anteriores, e até mesmo comentários da EA no Twitter e Facebook. O resultado: Uma teoria que pode ser a chave para responder todas as suas perguntas.
+
+Por isso, a GameIntro vai expor cada uma delas nesta matéria e comentar sobre a verdadeira história por trás do final de Mass Effect 3.
+
+Primeiramente, assista aos 2 vídeos que expõem estas teorias. Não deixe de assistir até o final.
+
+<hr style=border:solid 1px #fff />
+
+<[vid]186<[/vid]
+
+
+<[vid]187<[/vid]
+
+<hr style=border:solid 1px #fff />
+
+A questão mais relevante desta matéria é: Porque a Bioware, simplesmente fez um final ruim, completamente sem nexo, para um de seus melhores games? Por talvez ser um FINAL FALSO? Sim, é bem possível que o final apresentado para Mass Effect 3 ainda não seja definitivo, podendo, na forma de uma DLC, acessar o verdadeiro desfecho do memorável personagem Shepard.
+
+Então como explicar todas a lacunas abertas em seu enredo?
+
+Após muito estudo de fãs espalhados pela rede, uma teoria foi levantada e muito bem sustentada, pode fechar, se não todas, as questões que ficaram em aberto. 
+
+E qual seria esta teoria? 
+Teoria de que Shepard viesse sofrendo um longo processo de Doutrinação (Indoctrination), assim como aconteceu com Saren, no primeiro título.
+
+Mas como podemos sustentar esta teoria?
+Seguindo os fatos apresentados:
+
+<[img]1706<[/img]
+
+Em Mass Effect 3, Shepard está sob forte pressão. Durante toda sua jornada, ele teve contato com vários dispositivos Reapers e também enfrentou muitos inimigos doutrinados. Mas a medida que a invasão se torna mais presente, sua alucinações começam a ficar mais fortes. 
+
+Nas sequências iniciais do jogo, Shepard é o único capaz de avistar uma criança, que a princípio corre para uma porta que está trancada. Apesar de não ser algo extremamente fora do comum, o que se segue é um Harbinger atacando o prédio com o menino ainda lá dentro. Não haveria como uma pessoa ter sobrevido. Mesmo assim, Shepard conversa com ele em um duto de ar, onde posteriormente Anderson o interrompe, avisando que não há tempo a perder.
+
+<[img]1697<[/img]
+
+Como seria possível em uma sala tão pequena quanto aquela, Anderson não notar a presença do menino? Perceba também que ao ser interrompido, Shepard escuta o som de um Harbinger ao fundo. Na verdade o menino é uma ilusão, e Anderson, ao tê-la interrompido, faz com que Shepard a rejeite.
+
+Outro fato muito interessante é na cena do resgate, onde novamente Shepard parece ser o único que vê o menino. Todas as outras pessoas, principalmente os soldados que faziam a evacuação, sequer notaram sua presença. Seria possível ninguém tê-lo ajudado a embarcar? Principalmente soldados, que são treinados a amparar os mais fracos.
+
+<[img]1698<[/img]
+
+Logo após o embarque, as duas naves de transporte são destruidas, com o menino abordo de uma delas. Tudo isso na verdade não passa de uma intenção dos Reapers de enfraquecer a sua força de vontade, dando a impressão de que não há esperança de sucesso. 
+
+O processo de doutrinação é lento, mas a medida que a invasão avança, Shepard começa a ter pesadelos com o menino, que representa aqueles que não podem ser defendidos, fazendo com que sua mente comece a se dividir, o deixando mais sucetível a indicações.
+
+Os pesadelos de Shepard são basicamente projeções Reapers feitas para enfraquecer sua força de vontade. Note que cada vez que você sofre uma perda muito grande, ou enfrenta uma batalha muito dura, os pesadelos ficam mais fortes.
+
+Em seu último pesadelo, Shepard, ao alcançar o menino, se vê em chamas junto a ele. Este é um aviso de seu subconsciente, o alertando que seguir o menino o levará a morte.
+
+<[img]1699<[/img]
+
+Mas as cenas que mais sustentam estas teorias estão na parte final do game. No último ataque, que você participa junto ao esquadrão Hammer, ele acaba sendo totalmente dizimado. Então ai começam todas as contradições.
+
+<[img]1701<[/img]
+
+Se o conduinte é o único meio que possibilita a infiltração de forças aliadas dentro de Citadel, porque eles simplesmente não colocaram todas as suas forçara para defendê-lo? Uma outra questão que também deve ser levada em consideração é, se Illusive Man avisou aos Reapers de que Crucible estava pronto, porque eles levaram Citadel para terra e ainda ligaram o conduinte a ele?
+
+Veja que ao ter todo seu esquadrão dizimado, o único Harbinger que defendia o conduinte, simplesmente vai embora, onde propositalmente, sua câmera mostra isso.
+
+<[img]1702<[/img]
+
+Agora, tendo todas sua importância, as únicas forçar terrestres que o defendiam o conduinte eram 3 Husks e um Marauder Shield.
+
+Isso tudo acontece porque a partir do ataque do Harbinger, NADA É REAL, são todas alucinações na mente de Shepard. Note que ao ser atingido, após se levantar, é possível ver as árvores que estavam presentes em seus pesadelos, assim como o movimento em câmera lenta. 
+
+Você está com uma pistola, que possui munição infinita, e que não precisa ser recarregada, além de ser possível vencer um Marauder Shield com apenas alguns disparos.
+
+Tudo isso é uma batalha na mente de Shepard contra o processo final de doutrinação.
+
+Assim que ele alcança o conduinte, ele consegue contato com Anderson. Mas como isso é possível se, provavelmente o dano em seu traje deva ter impossibilitado também o uso de seu rádio? Note também que Shepard acha muito familiar todo este ambiente.
+
+<[img]1707<[/img]
+
+Na verdade este foi um cenário montado pela ilusão Reaper, com todos os lugares que ele já conheceu, para se sentir mais familiarizado, tanto que é possível notar semelhanças com a Nave Coletora, a nave do Shadow Broker e com a própria Citadel.
+
+Ao cruzar o único corredor que leva para a sala de comando, Shepard encontra Anderson, mas ele não conseguiu acessar os controles. Isso porque Illusive Man passou a controlar seu corpo. É importante salientar que não há registros de que uma pessoa doutrinada possa controlar outros corpos. Então o que está acontecendo?
+
+Neste momento a mente de Shepard está lutando contra o processo de doutrinação. Anderson é o lado que ainda resiste ao processo, indicando que o único meio de vencer é a destruição dos Reapers, e Illusive Man é a parte da mente de Shepard que já é controlada, onde por meio de indicações, tenta mostrar que o poder dos Reapers é inigualável, sugerindo que controlá-los é sua melhor escolha.
+
+Veja que ao entrar na sala, uma nuvem negra ofusca sua visão, e você passa a ter fortes dores de cabeça. É o processo de doutrinação tentando dominar sua mente.
+
+<[img]1703<[/img]
+
+Mas a mente de Shepard é muito forte, onde os Reapers não vão conseguir convencê-lo a render-se. 
+
+Na cena em que Illusive Man ameaça matar Anderson, caso você deixe ele morrer, em seguida você morre também, e mesmo tendo o caminho livre, Illusive Man não da atenção aos controles. Mas afinal, controlar os Reapers não é tudo o que ele queria? 
+
+<[img]1704<[/img]
+
+Quando você se nega a resgatar a parte de sua mente que ainda resiste a doutrinação, você está desistindo de si mesmo, tendo sua mente quebrada. Para os Reapers, um Shepard pela metade não vale em nada.
+
+Mas caso de você consiga persuadir Illusive Man a cometer suicídio, você está enfraquecendo o poder que os Reapers tem sobre você. Esta é uma das últimas armadilhas da doutrinação, pois ao cometer suicídio, Shepard acha que venceu, e acaba baixando a guarda, deixando brecha para a última investida dos Reapers em dominá-lo.
+
+E por fim, na outra opção, Shepard quase pode ver através da ilusão, então os Reapers o forçam a tomar uma decisão, fazendo com que atire em Illusive Man. Mas, de qualquer forma, a parte que resiste ao processo já está muito enfraquecida.
+
+Neste ponto você acha que todo o mal já passou, ficando em paz com sua consciência. Quando Anderson morre, a parte de sua mente que lutou contra a doutrinação e sua força de vontade se fundem. Pode-se notar que você possui um ferimento no mesmo lugar onde atirou em Anderson. Isso significa que sua mente e sua força de vontade estão feridas. Mas os Reapers ainda tem uma última armadilha para aproveitar este momento que você está enfraquecido e de guarda baixa.
+
+<[img]1708<[/img]
+
+Os Reapers usam a voz de Hackett para convenser Shepard de que a chave para a vitória está com você, apelando para seu senso de heroismo. Mas como poderia Hackett saber que Shepard tinha conseguido entrar em Citadel, se ninguém conseguiu chegar até lá? E como seu rádio ainda funciona?
+
+É agora que você enfrenta seu teste final. Os Reapers ainda tentarão mais uma vez, doutrinar você. Neste momento, para resistir finalmente ao processo de doutrinação, é preciso que você continue seu caminho para destruir os Reapers.
+
+No texto que descreve o que são os Reapers, o narrador comenta: 
+<i>O processo de doutrinação é responsável por corromper a mente dos orgânicos, onde suas sugestões podem manipular sua vítimas a trair amigos, acreditar em inimigos ou ver os Reapers como entidades sobrenaturais.</i>
+
+E como Shepard vê o catalizador? Como uma entidade que mora dentro da Citadel.
+
+Os Reapers vem manipulando Shepard usando a ilusão de um menino que simboliza aqueles que não podem ser defendidos.
+
+<[img]1705<[/img]
+
+Escute com atenção a fala do menino. Note que sua voz é a mistura entre a voz masculina e feminina de Shepard.
+
+Ao olhar para fora, você percebe que a batalha ainda não acabou. Os Reapers não foram capazes de quebrar sua força de vontade. Por este motivo que eles criaram sua última armadilha, para tentar convencê-lo a aceitar o processo de doutrinação.
+
+Primeiramente eles criam 3 opções para sua escolha. As duas primeiras são referentes a destruição dos Reapers, e a controlá-los.
+
+<[img]1709<[/img] 
+
+O Deus Menino fala que sua Solução para o caos pode não funcionar para o próximo ciclo, por este motivo disponibiliza a opção de você destruir os Reapers, mas ele mente para você. Fala que além dos Reapers, toda a vida sintética será destruída, inclusive você, que também possui partes sintéticas. Mas que mesmo assim a paz não irá durar, e o caos voltará.
+
+Shepard em uma cena anterior comentou que iria vencer esta gerra sem sacrificar as almas de nossas espécies, inclusive das sintéticas. Por este motivo que os Reapers mentem para você, o fazendo acreditar que os efeitos colaterais podem ser muito maiores do que os aceitáveis.
+
+Então eles também dão a escolha de controlá-los, onde teóricamente você iria tirar de campo todas as unidades Reapers. Mas não é possível controlar aquilo que já controla você. Ao escolher esta opção você está aceitando o processo de doutrinação.
+
+E a terceira opção você também aceita o processo de doutrinação, uma vez que aceita a fusão do código Reaper em todos os seres biológicos.
+
+O único caminho que pode salvá-lo deste processo e o caminho vermelho, onde no final você acaba rejeitando todo o processo de doutrinação e acaba acordando na terra, dando seu último suspiro.
+
+<[img]1710<[/img] 
+
+Note principalmente estes pontos: Ao escolher as opções verde e azul, seus olhos ficam idênticos aos olhos das pessoas que sofreram o processo de doutrinação, assumindo que você acabou de finalizar o processo. Quando você seleciona a opção vermelha seus olhos se mantem normais, indicando que o processo foi rejeitado.
+
+Outro truque usado para tentar enganá-lo foi a inversão das cores das opções. Os Reapers colocaram como Vermelho (renegado), sua destruição, e Azul (Paragon) controlá-los. Isso porque elem querem que você faça a escolha baseado em seus princípios.
+
+Mas porque os Reapers disponibilizaram a opção de rejeitar o processo de doutrinação? Caso esta opção não existisse, Shepard poderia ver através da ilusão e rejeitar todo o processo de doutrinação.
+
+<[img]1713<[/img]
+
+Apesar de todas estas teorias, ainda sim, alguns pontos da história não conseguem ser explicados. Como exemplo, porque, ao final do processo de Doutrinação, os Reapers lhe mostram as consequências de sua escolha? Ou como Joker aparece em uma planeta junto de todo seu esquadrão? Eles não estavam na terra, combatendo, junto com você, os Reapers?
+
+A princípio estas são todas alucinação que Shepard teve, um sonho sobre a esperança de ter todas as raças juntas, em paz, porque sem esperança não somos nada. Talvez sem estes sonhos, os Reapers não capazes de manter a doutrinação em Shepard, aquele que resistiu a tanto tempo.
+
+Mas é claro que são apenas TEORIAS. Não há nada confirmado sobre este assunto. A Bioware não se pronunciou, de qualquer forma, sobre todos estes questionamentos. Então é possível ser apenas delírios de fãs tentando achar uma saída mais aceitável para um final ruim?
+
+Sim, mas acredito que negar todas estas evidências é fechar os olhos para o que parece óbvio. O mais estranho é, sendo toda esta história verdadeira, como a Bioware assume uma estratégia de marketing tão arriscada para seu game, podendo receber retalhação de seus fãs a novos jogos da série?
+
+O fato é que o Twitter da empresa sustenta ainda mais estas teorias. Talvez sem a intenção, a Bioware confirmou que mais conteúdo Single Player está para vir em formato DLC, onde seu próprio Twitter pode ser considerado como um log de desenvolvimento do game.
+
+<[img]1721<[/img]
+
+<[img]1720<[/img]
+
+<[img]1719<[/img]
+
+<[img]1718<[/img]
+
+<[img]1717<[/img]
+
+<[img]1716<[/img]
+
+<[img]1715<[/img]
+
+Com todos estes comentários é fácil pensar que toda esta teoria pode ser, sem dúvidas, verdadeira.
+
+Agora vamos supor que tudo isso seja realmente verdadeiro.Contando com isso, poderíamos dizer que foi um dos melhores jogos que já tivemos o prazer em jogar, mesmo com todos estes pontos controversos. E porque?
+
+É simples. Apenas pelo fato do game ter apresentado algo diferente de todos os outros jogos. Um final padrão onde o mocinho vence, e todos ficam felizes. Além de complexo, o final do jogo parece profundo. Uma batalha mental para tentar resistir a um processo de doutrinação. Mass Effect, neste sentido, não seria mais um game onde seu único objetivo é atirar e estraçalhar inimigos, mas sim, teria uma proposta bem mais poética.
+
+Então o que podemos esperar?
+Quem sabe se Shepard virar um novo Saren? Doutrinado, sob o comando dos Reapers, alguém de seu esquadrão teria que tomar seu lugar e virar um novo heroi. Poderíamos dar este cargo para Garrus, aquele que muitos chamam de O Cavaleiro das Trevas (The Dark Knight).
+
+Não há como saber, apenas teorizar. Como um amigo meu comentou, o final de Mass Effect 3 parece muito com a série Lost. O mais legal não era a série em si, mas o que os fãs teorizavam pela rede, o que no fim, acabou por influenciar o final da série.
+
+Espero que a Bioware tenha personalidade para dar sua própria versão do final.
+
+<hr style=border:solid 1px #fff />
+
+E você, o que achou de tudo isso?
+Seriam falsas esperanças de fãs em dar um final mais decente para o game, ou tudo isso faz sentido?
+Deixe seu comentário sobre o assunto.
+Não deixe também de votar em nossa enquete <a href="http://www.gameintro.com.br/" target="_blank">clicando aqui</a></textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="28" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

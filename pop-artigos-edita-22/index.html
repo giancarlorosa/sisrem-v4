@@ -1,0 +1,221 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_artigo(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro deste artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para este artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título deste artigo');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo deste artigo');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO ARTIGO</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="26/04/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td>
+          <select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>Giancarlo Pereira da Rosa</option>
+                    </select>
+		</td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Jogos violentos versus a mídia sensacionalista" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Abril foi um mês trágico para todo o Brasil com a triste notícia do massacre em Realengo. Um jovem de 25 anos, armado com 2 revolveres entra e mata 11 crianças inocentes, com tiros na cabeça. Crianças feridas chamam a polícia que conseguem impedir que este desastre fosse maior.
+
+Lembro como se fosse neste momento que logo após ler esta notícia comentei com um colega de trabalho que no fim das contas a culpa de toda esta fúria, toda esta psicopatia cairia sobre os games onde se concretizou, como em um ato profético.
+
+Logo após o ocorrido o jornal O Globo lançou uma matéria tendenciosa onde dava a entender que o atirador teria sido influenciado por jogos violentos, mas logo após muitas reclamações da comunidade gamer teve sua matéria editada.
+
+A mídia ainda não satisfeita com o ocorrido aproveita este momento para expressar sua opinião sobre o caso, onde navegando pela web nesta segunda-feira, 25 de abril, me deparei com uma matéria do portal r7 sobre a influência de jogos violentos sobre os jovens. Assim como a matéria do O Globo, a matéria da Record da a entender que o assassino foi motivado por jogos violentos.
+
+<[vid]57<[/vid]
+
+Assim como acredito que todos devem ter suas opiniões respeitadas, gostaria de me expressar. Na minha humilde opinião, tanto a Globo quanto a Record estão aproveitando o momento infame para atacar a comunidade gamer com alegações infundadas e imbecis, tentando trazer a verdade para o seu lado e gerar muita polêmica apenas para conseguir algumas migalhas na audiência.
+
+Lamento muito ter que ler matérias deste nível de jornais que considero ser de grande alcance nas massas, passando para pessoas, talvez mais leigas, a impressão que seu filho se tornará um serial killer ao jogar jogos do tipo Modern Warfare ou GTA. Por este motivo convido os repórteres para conhecerem um pouco mais do que falam.
+
+Se, neste caso, os jogos influenciassem tanto assim na formação do caráter dos jovens abro aqui um alerta. Atualmente, espalhados pelo mundo, temos no mínimo 80.000 desequilibradas mentais arquitetando uma nova chacina. Este cálculo se deve ao fato de Modern Warfare 2 já ter marcado 8 milhões de usuários logados nos primeiros 5 dias após seu lançamento. Vamos lembrar que este título causou muito polêmica por trazer uma chacina em uma de suas fases.
+
+<[vid]58<[/vid]
+
+Tomando por este número vamos supor que apenas 1% de todos estes gamers se tornassem influenciados pelo game, quantos psicopatas teríamos a solta?
+
+Após várias pesquisas na web descobri que depois de estudar este assunto por quinze meses, uma comissão de senadores dos Estados Unidos rendeu-se à evidência de que, sozinha, a exposição à pancadaria nos videogames não motiva a criança a cometer atos de violência, mas advertiu, é preciso escolher os games adequados para cada faixa etária. Os muito pesados não seriam indicados para as crianças mais novas.
+
+Fato é que são muitos poucos os brasileiros que sabem que todos os jogos comercializados possuem sua faixa etária, e alguns poucos que conhecem apenas ignoram este fato e disponibilizam para seus filhos, muitos vezes menores de 10 anos, jogos que são indicados para maiores de 18 anos.
+
+A questão é que o que cria um monstro não é um jogo violento, tão pouco um filme ou livro, mas sim a sociedade que humilha aqueles que são diferentes, que os exclui. O assassino não decidiu matar todos porque gostava de jogar um CS, ou porque aprendeu a jogar GTA, ele matou porque sofreu por anos calado enquanto todos os excluíam e o humilhavam.
+
+Não estou aqui dizendo para liberar a venda de jogos no Brasil sem qualquer regulamentação. Acho que ao invés de nossos políticos ficarem sentados aprovando aumentos de salário astronômicos, enquanto nossa segurança e nossa saúde se afunda cada vez mais, eles poderiam fiscalizar melhor a venda de jogos eletrônicos em nosso país, multando estabelecimentos que não cumprem com as leis, vendendo jogos adultos para crianças.
+
+Também acho que os pais deveriam conversar mais com seus filhos sobre este assunto, mostrar para eles o que é certo e errado, mostrar que tal jogo não é indicado para ele. Deveriam também orientá-los a não trocar o tempo com seus amigos, jogando, se exercitando, por horas intermináveis na frente de um vídeo game, pois uma das melhores fases da vida é quando conhecemos nosso amigos de infância, aqueles que ficarão na memória, e aqueles que irão lhe acompanhar por muitos e muitos anos. A exclusão, mesmo que nos proporcionando bons amigos virtuais, não faz bem para a formação do caráter de um jovem.
+
+O ponto alto deste artigo não é sobre como as mídias tratam os jogos violentos, mas sim como elas criam matérias tendenciosas sobre o assunto, aproveitando o ocorrido para criar um sensacionalismo a fim de aumentar alguns pontos de audiência em uma guerra de emissoras.
+
+Concordo e muito com muitos gamers que expressaram sua indignação, concordo também com o jornalista Guilherme Guedes que fala, e fala muito bem sobre o assunto, dando uma opinião clara e objetiva sobre ela.
+
+<[vid]59<[/vid]
+
+Peço a comunidade gamer que não deixe que matérias tendenciosas como estas se espalhem pela rede sem que nós façamos bastante barulho e mostrar que eles estão errados em pensar que ficaremos calados enquanto lemos estas bobagens que são publicadas por matérias sensacionalistas e jornalistas sem informação.
+
+Espero sinceramente que principalmente a Globo e a Record tenham acesso a este texto e aos comentários de todos os gamers do Brasil e reflitam muito antes de publicarem tal matéria.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.novo_artigo_imagem_preview('pop-artigos-imagem-preview-22/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-artigos-edita-22-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="22" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

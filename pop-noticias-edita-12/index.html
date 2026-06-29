@@ -1,0 +1,221 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="28/03/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Enfurecido e acelerado!" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">A PAX East está se consolidando como um dos melhores eventos de video games do ano. A feira tem trazido vários anúncios exclusivos e inúmeras demonstrações de jogos. Este ano não foi diferente e o evento, que rolou entre os dias 11 e 13 de março, trouxe grandes novidades.
+
+A bola da vez foi Rage  novo título dos criadores de Doom. Durante a feira, os representantes da id Software, desenvolvedora do jogo, realizaram uma demonstração de 40 minutos, esmiuçando vários elementos da jogabilidade.
+
+<[vid]24<[/vid]
+ 
+<b>Tour pela Wasteland?</b>
+O primeiro impacto da demonstração veio justamente com as primeiras imagens do jogo. Rage apresentou gráficos de alta qualidade que retratam com muita beleza até mesmo a inóspita Wasteland  cenário do jogo.
+
+Céu azul, superfícies detalhadas  com texturas convincentes  e animações bem trabalhadas (especialmente a sincronia labial dos modelos) criam um ambiente de jogo vivo e muito envolvente. Enfim, Rage é muito atraente, mas será que a sua jogabilidade é tão boa quanto os visuais?
+
+A id Software aposta em uma mistura de tiro em primeira pessoa e RPG. Assim, o jogador poderá explorar o cenário, interagir com NPCs e até mesmo personalizar o seu arsenal, construindo e aprimorando itens com peças encontradas pelo caminho.
+
+O sistema é bem interessante e realmente confere uma dinâmica diferenciada ao que seria apenas mais um jogo de tiro. Em Rage, além de se preocupar em com manter sua arma sempre carregada, você também deve estar sempre procurando novas formas de aprimorá-la, tornando-a mais letal. 
+
+Por sinal, o arsenal de Rage é realmente impressionante e, além dos equipamentos tradicionais (rifles, pistolas e escopetas), você também encontrará alguns itens diferentes, como o wingstick  um misto de bumerangue e glaive (como o de Dark Sector).
+
+Se você assistiu ao filme Mad Max 2 deve se lembrar do Garoto-Fera, pois o menininho carregava um bumerangue de lâminas afiadas, exatamente como o wingstick. Durante a demonstração realizada na PAX East, o representante da id Software mostrou como o brinquedo é capaz de decepar os inimigos, deixando para trás apenas uma grande fonte de sangue.
+
+Por sinal, todas as mortes em Rage são bem interessantes,afinal de contas, estamos falando dos mesmos desenvolvedores de Doom. Poças de sangue, membros decepados e até mesmo explosões de corpos serão algo comum ao longo do jogo.
+
+Mas os equipamentos de Rage não se resumem apenas a armas. O título também traz uma grande variedade de acessórios extremamente úteis, como o lock grinder. Se você odeia perder tempo arrombando fechaduras, o lock grinder é a ferramenta ideal, pois simplesmente destrói qualquer tranca.
+
+Outros apetrechos interessantes incluem sentry turret (metralhadoras de segurança) e carrinhos de controle remoto carregados de explosivo. Estes itens ficam atrelados ao direcional, assim, você pode designar vários objetos para os atalhos  deixando tudo muito ágil e personalizado.
+
+ 
+<b>A fúria</b>
+A conferência da id Software na PAX East revelou vários atributos de Rage, no entanto, também evidenciou alguns de seus defeitos. Se o combate armado é um dos pontos altos do jogo, a ação desarmada deixa muito a desejar.
+
+As lutas corpo a corpo (melee) são naturalmente complicadas de serem bem representadas em jogos de tiro em primeira pessoa e Rage não consegue quebrar este paradigma. Durante a demonstração, ficou claro que o sistema não é nada atraente, as animações são rígidas e a movimentação não agrada nem um pouco.
+
+A demo apresentada durante o evento também confirmou que o protagonista é mudo, ou seja, os diálogos do seu personagem não possuem dublagens, e para piorar tudo, você não pode escolher as falas. Em suma, a impressão de que Rage traria um esquema semelhante ao de Fallout 3 foi definitivamente descartada.
+
+Por fim, a demo também trouxe outra pequena decepção. A inclusão de veículos era outro grande atrativo do jogo, todavia, a experiência parece meio deslocada. Ação sobre rodas em um cenário pós-apocalíptico é algo extremamente natural e interessante (vide a cinessérie Mad Max).
+
+Porém, quando se está correndo em veículos improvisados por terrenos irregulares, você não espera encontrar ícones coloridos e peripécias à la Mario Kart e é exatamente isto que foi demonstrado durante a PAX East. Todavia, ainda há esperança, afinal não podemos afirmar que todas as sequências com veículos serão iguais a que foi apresentada na feira.
+
+Tudo indica que Rage será um dos melhores jogos do ano. O título foi eleito como o mais interessante da última Electronic Entertainment Expo, o que certamente gera alguma expectativa. Além disso, a produção está sob os cuidados da id Software, desenvolvedora do clássico Doom.
+
+Rage está agendado para o dia 13 de setembro, com edições para PC, Xbox 360 e PS3.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.nova_noticia_imagem_preview('pop-noticias-imagem-preview-12/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-noticias-edita-12-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="Baixakijogos" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.baixakijogos.com.br/pc/rage/previas/9360" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="12" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

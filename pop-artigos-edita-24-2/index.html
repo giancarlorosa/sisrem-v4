@@ -1,0 +1,228 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_artigo(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro deste artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para este artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título deste artigo');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo deste artigo');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO ARTIGO</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="24/07/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td>
+          <select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>Giancarlo Pereira da Rosa</option>
+                    </select>
+		</td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Battlefield 3 vs Modern Warfare 3. Quem vencerá?" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">O ano de 2011 terá grandes títulos para a indústria dos games, assim como será 2012, entretanto um acontecimento faz com que este seja especial. Me refiro ao grande confronto que 2 gigantes travam pela liderança  do mercado dos FPS. De um lado a EA com seu Battlefield 3 e um motor de destruição mais aprimorado, de outro a Infinity Ward com seu Modern Warfare 3 e uma campanha cinematográfica.
+
+Lembro com muita clareza do lançamento de Modern Warfare. Apesar da época, a indústria do entretenimento eletrônico já possuía ótimos jogos FPS, mas Modern Warfare apareceu com uma campanha de cair o queixo e com uma proposta inovadora, onde seu enredo não seguia uma ordem cronológica dos fatos, apresentando eventos passados enquanto sua história era desvendada, eventos estes sempre jogáveis, imergindo o jogador completamente em sua trama. Tendo um roteiro digno dos grandes filmes de Holywood sua trama complexa e muito bem orquestrada mantinha a atenção do jogador até os instantes finais onde era difícil não ter alguém comentando algum fato vivido no jogo.
+
+<[vid]94<[/vid]
+
+Com uma engine que não exigia dos jogadores um computador extremamente potente para ser executado, ótimos gráficos e um multiplayer muito bem criado terminaram por fim de consagrar seu nome como um dos melhores shooters de sua época.
+
+Então 2 anos mais tarde a Infinity Ward lança sua continuação, tendo um sucesso já pré-anunciado sendo um dos games mais vendidos. Apenas nas primeiras 24h após seu lançamento mais de 4.7 milhões de cópias já tinham sido comercializadas sendo anunciado posteriormente pelo Guinness World Records como o lançamento mais bem sucedido da história do entretenimento eletrônico, superando o até então GTA IV.
+
+Mesmo mantendo uma ótima qualidade em sua campanha e sendo aclamado pela crítica, com notas em sua grande maioria acima de 9.5 alguns itens não agradaram muito os jogadores.  O principal deles foi a falta de um servidor dedicado para o jogo, fazendo com que para se jogar online fosse necessário passar por um sorteio, não tendo a possibilidade de se escolher um servidor de sua preferência.
+
+Enquanto isso a EA apresenta um grande concorrente ao nome que a Infinity gravou no mercado. Denominado Battlefield: Bad Company 2, a continuação da história do bem humorado esquadrão Bad Company. Mas diferentemente de seu concorrente Bad Company 2 não trazia uma campanha espetacular, com nomes marcantes e eventos de tirar o fôlego. Enquanto as missões eram baseadas nos objetivos do esquadrão Bad Company, era seu concorrente direto que carregava em sua campanha o significado de Battlefiled, ou seja, campo de batalha, com uma guerra de proporções muito maiores. Talvez a proposta inicial fosse apresentar sua campanha a idéia de esquadrões, usadas em seu multiplayer.
+
+<[vid]69<[/vid]
+
+
+Multiplayer este mais complexo e trabalhado que o do concorrente. Ao invés de você encarnar o personagem Rambo e matar todos que você encara, Bad Company 2 faz com que você trabalhe junto aos seus colegas de batalhão e equipe. Apenas atirar não é o suficiente. Armar bombas, curar e até mesmo reanimar colegas mortos e consertar veículos são apenas algumas das tarefas que você tem que realizar no modo multiplayer. Não há espaço para individualismo caso você esteja procurando a vitória.
+
+
+<b>E agora o que esperar destes 2 grandes títulos?</b>
+
+Segundo o estrategista criativo da Infinity Ward, Robert Bowling, o foco principal de Modern Warfare 3 será sua trama, tendo como narrativa um de seus pontos mais fortes e trará como tema a terceira guerra mundial. Bowling ainda comenta que o estilo rápido e o combate direto presentes no modo multiplayer de Moder Warfare 4 foi deixado um pouco de lado em sua continuação, o que para ele era um ponto marcante para a franquia, mas que pretende ser resgatado agora neste novo título.
+
+<[vid]95<[/vid]
+
+
+E aproveitando a onda das redes sociais também será lançado Call of Duty: Elite, um serviço que apresentará resumo de suas estatísticas multiplayer, tabelas de classificação e comentários, uma ferramenta que será muito útil para clãs. Para isso cada jogador terá um perfil único com quatro opções: Career, Connect, Compete e Improve. A princípio o serviço será pago mensalmente, mas o que se comenta é que ele promete modificar a experiência online do jogador.
+
+<[img]1049<[/img]
+
+Mas Battlefield 3 não ficará para trás. Sua campanha em Bad Company 2 não agradou muito, trazendo uma história fraca e personagens sem força. A expressão Battlefield que significa Campo de Batalha não parece ter muito sentido quando prestamos atenção no desenrolar da história. Enquanto Modern Warfare trazia uma guerra global, Bad Company 2 é todo baseado nas missões que são realizadas pelo esquadrão que leva o nome do jogo. Talvez por causa deste motivo a EA decidiu investir muito no single player para tentar cobrir um de seus pontos fracos e trazer uma campanha de proporções épicas, onde contrariando umas das tendências atuais para o gênero de FPS com campanhas de curta duração, sua campanha contará com aproximadamente 12 horas.
+
+<[vid]85<[/vid]
+
+
+Esta não é a única novidade. Visando deixar cada vez mais cooperativo seu modo multiplayer, as classes de soldados sofreram alterações. Parece que não existirá mais a classe Médico, onde o próprio Assalt poderá fazer este serviço, uma vez considerando que ele é a linha de frente do combate, nada mais lógico que ele mesmo pode ajudar seus companheiros.
+
+E no lugar do Médico a classe Support voltará a ativa, carregando armamento pesado e podendo também realizar supressão de fogo, realizando nuvens de ataque, estressando o inimigo em sua área de atuação diminuindo assim sua efetividade em combate. A classe Sniper também sofrerá algumas mudanças, pois a equipe de desenvolvimento queria uma unidade mais ativa, que não tivesse como único objetivo ficar sentado em um lugar remoto do mapa apenas atirando.
+
+Battlefield 3 também estará trazendo um serviço  de rede social, similar ao Call of Duty: Elite. Se chamará Battlefield Battlelog, onde será possível comparar estatísticas, realizar eventos e se comunicar com seus amigos, tudo isso totalmente grátis, o que pode contar muitos pontos a favor.
+
+<[img]1050<[/img]
+
+E para deixar ainda mais competitiva esta disputa até mesmo a data de lançamento dos games foi alterada. Battlefield tinha data de lançamento marcada para o primeiro trimestre de 2012, mas pretendendo não perder terreno para seu concorrente decidiu antecipar esta data. Enquanto Modern Warfare 3 tem como lançamento 8 de novembro, Battlefield 3 se antecipará praticamente 2 semanas lançando seu game em 23 de outubro.
+
+Agora resta saber se todas estas novidades serão capaz de fazer com que Battlefield vença esta batalha, tanto no gosto de seus jogadores quanto nas vendas. É com certeza uma batalha entre pesos muito pesados. O bom desta batalha é que os gamers ficarão em vantagem, uma vez que 2 jogos de extrema qualidade estarão disponíveis no mercado para nosso divertimento.
+
+E você, vai assumir qual lado nesta batalha?
+A GameIntro está realizando um questionário para tirar a temperatura deste combate e saber para que lado está sendo puxada esta brasa. Por isso não deixe de participar de nosso questionário, nos contando qual destes belos games você pretende adquirir e qual sua opinião sobre o assunto.
+
+Acesse o link: <a href="http://www.iagentemail.com.br/pesquisas/index.php?p=1311562462" target="_blank" title="clique aqui para participar do questionário">Battlefield 3 vs Moder Warfare 3. Quem vencerá?</a>
+
+<b>Um abraço a todos.
+Equipe GameIntro</b></textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="24" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

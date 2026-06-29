@@ -1,0 +1,268 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_artigo(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro deste artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para este artigo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título deste artigo');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo deste artigo');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO ARTIGO</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="15/03/2013" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td>
+          <select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>Giancarlo Pereira da Rosa</option>
+                    </select>
+		</td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="O que os jogos e Forrest Gump tem em comum" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Me chamem de velho mas sou da época onde se podia alugar uma fita na locadora do bairro. Tinha o costume de, a cada final de semana, selecionar 1 ou 2 títulos diferentes para zerá-los em meu saudoso Super Nintendo, onde se tornou meu passatempo preferido uma vez que não tinha irmãos para dividir o controle.
+
+Esta herança veio comigo a medida que fui amadurecendo e hoje continuo selecionando jogos a fim de desvendar todo o seu enredo. E com a fantástica evolução dos games as histórias que cada um trás consigo, muitas vezes, é digna de ganhar um Oscar.
+
+Para quem é realmente fã e gosta de uma boa campanha Single Player sabe do que estou falando. Produções como <b>Diablo, StarCraft, Dawn of War: 40.000, Mass Effect</b>,  possuem um enredo tão profundo que dificilmente suprem a necessidade de informações dos jogadores apenas com os games, tendo que mais além serem lançados quadrinhos e obras literárias mais completas.
+
+<[img]2256<[/img]
+
+Mas para as produtoras tudo não passa de dinheiro. 
+
+<h2>A enxurrada de novos jogos</h2>
+O mercado do entretenimento eletrônico é muito dinâmico. Quando um jogo é lançado outro já está a mais de ano em produção. Isso causa uma enxurrada de títulos no mercado e a sociedade cada vez mais ocupada e corrida acaba tendo menos tempo para se divertir. É a velha lenda do Nerd que não possui vida social: ou você sai com seus amigos ou você joga.
+
+É por este motivo que uma das frases mais conhecidas do cinema se aplica a minha realidade: <b>Run Forrest, run</b> (Corra Forrest, corra).
+
+<[img]2257<[/img]
+
+<h2>Uma rotina corrida</h2>
+Atualmente me acordo 6h da manhã para que eu possa fazer uma academia, uma vez que exercícios físicos são muito importantes para meu caso, pois meu trabalho é muito sedentário. Depois da academia trabalho das 9h até as 18h. A noite começa meu segundo turno de trabalho, onde tenho que assumir deveres do lar. Uma tapeada aqui, outra ali, termino tudo o que preciso e 20h30min começo a fazer meus cursos. Uma hora e meia depois finalizo esta tarefa e começo a realizar as manutenções em meu site, ao qual escrevo esta matéria. Geralmente dedico 1h30min para isso.
+
+Pronto, já são 23h30min. Agora tenho 2 opções:
+1) Sacrifico meu descanso para conseguir jogar
+2) Sacrifico meu divertimento para conseguir descansar para outro dia de trabalho
+
+Esta é a rotina de muitos brasileiros país a fora, isso que nem incluímos o pessoal que tem filhos, faculdade, entre outras tarefas.
+
+<[img]2258<[/img]
+
+<h2>A dura realidade</h2>
+No fim o que resta fazer é assumir: <b>NÃO VOU CONSEGUIR JOGAR TUDO O QUE PLANEJEI!</b>
+
+Toda esta correria, esta enxurrada de novos títulos faz com que tenhamos que deixar alguns jogos para trás, ou zerá-los a medida que sobra um tempo. Isso acaba gerando um problema que aparece com bastante frequência nos tempos de hoje ao qual você acaba jogando a última versão de um game sem ter conhecido a história de seus antecessores, afinal de contas, não há tempo para jogá-los.
+
+É quase como você assistir o final de um filme sem ter olhado o início. Ainda existem alguns puristas que resistem a esta tendência e deixam de jogar títulos mais atuais para conhecer o enredo dos títulos anteriores.
+
+E esta situação é agravada ainda mais quando o game possui muitas horas de jogo como exemplo <b>Deus Ex: Human Evolution</b>. No fim reclamamos que o jogo não possui profundidade em sua história mas reclamamos também por demorar muito para zerá-lo e não conseguir acompanhar as novidades.
+
+<[img]2259<[/img]
+
+<h2>CONCLUSÃO</h2>
+Se você tem o mesmo nosso perfil aceite a seguinte realidade: <b>ALGUNS JOGOS TERÃO QUE FICAR PARA TRÁS!</b>
+
+Não há outro jeito, a não ser que fique jogando mais de 4h por dia, o que para quem trabalha ou estuda é IMPOSSÍVEL.
+
+Já faz mais de ano que comprei <b>Batman: Arkham City</b> e <b>L.A. NOIRE</b> e sequer consegui instalá-los. 
+
+<[img]2260<[/img]
+
+<h2>A Solução</h2>
+Cada um possui sua própria forma de se organizar, mas em nosso caso criamos planos de metas para este ano de 2013.
+
+Saiba definir o tempo que você precisa para terminar um game e crie suas próprias metas. Como nós conseguimos, geralmente, terminar um game por mês, selecionamos 12 títulos para este ano, sendo 8 atuais e 4 antigos, ficando mais ou menos assim:
+
+<b>JOGOS NOVOS:</b>
+- Dead Space 3
+- StarCraft 2: Heart of the Swarm
+- Bioshok Infinite
+- FarCray 3
+- Gears of War 4
+- Tom Raider
+- Injustice
+- Metro: Last Light
+
+<b>JOGOS ANTIGOS:</b>
+- Batman: Arkham City
+- Darksiders 2
+- The Witcher 1
+- The Witcher 2
+
+Deste jeito conseguimos saborear um pouco das novidades que o mercado nos trouxe e também atualizamos aqueles títulos que ficaram para trás, antes que outra versão seja lançada e assim acabamos ficando muito para trás.
+
+Então a medida que você terminando um título selecione outro da lista e procure sempre manter o foco em sua meta.
+
+<[img]2261<[/img]
+
+Infelizmente não há como se manter 100% atualizado no que está rolando no mercado de jogos, mas pelo menos tente manter sua diversão em dia e deixe este trabalho para as mídias especializadas.
+
+<hr>
+
+E você, quantos jogos você já comprou e ainda não conseguiu jogar?
+A GameIntro quer saber quantos games você possui na geladeira a espera daquele seu tempo precioso. Por este motivo participe de nossa pesquisa online:
+<a href="http://www.iagentemail.com/v3/TRC/S/487/9838577/" target="_blank" title="Jogos que comprei mas não jogue">Jogos que comprei mas não joguei.</a>
+
+<hr>
+
+Grande abraço da equipe <b>GameIntro</b>.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.novo_artigo_imagem_preview('pop-artigos-imagem-preview-33/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-artigos-edita-33-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="33" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

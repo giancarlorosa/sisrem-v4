@@ -1,0 +1,278 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="16/07/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Tudo o que rolou na Comic-Con 2012!" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">O maior evento integrado do mundo do entretenimento aconteceu na cidade de San Diego, entre os dias 12 e 15 de julho, e mostrou às pessoas que o mercado está em plena efervescência. Muitos games foram anunciados, muitas informações novas foram reveladas e os aficionados por quadrinhos, video games e séries de TV estão até agora anestesiados com o tanto de conteúdo sensacional apresentado na feira.
+
+<[img]1824<[/img]
+
+<b>Principais conferências</b>
+<b>O destaque:</b> Deadpool vai ganhar um game só dele!
+A High Moon Studios, responsável pela franquia Transformers, havia prometido que revelaria um novo jogo durante a Comic-Con. Todos imaginavam que se trataria (novamente) de algo relacionado aos robôs gigantes extraterrestres... No entanto, a desenvolvedora surpreendeu veementemente todo o mundo ao anunciar que está trabalhando em um game de Deadpool.
+
+<[img]1832<[/img]
+
+O adorado mercenário com o polêmico fator de cura apareceu bem no meio da conferência e tomou conta do painel para anunciar seu título bem à sua maneira: com muita maluquice. O carismático personagem aproveitou para liberar, em primeira mão, um trailer de seu novo projeto, que deixou os fãs de cabelos em pés e orelhas atentas.
+
+Quem ficou mais curioso pode visitar o site oficial do game. Lá, você poderá assistir ao trailer de Deadpool: The Game sem as censuras embutidas na apresentação da Comic-Con, além de se divertir com as maluquices de Wade Wilson.
+
+<[img]1826<[/img]
+
+Outra novidade da High Moon Studios foi o game Transformers: Fall of Cybertron. O painel da empresa incluiu a participação dos lendários Peter Cullen (responsável pela interpretação de Prime) e de Nolan North, conhecido pelos trabalhos vocais de Nathan Drake e Desmond (Assassins Creed).
+
+<hr style="border:1px solid #666;margin:0;" />
+
+Cliff Bleszinski anunciou que Fortnite será o primeiro game a usar a Unreal Engine 4. O título será exclusivo para PC e já pode ser considerado, praticamente, como parte da próxima geração  devido à sua altíssima capacidade gráfica. De acordo com Bleszinski, a obra terá ares de RTS e fará com que os jogadores construam estruturas e bunkers para se protegerem de ataques de monstros que atacam durante a noite.
+
+<[img]1827<[/img]
+
+Mais informações, como a data de lançamento, ainda não foram reveladas. Cliff só adiantou que a equipe está trabalhando fortemente no desenvolvimento de Fortnite e que daqui a alguns meses teremos algumas novidades mais relevantes sobre o game.
+
+Já sobre Gears of War: Judgment, o criador da franquia teve uma fala muito interessante. Ao que parece, o game deve ser lançado em março de 2013.
+
+<hr style="border:1px solid #666;margin:0;" />
+
+O painel da Naughty Dog apresentou novos conteúdos inéditos de The Last of Us, incluindo um vídeo inédito do game e a demonstração da tecnologia que permitiu a captura dos movimentos de todos os personagens da história. Mas o que chamou mesmo a atenção foi a aparição de um personagem inédito até agora, juntamente com algumas linhas de diálogo que sugerem fagulhas do enredo do projeto.
+
+<[vid]202<[/vid]
+
+O trailer de The Last of Us apresenta um novo cara, chamado Bill. O recém-apresentado homem confronta Joel e Ellie, chegando a prender a garota em um cano, utilizando algemas. No entanto, devido a uma suposta dívida que Bill tem com o protagonista do game, ele liberta a menina e resolve ajudar a dupla a arrumar um carro  o que o libertará do suposto débito.
+
+Mesmo assim, praticamente tudo ainda continua muito obscuro. O título deve chegar ao PlayStation 3 na primeira metade de 2013.
+
+<hr style="border:1px solid #666;margin:0;" />
+
+A Casa das Ideias cumpriu a maior parte das expectativas e apresentou um dos principais painéis da Comic-Con 2012. A empresa anunciou Marvel Heroes  uma espécie de X-Men Legends, com a pretensão de trazer uma jogabilidade tal qual há na série Diablo...
+
+<[vid]203<[/vid]
+
+Na sequência, vieram as apresentações de Avengers: Alliance, Marvel vs Capcom: Origins e Avengers: Battle for Earth  este último sob a batuta da Ubisoft. Cada uma das novidades chegou acompanhada de seu respectivo trailer de anúncio, sendo que o destaque ficou por conta de Battle for Earth. A última imagem do vídeo revela que o jogo deve lidar com o arco da Invasão Secreta, pois o Capitão América aparece com o rosto de um Skrull.
+
+<hr style="border:1px solid #666;margin:0;" />
+
+O painel da Ubisoft demonstrou mais um pouco do que haverá em Assassin's Creed 3. Desta vez, a empresa apresentou um trailer que utiliza pessoas reais para montar um pouco dos acontecimentos que nortearão a aventura. Como de costume, as imagens são cinematográficas, e o conteúdo remonta passagens baseadas em fatos reais da história mundial.
+
+<[vid]204<[/vid]
+
+<hr style="border:1px solid #666;margin:0;" />
+Uma versão jogável de Naruto Shippuden: Ultimate Ninja Storm 3 foi disponibilizada aos participantes do evento. A demo colocou os gamers frente a frente com a raposa de nove Caudas, Kyuubi e, posteriormente, contra o mascarado Uchiha Madara.
+
+<[img]1828<[/img]
+
+<hr style="border:1px solid #666;margin:0;" />
+
+<b>Demos de jogos do Wii U</b>
+Quem é fã de video game está ansioso para ver a chegada do Wii U. Mesmo quem não é dos maiores entusiastas da empresa quer ver logo como serão os tais atributos diferenciados que o novo console da Big N disponibilizará.
+
+<[img]1829<[/img]
+
+Para a nossa alegria, a companhia encabeçada pelo irmão Mario resolveu deixar os fãs da maior feira de cultura pop integrada apreciarem algumas versões demonstrativas dos principais jogos, que vão povoar as prateleiras dos futuros donos de Wii U. Entre as demos, constavam New Super Mario Bros. U, ZombiU, Pikmin 3 e três títulos Nintendo Land: Animal Crossing: Sweet Day, Legend of Zelda: Battle Quest e Donkey Kong Crash Course.
+
+<b>Além disso...</b>
+Outros jogos também fizeram bonito durante o evento, como a exibição de Okami HD, imagens de Metal Gear Rising: Revengeance e a notícia que pode estremecer as estruturas dos consoles: Metal Gear Solid 5 pode ter sido anunciado! Além disso, é claro, jogos como Sleeping Dogs e PlayStation All-Stars Battle Royale também não deixaram por menos.
+
+<hr style="border:1px solid #666;margin:0;" />
+
+<b>O que mais chamou a atenção no evento?</b>
+A Comic-Con não é um evento exclusivo do mundo dos games. Na verdade, trata-se de uma feira que era voltada aos quadrinhos, que acabou agregando mais assuntos pertinentes, entre os quais video games. Durante a conferência, chamaram a atenção actions figures e bustos incríveis dos personagens preferidos das HQs e dos games.
+
+<[img]1833<[/img]
+
+Outros anúncios não relacionados aos games também balançaram a Comic-Con, como a apresentação do novo filme de Guillermo Del Toro: Pacific Rim; também apareceram as novas películas do Super-Homem e do Robocop  esta última dirigida pelo brazuca José Padilha. O evento trouxe um trailer da última temporada de Fringe, novidades de True Blood, além de muito conteúdo para os apreciadores dos quadrinhos.
+
+<hr style="border:1px solid #666;margin:0;" />
+
+<b>Lista de jogos?</b>
+Certamente, a lista com os nomes mais importantes que apareceram na edição de San Diego da Comic-Con deste ano foram:
+
+- Assassin's Creed 3
+- Marvel Avengers: Battle for Earth
+- Borderlands 2
+- One Piece: Pirate Warriors
+- New Super Mario Bros. 2
+- Luigi's Mansion 2: Dark Moon
+- Battlefield: Play4Free
+- Mass Effect 3
+- Injustice: Gods Among Us
+- Gears of War: Judgment
+- Sleeping Dogs
+- Deadpool: The Game
+- Darksiders II
+- PlanetSide 2
+- XCOM: Enemy Unknown
+- Tomb Raider
+- Hitman: Absolution
+- Tekken Tag Tournament 2
+- Transformers: Fall of Cybertron
+- LittleBigPlanet Karting
+- Rock Band Blitz
+- PlayStation All-Stars Battle Royale
+- Ni No Kuni</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="Baixakijogos" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.baixakijogos.com.br/noticias/25576-tudo-o-que-rolou-na-comic-con-2012" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="170" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

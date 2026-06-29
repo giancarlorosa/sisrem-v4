@@ -1,0 +1,213 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="04/04/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Lutando pela sovrevivência em Dead Island" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Após um longo período de inatividade, o game teve um trailer divulgado em fevereiro de 2011, e surpreendeu a todos com uma mistura emocionante de música, bons gráficos e uma história capaz de tocar a todos que possuem uma família.
+
+Dead Island fará com que os jogadores lutem pela sobrevivência usando quatro classes distintas. De acordo com a Techland, desenvolvedora do título, elas podem ser descritas como o Líder, o Tanque, o Assassino e o Balanceado. Como o nome já diz, cada uma delas possui habilidades específicas e agirão de formas bem diferentes em busca do mesmo objetivo.
+
+Todos, porém, começarão o game da mesma forma: desmaiados, arrastados por um grupo de sobreviventes para um local aparentemente seguro. A primeira missão do game é resgatar Sinamoi, salva-vidas do resort onde o game se passa e grande herói do início da luta pela sobrevivência.
+
+<[vid]27<[/vid]
+
+<b>Use o que puder</b>
+Dead Island é um game de ação, não de terror. Sendo assim, a luta contra os zumbis que infestam a ilha será um dos pontos principais da aventura. Mas se engana quem pensa que, por ser um FPS, armas e munições serão encontradas em abundância. A semelhança com a realidade é uma das características mais alardeadas pela Techland.
+
+Então, como no mundo real, armas e munições não serão encontradas em abundância, ao contrário da maioria dos FPS. Apesar de ser possível utilizar pistolas, escopetas ou rifles, na maior parte do tempo o jogador deverá confiar em canos, bastões e outras armas improvisadas a partir de itens encontrados em um hotel paradisíaco.
+
+A criatividade dos jogadores também será colocada à prova, por meio de reparos nas armas e da combinação de objetos. Ou seja, cabe ao jogador saber converter bastões, fita adesiva, fios e baterias em uma engenhoca mortífera que acabará rapidamente com a horda de zumbis pelo caminho.
+
+<[img]199<[/img]
+
+Essa criatividade será recompensada por diversas maneiras diferentes de se retornar um zumbi ao estado de morto. A Techland deu atenção especial à forma como o corpo dos mortos reage aos ferimentos. Após os ataques, será possível observar pedaços reais de carne se desprendendo dos ossos, enquanto músculos e nervos ficam aparentes após serem destroçados pelo jogador.
+
+Os personagens também contarão com uma barra de stamina, parecida com a vista em games como Fight Night Champion. Golpes sucessivos com armas pesadas, por exemplo, serão cada vez menos efetivos devido ao cansaço do personagem. O ideal, então, é saber sincronizar os ataques de forma a maximizar o dano. Lembre-se: o objetivo de Dead Island é sobreviver, não matar todos à vista.
+
+Em momentos de desespero extremo, porém, é possível utilizar um chute que não consome stamina e é capaz de afastar os zumbis. Para mantê-los longe, também é possível atirar as armas neles. Estes recursos, porém, devem ser usados apenas como última medida, já que são muito pouco efetivos e podem deixar o jogador em uma situação ainda pior.
+
+Assim como os combatentes humanos, os zumbis também estarão disponíveis em uma série de classes diferentes, com cada uma delas impondo um tipo diferente de desafio.
+
+<[img]194<[/img]
+
+Enquanto alguns são lerdos e burros como os clássicos do cinema, outros correm na direção dos personagens, tentando deixá-los desarmados e indefesos aos ataques da horda de mortos. Um terceiro tipo, chamado de "kamikaze", explode em contato com seres humanos. A detonação causa dano aos sobreviventes, mas também pode ser utilizada como vantagem estratégica, capaz de espalhar um grupo de zumbis concentrados em um único ponto.
+
+Nem todo lugar de Dead Island, porém, está infestado. Ao longo do game, será possível estabelecer bases de operações nas quais o jogador poderá selecionar missões alternativas para serem realizadas, comprar armas e outros itens essenciais ou simplesmente respirar um pouco antes de partir para mais batalhas.
+
+Dead Island chegará ao mercado ainda neste ano, em versões PC, Xbox 360 e PlayStation 3.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.nova_noticia_imagem_preview('pop-noticias-imagem-preview-17/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-noticias-edita-17-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="Baixakijogos" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.baixakijogos.com.br/pc/dead-island/previas/9369" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="17" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

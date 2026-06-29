@@ -1,0 +1,215 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="27/04/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Serious Sam 3: BFE - Um passado tão durão quanto o futuro" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Embora não tenha o mesmo apelo de outras franquias, Serious Sam é um dos títulos mais marcantes quando o assunto é FPS. Isso porque o primeiro game, lançado para PCs em 2001, trouxe uma proposta diferenciada aos jogos de tiro em primeira pessoa e conquistou uma legião de fãs e, consequentemente, algumas sequências.
+
+Por conta disso, o estúdio croata Croteam prepara o retorno da série aos computadores e demais consoles da atual geração em Serious Sam 3: BFE com uma proposta tão ousada quanto a original. Além de nos apresentar o passado do personagem-título, a desenvolvedora promete elevar o grau de diversão dos combates contra as criaturas de uma forma nada séria, mas com toda a adrenalina que a situação necessita.
+
+<[img]651<[/img]
+
+<b>Os primeiros passos</b>
+Se você acompanha a história de Sam Stone desde sua primeira aparição, talvez tenha algumas dúvidas sobre seu passado. Como ele se tornou tão bom em acabar com monstros e por que o gosto por armas enormes e de grande poder destrutivo? Pois essas são apenas algumas das questões a serem abordadas no novo jogo.
+
+Isso porque Serious Sam 3: BFE é uma prequel de toda a saga, ou seja, sua ação está centrada em um período anterior ao visto em The First Encounter. Segundo o presidente da Croteam, Roman Ribaric, a ideia é exatamente expandir a origem do personagem e apresentar o contexto em que o game de 2001 está inserido.
+
+Em entrevista ao site GameSpot, Ribaric afirmou que essa volta ao passado significa que visitaremos vários locais já conhecidos, além de tantos outros inéditos. A novidade é que, desta vez, a evolução do motor gráfico permite que tenhamos uma visão diferente de todos esses lugares. Ainda de acordo com o presidente, a Serious Engine 3 permitirá a criação de ambientes abertos realmente extensos  algo que deve agradar aos fãs.
+
+<b>Novos monstros, novos murros</b>
+Outra promessa do estúdio é o novo conjunto de ataques físicos de Sam. Ainda que o CEO da Croteam acredite que ainda seja muito cedo para comentar sobre isso, ele trouxe alguns detalhes do que será possível fazer com as habilidades do herói.
+
+<[img]648<[/img]
+
+Ele cita o exemplo de alguns monstros que possuem a terrível mania de se arremessarem contra o jogador para explodi-lo. Para acabar com essa ameaça suicida, Ribaric afirma que o usuário poderá esperar o adversário se aproximar e, então, se curvar para desviar do impacto total estouro. Ainda que seja preciso perder uma boa parcela de seus pontos de vida, isso permite que você avance e enfrente outro kamikaze em seguida.
+
+Já sobre a intensidade das batalhas, a impressão que temos é que elas têm tudo para serem épicas. Como dito anteriormente, temos um cenário completamente aberto e extenso graças ao novo motor gráfico desenvolvido pelo estúdio croata. O presidente ainda provoca e pergunta se alguém consegue imaginar quantas dessas criaturas podem surgir na tela ao mesmo tempo.
+
+Outra novidade são os monstros  uma das partes mais divertidas de toda a franquia. Além dos velhos conhecidos, Ribaric afirmou que teremos novas ameaças prontas para acabar com nossa vida em Serious Sam 3: BFE. Mas não espere um ser qualquer, mas feras enormes e capazes de intimidar até mesmo quem já era acostumado com o tamanho dos problemas que Sam Stone enfrenta.
+
+<[img]649<[/img]
+
+<b>O PC é rei</b>
+Se os usuários ainda se dividem quando o assunto é PC ou consoles, o presidente da Croteam parece não esconder sua preferência. Segundo ele, os computadores ainda reinam quando o assunto é FPS e, por conta disso, a versão voltada para eles vai conter um detalhe ainda mais empolgante: multiplayer cooperativo para até 16 jogadores.
+
+Isso mesmo, você não leu errado. São 16 pessoas dentro de uma única partida tentando sobreviver aos gigantescos monstros que insistem em aparecer. É claro que isso obrigou a desenvolvedora a equilibrar a situação, o que fez com que as criaturas ficassem ainda mais fortes e resistentes. Agora imagine como deve ser insano lutar contra um inimigo com mais de 3 metros ao lado de uma dezena de amigos em uma fase completamente aberta.
+
+Porém, isso não significa que as edições para PlayStation 3 e Xbox 360 tenham sido esquecidas. Ainda que o co-op seja menos empolgante, teremos os tradicionais Capture the Flag, Last Team Standing e My Burden, todos introduzidos em Serious Sam HD.
+
+Por fim, Roman Ribaric prometeu novas armas para expandir o arsenal do herói. No entanto, isso não quer dizer que a boa e velha serra elétrica será posta de lado, pois ela estará de volta e pronta para destroçar algumas criaturas bizarras.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.nova_noticia_imagem_preview('pop-noticias-imagem-preview-28/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-noticias-edita-28-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="Baixakijogos" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.baixakijogos.com.br/xbox-360/serious-sam-3-bfe/previas/9388" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="28" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

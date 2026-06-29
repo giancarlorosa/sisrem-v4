@@ -1,0 +1,208 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="14/12/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Ainda vale apena locar jogos?" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Havia uma época em ter uma biblioteca de jogos na estante de sua casa era um privilégio para poucos. Se hoje os games são caros, naquela época, eles eram um luxo quase inacessível para a maioria dos jogadores  principalmente quando você era uma criança em uma cidade pequena.
+
+Era por isso que a locadora do bairro foi o templo da infância de muitas pessoas. Apesar de só poder pegar um cartucho por final de semana e nunca ter conseguido terminar um jogo muito longo  os saves de The Legend of Zelda: A Link to the Past geralmente eram apagados por algum espírito de porco , para alguns, a introdução ao mundo do entretenimento digital só aconteceu porque alguém decidiu investir em algo que ninguém levava a sério no início da década de 90.
+
+Porém, estamos em um período completamente diferente. Apesar de o preço oficial dos produtos chegar a R$ 200, uma rápida busca na internet é o suficiente para encontrar valores bem abaixo do tabelado. Além disso, temos os serviços digitais, como a própria Xbox LIVE e PSN, que tornaram o acesso aos títulos muito mais simples. Desse modo, a dúvida que resta é: ainda vale a pena locar um jogo?
+
+<b>O preço da diversão</b> 
+Verdade seja dita: os jogos de hoje não são mais como antigamente. Pode parecer papo de um velho saudosista, mas trata-se de uma realidade sentida por todos que viveram no tempo do Super Nintendo  ou antes, caso você seja um dinossauro. Basta pensar nos últimos títulos que você comprou e lembrar quanto tempo foi necessário para concluir sua campanha.
+
+<[img]1390<[/img]
+
+Batman: Arkham Asylum e Assassin's Creed, por exemplo, foram terminados em uma locação de sábado para domingo. Com histórias cada vez mais curtas, qual a vantagem de comprar um jogo que, em poucos dias, ficará juntando poeira na estante?
+
+"Ah, mas você só terminou a história. Tem de ir atrás dos 100%", você pode dizer. De fato, isso não significa que a platina ou os 1000 G sejam tarefas do outro mundo. O maior exemplo disso é Assassins Creed: Revelations e Green Lantern: Rise of the Manhunters, jogos que não é necessário horas infinitas de jogo para coletar todos os itens. A mesma coisa acontece com Uncharted 3.
+
+<[img]1391<[/img]
+
+É exatamente por isso que as locadoras ainda são uma ótima alternativa para quem quer ter a certeza de que aquele game vale o investimento. Sabendo que o modo história é curto, você pode aproveitar a breve campanha sem sofrer por ter gasto R$ 200 pelas oito horas de aventura.
+
+No entanto, é preciso relembrar que não são todos os título sofrem desse mal. Você pode passar sua vida inteira explorando The Elder Scrolls V: Skyrim ou aproveitar cada segundo das 50 horas de The Legend of Zelda: Skyward Sword.
+
+<b>Mas e o multiplayer?</b>
+
+Do outro lado da questão, há aqueles jogos voltados para a jogatina multiplayer. Nesse ponto, a validade da locação se divide em dois pontos. Para as pessoas que gostam de jogar FIFA e PES com amigos ao invés de criar uma carreira de atleta virtual é muito mais vantajoso chamá-los para sua casa e locar o game do que comprá-lo para colocá-lo no console de vez em quando.
+
+<[img]1393<[/img]
+
+Já para títulos como Call of Duty e Battlefield, em que o modo online é muito mais forte, talvez a melhor solução ainda seja a compra. Não que você não possa fazer isso em um final de semana, mas essas disputas são voltadas principalmente aos jogadores mais hardcore que passam dias e dias estudando táticas de combate.
+
+<b>A sempre chata pirataria: Dificultando a vida de quem quer se divertir</b>
+
+Não vale apena entrar na questão de que o sistema de locação pode ser tão prejudicial para o mercado quanto a pirataria  deixemos essa discussão para outro momento , mas do quanto a prática ilegal também atrapalha a vida das locadoras.
+
+Assim como as lojas, elas também sentem o peso da falsificação de jogos. Como é muito fácil adquirir um game pirata  seja pela internet ou por um dos infinitos camelôs espalhados pelo país , as locadoras deixam de investir em determinada plataforma, dificultando a vida de quem quer fazer as coisas do jeito certo. Procurar um título para Nintendo DS, por exemplo, é uma tarefa impossível, provando que, aos poucos, a dor de cabeça da indústria também mata outro segmento importante do mercado.
+
+Se as coisas continuarem nesse ritmo, é possível que nossos filhos nunca conheçam a sensação de escolher qual o game ele passará o fim de semana.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="Baixakijogos" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.baixakijogos.com.br/noticias/20890-coluna-ainda-vale-a-pena-locar-jogos" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="119" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

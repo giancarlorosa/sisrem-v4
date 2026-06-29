@@ -1,0 +1,250 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="06/12/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="7 Motivos para não trabalhar na industria de Games" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Antes de tudo assistam a este vídeo com algumas coisas que as pessoas pensam sobre trabalhar com jogos, mas que na realidade são um pouco diferentes.
+
+<[vid]150<[/vid]
+
+Todo mundo acha que trabalhar na indústria dos games é muito legal, trabalhar com aquilo que ama deve ser divertido e passar da posição de jogador para criador deve ser fantástico.
+
+Mas o site Dorkly publicou sete motivos que aborda pontos de vista diferente. Será que é tão ruim assim?
+
+Entre os motivos estão "Você não vai trabalhar em um game que você gosta" até "As pessoas não entenderão o que você faz", e o motivo clássico "Os fãs atacarão você por qualquer motivo".
+
+<b>7. Você não vai trabalhar em um game que você gosta.</b>
+<[img]1368<[/img]
+
+- Entrar pra uma Square Enix, Blizzard ou Ubisoft da vida é MUITO difícil. Pensa que vai trabalhar apenas nos jogos que você gosta? Não. Bem provável que boa parte dos seus primeiros anos, você fará parte de um "Hello Kitty" oi coisas do gênero. Infelizmente, nesse ramo você dificilmente poderá ter a chance de escolher no que quer trabalhar.
+
+<b>6. Será esperado que você viaje pra longe, muito longe.</b>
+<[img]1373<[/img]
+
+- Hoje em dia, a maioria das developers de games irão requisitar que você viaje, muito, mas muitoooo, e quase sempre para bem longe de onde você mora.
+
+Principalmente em games mais grandiosos por terem fotografia de algum lugar, ou simplesmente por que a empresa terá como sedes países como Polônia, Bulgária ou qualquer onde as pequenas/médias empresas tem sedes. Acredite, mesmo as grandes empresas tem como base suas filiais de desenvolvimento em lugares bizarros.
+
+<b>5. Os fãs atacarão você por qualquer motivo.</b>
+<[img]1370<[/img]
+
+- Você será atacado Xingado, ameaçado, sentenciado à morte, enfim, isso IRÁ acontecer. Todos simplesmente TODOS os jogos terão seus Haters, e acredite, eles farão da sua vida um inferno.
+
+E por favor, nunca faça nada, mas nem um pingo de algo errado, porque ai não serão apenas os haters, acredite a comunidade de gamers ao redor do mundo é critíca demais. E o minimo detalhe errado que você fizer, você irá ver posts e mais post em fóruns e sites criticando.
+
+<b>4. As pessoas não entenderão o que você faz.</b>
+<[img]1366<[/img]
+
+- Dificilmente você conseguirá chegar em uma mesa de conversa entre amigos, e poderá explicar seu trabalho.
+
+Todos irão ver como "cara, que maneiro você trabalha com joguinhos!" e quando você começar explicar "eu faço as funções de batalha" ou "eu sou um tester, conheço cada canto do mapa, cada segredo, cada buraco do jogo." Quem diabos vai entender o que você faz em um jogo? Pessoas "comuns" são muito mente fechada quanto à isso.
+
+<b>3. Você não pode reclamar, literalmente.</b>
+<[img]1372<[/img]
+
+- Você pensa que pode por exemplo ir no Facebook reclamar do seu trabalho, ou do projeto envolvido? Que pode falar no seu blog, ou até mesmo espalhar para amigos sobre o projeto que trabalha? Errado.
+
+A indústria dos games está entre a mais restrita e severa quanto à isso. Basta apenas um comentário maldoso seu sobre a sua empresa, ou um segredo qualquer revelado via twitter por exemplo, e você estará demitido. E acredite, não achará emprego em nenhuma outra empresa com este histórico.
+
+<b>2. Você vai trabalhar muitas horas, você vai deixar de existir.</b>
+<[img]1365<[/img]
+
+- Muitos pensam: "cara, trabalhar em casa é maneirão!" ou "Trabalhar em um escritório cheio de coisas relacionadas à jogos deve ser um sonho!". Sabe aqueles chineses escravizados que trabalham 24/7? Você será um.
+
+Nesse ramo, eles vão te exigir o máximo que podem, quanto menos funcionários melhor, e quanto mais ele poder fornecer, melhor. Sim, espere por dias que você irá trabalhar 12, 16, 18 horas por dia. Chegando perto do lançamento de um jogo? Dias sem dormir facilmente. Você dificilmente irá conseguir sair com sua namorada, ver amigos, e coisas do gênero. Seu dia-a-dia será tão voltado ao projeto, que você dificilmente terá vida social.
+
+<b>1. Você vai ser demitido.</b>
+<[img]1371<[/img]
+
+- Um exemplo: Team Bondi. Team Bondi desenvolveu um dos grandes sucessos do ano, L.A. Noire. E sabe o que aconteceu depois que fizeram o jogo? A empresa demitiu todos e fechou.
+
+Obviamente eles mesmo foram responsáveis pela demissão. Mas vejam: os Executivos não pagaram o prometido "overtime" (hora extra) e os funcionários que reclamaram foram as primeiras à serem demitidas, e tiveram seus nomes cortados dos créditos do jogo. Ou seja os bons funcionários que queriam ser reconhecidos e pagos corretamentem foram demitidos antes, e depois todo o restante também foi, mesmo quem não reclamou. Mas Team Bondi não foram os únicos, obviamente.
+
+A Disney mesmo demitiu 300 funcionários esse ano. Isso são empresas grandes, e quantas empresas pequenas feitas por pessoas com boa vontade mas sem ótimas idéias/capacidade de desenvolvimento você acha que abrem e fecham todos os anos?
+
+
+<b>Conclusão</b>
+
+Infelizmente, trabalhar nessa área é foda. MUITO difícil. Você tem que realmente ponderar se vale a pena isso para você ou não. Mas quem ama jogos, dificilmente vai conseguir ficar longe. No demais, boa sorte a todos!
+
+Se quiserem conferir no site Dorkly mostra a matéria mais em inglês com outras referências.
+
+<a href="http://www.dorkly.com/article/27379/the-dorklyst-7-reasons-you-dont-want-to-work-in-the-video-game-industry" target="_blank">http://www.dorkly.com/article/27379/the-dorklyst-7-reasons-you-dont-want-to-work-in-the-video-game-industry</a>
+
+<b>E aí vale a pena ou não?</b></textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.nova_noticia_imagem_preview('pop-noticias-imagem-preview-117/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-noticias-edita-117-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="GameVício" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.gamevicio.com/i/noticias/104/104060-7-motivos-para-nao-trabalhar-na-industria-de-games/index.html" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="117" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="09/07/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="O que esperar da Comic-Con 2012?" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Dentro de alguns dias acontecerá uma das feiras de entretenimento mais incríveis do mundo. É a San Diego Comic-Con International 2012! O evento é uma reunião de fãs, aficionados e simpatizantes do mundo das histórias em quadrinhos, séries de televisão, filmes e video games. A princípio, o foco do acontecimento são as HQs, mas a abrangência do evento cresceu tanto, que é certo que teremos muitas novidades relacionadas aos games.
+
+Tradicionalmente, a Comic-Con é realizada no mês de julho, na cidade de San Diego, na Califórnia (Estados Unidos). A convenção já é uma das maiores do gênero e a cada ano atrai mais expositores e visitantes. Podemos dizer que a Comic-Con já é o maior encontro de entre editores, criadores e todos os tipos de profissionais que são especializados em quadrinhos e entretenimento digital relacionado com esse gênero.
+
+<b>Confira uma lista com os principais jogos que devem aparece no evento:</b>
+
+- Avengers: Battle for Earth;
+- Marvel vs. Capcom: Origins;
+- Marvel Heroes;
+- PlayStation All-Stars Battle Royale;
+- Sports Champions 2;
+- The Unfinished Swan;
+- LittleBigPlanet Karting;
+- Sly Cooper: Thieves in Time;
+- Papo Y Yo;
+- Counter-Strike: Global Offensive;
+- The Expendables 2;
+- Sound Shapes;
+- Retro City Rampage;
+- LittleBigPlanet (Vita);
+- Jet Set Radio;
+- Guacamelee;
+- Gravity Rush;
+- Ragnarok Odyssey;
+- Street Fighter X Tekken (Vita);
+- Halo 4;
+- Forza Horizon;
+- Fable: The Journey;
+- Dance Central 3;
+- Assassins Creed 3;
+- Resident Evil 6;
+- Borderlands 2;
+- Hitman: Absolution;
+- Sleeping Dogs;
+- Deadlight;
+- Wreckateer;
+- Gears of War: Judgment;
+- Game of Thrones - Seven Kingdoms;
+- DmC: Devil May Cry;
+- Lost Planet 3;
+- Tomb Raider;
+- Epic Mickey 2;
+- Beyond: Two Souls;
+- The Last of Us.
+
+<b>Principais empresas</b>
+A Comic-Con apresenta 18 ambientes diferenciados, dentro dos quais ocorrerão as conferências e os painéis de cada uma das empresas expositoras. Dentre as mais esperadas, estão as apresentações da Marvel, que sempre é uma das maiores atrações da feira, da Capcom, que neste ano deve trazer um dos maiores nomes do evento, juntamente com Sony e Microsoft.
+
+<hr style="border: 1px solid #ECECFB">
+
+<b>Marvel</b>
+A Marvel Comics como sempre vai ser uma das empresas comandantes da Comic-Con deste ano. Entre as novidades esperadas estão a apresentação do MMO Marvel Heroes (produzido pela Gazillion) e do título Avengers: Battle for Earth (que está sob tutela da Ubisoft).
+
+<[img]1781<[/img]
+
+A desenvolvedora High Moon Studios, responsável por Transformers: Fall of Cybertron, vai anunciar um novo game baseado nos heróis da editora Marvel Comics. A novidade será apresentada durante a Comic-Con 2012 em pleno painel da Casa das Ideias e o título será publicado pela Activision.
+
+<hr style="border: 1px solid #ECECFB">
+
+<b>Epic Games</b>
+Cliff Bleszinski, Tanya Jessen e o artista gráfico Pete Ellis prometeram mostrar informações concretas sobre seu vindouro e misterioso título Fortnite. A equipe de criação do jogo disse que vai revelar imagens do que estar por vir, além de contar como foi o processo de criação da obra. Também se espera que eles forneçam maiores detalhes da jogabilidade de Fortnite e expliquem por que Fornite leva a Epic tanto aos games clássicos, quanto propõe um direcionamento inteiramente novo.
+
+<[img]1777<[/img]
+
+Então, esperamos que finalmente sejam mostradas as primeiras imagens deste promissor game.
+
+<hr style="border: 1px solid #ECECFB">
+
+<b>Microsoft</b>
+A empresa do bilionário Bill Gates vai realizar uma série de discussões e demonstrações, focadas principalmente na série Gears of War e em Halo 4. Durante os quatro dias de evento, a empresa proporcionará uma apresentação de uma nova jogabilidade do novo título de Master Chief, ao mesmo tempo em que ministra uma palestra sobre a ficção existente neste quarto título.
+
+<[img]1776<[/img]
+
+A outra grande expectativa fica por conta da revelação de um mapa inteiramente novo de Gears of War. O jogo ainda será tema de uma palestra, que vai discutir o passado, o presente e o futuro da franquia. Quem sabe um novo game da série pode ser anunciado?
+
+<hr style="border: 1px solid #ECECFB">
+
+<b>Capcom</b>
+A Capcom não carrega consigo boas lembranças, quando se trata de Comic-Con. O histórico da empresa na conferência é bem pouco agradável, pois ela dificilmente atende às expectativas que ela mesma cria com seus anúncios pré-evento.
+
+No entanto, a desenvolvedora promete revelar com exclusividade um novo trailer de Resident Evil 6, juntamente com a apresentação de um novo gameplay. Ao final das atividades, a companhia prometeu que vai entregar aos fãs uma surpresa que vai deixá-los de cabelos em pé.
+
+<[img]1784<[/img]
+
+Ainda, teremos os 25 anos da franquia Street Fighter, DmC: Devil May Cry e Lost Planet 3.
+
+<hr style="border: 1px solid #ECECFB">
+
+<b>Sony</b>
+A fabricante do PlayStation 3 contará com um estande na feira, no qual disponibilizará versões jogáveis das demonstrações de alguns de seus principais títulos. Tanto o PS3 quanto o Vita ganharão painéis dedicados e os demos abrangerão ambos os consoles.
+
+<hr style="border: 1px solid #ECECFB">
+
+<b>Naughty Dog</b>
+A Naughty Dog anunciou um painel dedicado a The Last of Us durante a Comic-Con 2012. A companhia promete apresentar uma nova cutscene do game, sendo que o vídeo contará com a participação de um certo convidado especial.
+
+<[img]1783<[/img]
+
+Além disso, imagens da produção de The Last of Us e informações inéditas devem ser reveladas em uma sessão de perguntas e respostas feitas com a plateia presente.
+
+<hr style="border: 1px solid #ECECFB">
+
+<b>Possíveis revelações. O que pode surpreender?</b>
+A Capcom, na pessoa de Yoshinori Ono, vai falar sobre os 25 anos da franquia Street Fighter e, durante o acontecimento, a publicadora promete anunciar uma surpresa para comemorar a vigésima quinta primavera da série.
+
+<[img]1775<[/img]
+
+Ainda, a Capcom vai revelar novidades sobre Resident Evil 6. O que pode adiantar um pouco as revelações são os recentes vazamentos de informações obtidas diretamente do código-fonte da versão demonstrativa do game, que foi liberada recentemente.
+
+A Naughty Dog possivelmente pode mostrar algo mais surpreendente sobre The Last of Us, durante a palestra que vai tratar do por trás das cenas do jogo.
+
+<[img]1782<[/img]
+
+A Quantic Dream pode dar um gostinho da jogabilidade de Beyond: Two Souls, dos mesmos criadores de Heavy Rain: The Origami Killer. David Cage, o responsável pelo novo game, fará uma exposição falando sobre a maneira única com a qual a empresa está tratando o título. Ele também explicará mais sobre a Virtual Performance Capture, que é o método no qual os atores gravam integralmente o desempenho de seus personagens no jogo inteiro.
+
+A Activision e a desenvolvedora High Moon Studios (conhecida pelos games da franquia Transformers) prometem fazer uma revelação que vai ser um dos hits do evento. Possivelmente deve se tratar de outra novidade relacionada a Optimus Prime e seu exército de criaturas mecanizadas.
+
+<b>Atrações diferenciadas. O que mais o evento tem de legal?</b>
+
+<b>Perseguição Zumbi (The Walking Dead Scape)</b>
+Por um custo nada simbólico de US$ 80 (aproximadamente R$ 163, de acordo com a cotação de hoje), os participantes da Comic-Con poderão viver uma situação praticamente real de ataque de criaturas mortas-vivas. Algumas hordas de zumbis estarão circulando por um estádio de beisebol gigante e os malucos inscritos serão colocados dentro da estrutura, para poderem vivenciar um verdadeiro terror live action de sobrevivência, entre 35 e 55 minutos.
+
+<[img]1785<[/img]
+
+O evento paralelo se chama The Walking Dead Escape e é uma comemoração à centésima edição do quadrinho The Walking Dead. A obra do autor Robert Kirkman será retratada em forma de uma grande gincana, na qual os participantes entrarão em uma espécie de labirinto repleto de obstáculos e de criaturas assustadoras. A estrutura será montada dentro do Petco Park, que é um famoso estádio de beisebol em San Diego.
+
+Quem não for tão corajoso assim a ponto de entrar na zona de morte, poderá comprar um ingresso de espectador e assistir o desempenho das outras pessoas.
+
+<b>The Ring</b>
+
+<[img]1779<[/img]
+
+De acordo com o site Gamespot, a Comic-Con disponibilizará aos participantes uma instalação no formato de um anel gigante, com uma série de câmeras acopladas. O intuito da máquina é tirar 44 fotos simultâneas de quem estiver dentro dela e construir uma imagem como as famosas cenas do filme The Matrix, nas quais os atores ficam estáticos e a imagem gira integralmente em torno deles. O serviço estará disponível gratuitamente para os participantes do evento.
+
+<b>Serviço</b>
+
+<[img]1780<[/img]
+
+A Comic-Con 2012 acontece durante os dias 12 a 15 de julho deste ano, no San Diego Convention Center na cidade de San Diego, Califórnia (EUA).</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.nova_noticia_imagem_preview('pop-noticias-imagem-preview-167/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-noticias-edita-167-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="Baixakijogos" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.baixakijogos.com.br/noticias/25405-o-que-esperar-da-comic-con-2012" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="167" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

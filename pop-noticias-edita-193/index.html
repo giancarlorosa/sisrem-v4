@@ -1,0 +1,267 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="12/11/2012" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="7 jogos aterrorizantes que vão fazer você suar frio" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Embora o mundo dos games seja dominado por títulos que fazem você se sentir extremamente poderoso, há experiências que conseguem chamar a atenção por fazer justamente o contrário. Exemplo disso é o gênero terror, que, mesmo tendo sua influência diminuída nos últimos anos, ainda sobrevive através de jogos que brincam com a imaginação e as angústias dos jogadores.
+
+Abaixo, confira uma pequena lista dos games mais medonhos já criados até hoje.
+
+
+<h2>Amnesia: The Dark Descent</h2>
+Assumindo o papel de Daniel, um homem que acorda dentro de um castelo estranho sem se lembrar de como chegou até ali, você descobre a história de um indivíduo maligno que se esconde nas catacumbas da construção, cujos planos devem ser parados caso você pretenda sair dali vivo.
+
+<[img]2173<[/img]
+
+No game, não há qualquer espécie de arma para se defender dos monstros que habitam o misterioso castelo, e sua única chance de sobreviver é conseguir se esconder em algum local seguro. Para tornar tudo mais tenso, portas devem ser abertas e fechadas de forma totalmente manual, algo que se torna muito difícil quando uma criatura está perto de destruir seu personagem.
+
+O game também conta com um medidor de sanidade, que vai diminuindo conforme Daniel anda pelo escuro  algo que se mostra necessário para progredir, devido à escassez de itens que geram luz. Quanto mais insano o personagem fica, mais lentos se tornam os seus passos, elemento que faz com que a aventura se torne ainda mais tensa. Tudo isso, somado a um design de som excelente, resulta em um dos melhores jogos de terror já lançados até hoje.
+
+
+
+<h2>Doom 3: BFG Edition</h2>
+Apesar de Doom 3: BFG Edition trazer os três principais títulos da série, é o terceiro capítulo da franquia que merece destaque no que diz respeito ao quesito sustos. Repleto de corredores escuros, o game serve como um verdadeiro teste para a mente dos jogadores, já que inimigos podem simplesmente brotar do nada a qualquer hora.
+
+<[img]2176<[/img]
+
+Isso faz com que você fique em um clima de tensão constante, já que nunca sabe ao certo quando uma criatura pode aparecer. Não é incomum limpar uma sala repleta de inimigos para, assim que você estiver relaxado da matança, surgir um monstro infernal atrás do personagem de maneira totalmente inesperada.
+
+O que se destaca em Doom 3 é o fato de que ele consegue provocar medo mesmo fornecendo as ferramentas para que o jogador se defenda das criaturas que surgem em seu caminho. Caso você seja fã de terror e goste de um bom FPS, a compra da BFG Edition é um ótimo investimento.
+
+
+
+<h2>Slender</h2>
+Desenvolvido a partir de uma lenda urbana surgida na internet, Slender coloca você em meio a uma floresta escura com o objetivo de encontrar oito pedaços de papel espalhados pelo local. Algo que seria relativamente simples, não fosse o fatos de que os ambientes estão cercado pela escuridão e de uma criatura conhecida como Slender Man estar seguindo cada um de seus passos.
+
+<[img]2179<[/img]
+
+Embora o game deixe claro que você não será atacado a não ser que olhe diretamente para o monstro, é difícil não se sentir tentado a tomar essa atitude. Isso se deve principalmente a um design de som excelente, que faz com que você sinta que a criatura está perto de pular em suas costas a qualquer instante.
+
+Para realmente aproveitar o game (que pode ser baixado de forma totalmente gratuita), o ideal é jogá-lo em um ambiente escuro enquanto usa fones de ouvido. Só não estranhe se isso resultar em seus amigos rindo porque você deu um grito assustado ao se deparar com a criatura que dá nome ao jogo.
+
+
+
+<h2>Lone Survivor</h2>
+Lone Survivor é a prova de que não é preciso contar com gráficos tridimensionais avançados para contar uma história aterrorizante. O game coloca você no papel da única pessoa de uma cidade que sobreviveu a uma tragédia que transformou todos os seus moradores em mutantes violentos.
+
+<[img]2177<[/img]
+
+Durante a aventura, a mente do protagonista vai se degradando de forma progressiva, tornando confuso o limite entre o que é real e o que não passa de simples delírio. Tendo como base o apartamento do protagonista, cabe a você explorar os diferentes recantos da cidade destruída para coletar itens, enfrentar monstros e tentar descobrir o que provocou a situação catastrófica.
+
+Sem esconder sua inspiração na série Silent Hill, o game faz com que você tenha que pensar muito bem se compensa mais enfrentar inimigos diretamente ou usar elementos do cenário para se esconder deles. Também é preciso gerenciar quesitos como o cansaço e a fome do protagonista, algo que ajuda a aumentar a tensão toda vez que você decide se aventurar pelo mundo macabro que serve como cenário para o título.
+
+
+
+<h2>Metro 2033</h2>
+Metro 2033 coloca você no papel de Artyom, um jovem russo nascido em um dos metrôs da cidade de Moscou, um dos poucos lugares seguros para a raça humana após um desastre nuclear que arrasou praticamente todo o mundo. Para sobreviver a esse ambiente hostil, você deve explorar túneis abandonadas em busca de mantimentos  o problema é o fato de que eles estão repletos de neonazistas violentos, assassinos, ladrões e criaturas mutantes.
+
+<[img]2178<[/img]
+
+Ao contrário de outros FPS, que fazem você se sentir extremamente poderoso, o título da 4A Games faz com que você tenha que pensar bem antes de entrar em um confronto. Como o protagonista é bastante frágil e conta com pouca munição, cada bala disparada tem o potencial de decidir se ele vai sobreviver ou se vai ser vítima de uma morte violenta.
+
+Ao fornecer somente recursos suficientes para que o jogador consiga progredir, Metro 2033 cria um clima de tensão pouco visto em outros jogos de tiro recentes. O problema fica pelo fato de que o game é conhecido por apresentar alguns bugs e, no caso de quem joga no PC, por consumir uma quantidade de recursos bastante considerável.
+
+
+
+<h2>BioShock</h2>
+Apesar de não ser em essência um jogo de terror, o primeiro BioShock é sem qualquer dúvida uma das experiências mais tensas proporcionadas pela atual geração de jogos eletrônicos. No game, você assume o papel do único sobrevivente de um acidente aéreo que se vê próximo a um farol abandonado no meio do oceano.
+
+<[img]2174<[/img]
+
+Logo, o protagonista se descobre em meio à cidade subaquática de Rapture, uma verdadeira utopia na Terra que foi destruída por motivos misteriosos. Conforme você explora o local (enquanto é guiado por uma voz misteriosa), começa a entender mais sobre seu passado e descobre o que fez com que tudo desse errado naquele lugar.
+
+As batalhas do jogo ajudam a aumentar o clima de tensão, especialmente quando surgem os poderosos Big Daddies, criaturas mecânicas capazes de acabar com sua vida em um instante. Com uma narrativa rica e personagens marcantes, BioShock é uma experiência que deve ser experimentada por todos que admiram as possibilidades oferecidas pela linguagem típica dos jogos eletrônicos.
+
+
+
+<h2>Dead Space</h2>
+Tendo como cenário a vastidão (e solidão) do espaço, a série Dead Space é um dos últimos refúgios desta geração para quem é fã do gênero survival horror. Enquanto séries como Resident Evil e Silent Hill abandonaram suas raízes, favorecendo experiências em que os personagens devem encarar seus medos de frente, a franquia da Visceral Games consegue manter os jogadores tensos, passando a sensação de que o personagem principal da aventura pode morrer a qualquer instante.
+
+<[img]2175<[/img]
+
+Apesar de o game recorrer a sustos que muitos considerariam baratos (como inimigos quebrando dutos de ventilação), não é somente isso que o torna assustador. Contando com um design de som muito bom, o jogo é competente em transmitir toda a solidão e medo que o protagonista sente ao explorar os corredores da USG Ishimura.
+
+As limitações dos controles do título fazem com que o jogador se sinta despreparado para lidar com os monstros que surgem pelo caminho, e justamente daí decorre grande parte do terror que você sente ao enfrentá-los. Dead Space 2 é igualmente competente em manter o clima de tensão da série, explorando os aspectos psicológicos e os delírios do protagonista Isaac Clarke.
+
+
+
+<h2>Uma pequena amostra de um vasto universo</h2>
+É claro que deve ter faltado citar outros ótimos títulos aqui, mas com certeza, dos que foram apresentados, a experiência que é proporcionada pode deixar qualquer machão de coração na mão, as vezes não só pela questão do terror, mas também, em relação a tensão que o ambiente do game deixa o jogador.
+
+Faltam mais títulos deste gênero, ainda mais em uma indústria que está cada vez mais presando pela ação do que pelo terror propriamente dito, mas nunca se sabe, com o desenvolvimento Indie, quando podemos receber uma nova leva de terror para podermos levar ótimos sustos.</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.nova_noticia_imagem_preview('pop-noticias-imagem-preview-193/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-noticias-edita-193-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="Baixakijogos" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.tecmundo.com.br/jogos/32111-7-jogos-aterrorizantes-que-vao-fazer-voce-suar-frio-video-.htm" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="193" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

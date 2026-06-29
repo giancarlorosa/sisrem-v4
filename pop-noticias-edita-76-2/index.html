@@ -1,0 +1,225 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="14/09/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="Battlefield: Grandes Glitches e Truques Baratos" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Após nove anos de jogos Battlefield, está aqui um olhar para trás de algumas memórias loucas
+
+Battlefield 1942 primeiro sucesso entrou em cena em 2002. Através da evolução da série, nós vimos um monte de falhas estranhas e divertidas. Aqui está um olhar para trás, algumas falhas grandes, pessoas descobriram ao longo do caminho e alguns pouco inteligentes (barato?). As pessoas usam táticas de virar a maré da guerra. Alguns são erros críticos, enquanto outros simplesmente hilariante, mas todos eles são divertidos.
+
+Talvez, apenas talvez, estes clipes irão saciar você até que o sucesso Battlefield 3 esteja nas lojas no mês que vem.
+
+
+<b>Long Neckin C4 (Battlefield 2)</b>
+<[vid]122<[/vid]
+
+Nós pensamos que todos detonaram a si mesmos em algum ponto jogando um jogo de guerra, mas esta falha de Battlefield 2 leva a ação para um novo nível, o nível superior, na verdade. Veja o que acontece quando você Stretch Armstrong atravessa um teto.
+
+
+<b>Mergulho em Alto Mar (Battlefield Bad Company)</b>
+<[vid]123<[/vid]
+
+Se há uma coisa que os tanques não são projetados, é para ele não dirigir debaixo d'água. Mas confira este vídeo apresentando tanques e caminhões levando as rodas abaixo do nível do mar atravessando facilmente ilhas.
+
+
+<b>Veículos Voando (Battlefield Bad Company 2)</b>
+<[vid]124<[/vid]
+
+Coloque um explosivo em um jipe &#8203;&#8203;e deve ganhar uma pequena elevação , mas estas imagens mostram os extremos de envio de veículos voando pelos ares. Como as vozes no vídeo indicam, esta falha é realmente engraçada.
+
+
+<b>Veículos Invisíveis (Battlefield 1943)</b>
+<[vid]125<[/vid]
+
+Gosta de andar sobre o vento? porque o seu veículo desapareceu do jogo e você se encontra flutuando no ar. Jogos de Battlefield diversas vezes sofrem de misteriosos veículos invisíveis. Os resultados são bem-humorados.
+
+
+<b>O Glitch do ''Bumbum'' (Battlefield Bad Company)</b>
+<[vid]126<[/vid]
+
+Você joga suas cartas de Battlefield certo e você pode passar um jogo inteiro em torno de escorregar em sua parte traseira, como se o mundo fosse um escorrega. Água nem ar pode parar esta falha de deslizamento, e faz para um dos melhores glitches lá fora.
+
+
+<b>Cotovelos para cima (Battlefield 2)</b>
+<[vid]127<[/vid]
+
+Se há uma maneira estranha para ser executado em uma batalha, é através dos cotovelos para cima do céu e o enchimento para a frente. Esta falha estranha não repõe os seus bruços, e não muda a jogabilidade também. Todas as suas funcionalidades são simplesmente cosméticas.
+
+
+<b>Uso inteligente de C4 e UAVs - Não é uma Glitch (Battlefield Bad Company 2)</b>
+<[vid]128<[/vid]
+
+A única coisa mais fria do que um drone de controle remoto é um drone de controle remoto que pode explodir no comando e arruinar o dia de outro piloto. Esta opção não é uma falha, mas atravessa a linha de extremamente barato e extremamente inteligente.
+
+
+<b>Uso inteligente de C4 e ATVs - Não é uma Glitch (Battlefield Bad Company 2)</b>
+<[vid]129<[/vid]
+
+Não está confortável enviando bombas para o ar? Em seguida, tira-se um ATV e enviá-lo na batalha. O problema com esta manobra inteligente/barata é que você precisa ficar fora do caminho antes de executar a parte final do plano. </textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="GameVício" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.gamevicio.com.br/i/noticias/94/94728-battlefield-grandes-glitches-e-truques-baratos/index.html" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="76" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

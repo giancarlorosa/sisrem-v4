@@ -1,0 +1,242 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_noticia(){
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro desta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para esta notícia');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título desta notícia');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe o conteúdo desta notícia');
+		$("#texto").focus();
+		return false;
+	}
+	
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO NOTÍCIA</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Data</td>
+            </tr>
+          <tr>
+            <td><input type="text" class="data" name="data" id="data" style="width:70px" value="11/08/2011" /></td>
+            </tr>
+          </table></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="As 10 cenas mais memoráveis de nudez nos games" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">Sempre cercada de polêmica e limitações, a nudez na indústria do entretenimento por vezes consegue ser um elemento importante para a história, utilizada para dar mais realismo e seriedade a uma determinada imagem ou situação, principalmente quando aplicada nos videogames. Entretanto, vemos que nem sempre é o caso, o que acaba virando apenas uma exposição gratuita, violenta, constrangedora ou simplesmente pornográfica.
+ 
+Embora a discussão tenha sido abordada como uma coisa recente, dado o atual realismo gráfico dos games, a nudez nos videogames já era controversa desde o início dos anos 80, como veremos na lista à seguir. A boa notícia é que juntamente com a exposição de corpos, nos games veio também um maior rigor na classificação etária e, principalmente, o desenvolvimento de games com tramas mais complexos e adultas. Entenda alguns dos casos mais notaveis nesta lista.
+ 
+
+<b>1982. Custers Revenge (Atari 2600)</b>
+Criado pela extinta Mystique em 1982, Custer's Revenge conta a "história" do General Custer, que deveria desviar de flechas para chegar ao outro lado da tela e transar com uma índia de proporções corporais generosas. O problema é que ambos estão nus na tela, e Custer apresenta uma visível (e risível) ereção. O game possuía na capa inúmeros avisos de que sua venda era proibida para menores.
+ 
+<[vid]106<[/vid]
+  
+ 
+<b>1989. Taboo: The Sixth Sense (NES)</b>
+ Melhor descrito como um simulador de tarô do que um jogo propriamente dito, Taboo mostrava a sorte do jogador. O título foi lançado em 1989 e mostrava a cartomante e outros personagens das cartas nus, mesmo à distância. A curiosidade é que este jogo foi produzido pela mesma produtora de Donkey Kong Country e GoldenEye 007. Por conta da exposição, o 'game' era proibido para menores de 14 anos e continha o aviso "somente para entretenimento".
+ 
+1989. Taboo: The Sixth Sense (NES) (Foto: Reprodução)
+<[img]1137<[/img]
+ 
+
+<b>1995. Phantasmagoria (PC)</b>
+O primeiro jogo da série era um survival horror com elementos de thrillers eróticos. Lançado pela Sierra em 1996 com cenários virtuais e atores reais, o jogo mostra uma trama de terror psicológico envolvendo muitas cenas de violência e sexo entre os personagens. Às vezes as duas juntas, como no caso de uma cena de estupro que causou a proibição do jogo em diversos países.
+ 
+<[vid]107<[/vid]
+ 
+
+<b>2010. Dantes Inferno (PS3 / Xbox 360)</b>
+Baseado n'A Divina Comédia, esta aventura da Visceral Games e EA pelos sete círculos do inferno já mostra os seios de diversas diabas pelo caminho, assim como os da sua amada a ser resgatada. Mas o destaque está para uma versão gigante e demoníaca de Cleópatra, no segundo círculo  o da luxúria, é claro  com possivelmente o maior corpo nu dos videogames.
+ 
+2010. Dantes Inferno (PS3 / Xbox 360) (Foto: Reprodução)
+<[img]1138<[/img]
+ 
+
+<b>2004. Singles: Flirt up Your Life (PC)</b>
+Este jogo é quase uma cópia de The Sims 2, com várias das mesmas necessidades dos personagens, além do visual, da jogabilidade e da interface. A diferença estava no objetivo: em vez de investir na sua carreira e/ou família, os jogadores deveriam encontrar diferentes personagens para transar. Há nudez total de mulheres e homens e imagens de sexo sucessivas, mas talvez o mais interessante fosse realizar tarefas mundanas, nus, como em The Sims.
+ 
+2004. Singles: Flirt up Your Life (PC) (Foto: Reprodução)
+<[img]1139<[/img]
+ 
+
+<b>2005. Playboy: The Mansion (PS2 / Xbox / PC)</b>
+O jogo é um grande simulador da ascensão do império de Hugh Hefner, no qual o jogador controla o próprio, de dentro da sua luxuosa mansão, no complexo mercado editorial dos Estados Unidos e do mundo. Mas isto é basicamente o que a caixa do jogo diz. Jogando, descobrimos que a possibilidade de festas e da escalação de "coelhinhas" para a próxima edição são somente algumas das faces da vida do milionário.
+ 
+2005. Playboy: The Mansion (PS2 / Xbox / PC) (Foto: Reprodução)
+<[img]1140<[/img]
+ 
+
+<b>2004. GTA: San Andreas  Hot Coffee (PC)</b>
+ San Andreas foi o primeiro game da série Grand Theft Auto com um sistema que permitia que o personagem principal tivesse relacionamentos. Era possível sair em encontros com as namoradas e, ao final deles, elas poderiam convidá-lo para entrar e tomar um "café". É aí que o "Hot Coffee" entra, uma modificação do game que mostrava o que acontecia na casa da namorada, na forma de um mini-game sexual bastante explícito.
+ 
+2004. GTA: San Andreas  Hot Coffee (PC) (Foto: Reprodução)
+<[img]1141<[/img]
+ 
+
+<b>2009. God of War (PS2 / PS3)</b>
+Uma das maiores trilogias de ação da história dos games, de propriedade da própria Sony, recheada com violência brutal de primeira, mostrou em cada edição diferentes encontros sensuais com mulheres seminuas. Cada encontro possui seu próprio mini-game no qual o deus da guerra Kratos as satisfaz fora de enquadramento. Mas o destaque fica para a nudez da deusa Afrodite, em God of War III.
+ 
+2009. God of War (PS2 / PS3) (Foto: Reprodução)
+<[img]1142<[/img]
+ 
+
+<b>2009. The Godfather II (PS3 / Xbox 360 / PC)</b>
+Assim como na adaptação de O Poderoso Chefão original, a sequência do primeiro game acaba desviando várias vezes do conteúdo do filme. Este título mantém a jogabilidade do seu antecessor, exigindo extorsão de empresas. Entre elas, estão três do ramo de "entretenimento adulto". Logo, é possível visitar uma destas empresas no meio da gravação de um filme pornô, e ter constrangedoras conversas com a equipe.
+ 
+2009. The Godfather II (PS3 / Xbox 360 / PC) (Foto: Reprodução)
+<[img]1143<[/img]
+ 
+ 
+<b>2010. Heavy Rain (PS3)</b>
+Um verdadeiro filme interativo, a obra-prima da Quantic Dream e um dos melhores games do ano passado apresenta uma protagonista, Madison, que aparece nua em diversos momentos do jogo, nos quais o jogador possui total controle sobre ela. Há desde cenas de banhos (estes divulgados à exaustão na internet), e até strip-teases e relações sexuais. Tudo devidamente sensível ao contexto, é claro.
+ 
+<[vid]108<[/vid]</textarea></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><input type="file" name="imagem" id="imagem" style="width:480px" /></td>
+  </tr>
+    <tr>
+    <td class="campo_nome">Fonte</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte" id="fonte" style="width:480px" value="TechTudo" /></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Link [fonte]</td>
+  </tr>
+  <tr>
+    <td><input type="text" name="fonte_link" id="titulo3" style="width:480px" value="http://www.techtudo.com.br/jogos/noticia/2011/08/10-cenas-mais-memoraveis-de-nudez-nos-games.html" /></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Not&iacute;cia Publicada</td>
+        </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+              </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+            </tr>
+          </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="61" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

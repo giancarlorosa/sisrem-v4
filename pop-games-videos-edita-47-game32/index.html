@@ -1,0 +1,408 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../add/prettyPhoto/css/prettyPhoto.css" media="screen" title="prettyPhoto main stylesheet" charset="utf-8" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script src="../add/prettyPhoto/js/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+
+<script>
+
+function confirma_video(){
+	
+	if($.trim($("#id_game").val()) == ""){
+		alert('Por favor, informe a que game pertence este vídeo');
+		$("#id_game").focus();
+		return false;
+	}
+	
+	if($.trim($("#id_categoria").val()) == ""){
+		alert('Por favor, informe a categoria que pertence este vídeo');
+		$("#id_categoria").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()) == ""){
+		alert('Por favor, informe a data de cadastro deste vídeo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#data").val()).length < 10){
+		alert('Por favor, informe uma data válida para este vídeo');
+		$("#data").focus();
+		return false;
+	}
+	
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o título deste vídeo');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#texto").val()) == ""){
+		alert('Por favor, informe um pequeno texto para este vídeo');
+		$("#texto").focus();
+		return false;
+	}
+	
+	if($.trim($("#video").val()) == ""){
+		alert('Por favor, informe o código do Youtube deste vídeo');
+		$("#video").focus();
+		return false;
+	}
+	
+		
+}
+
+</script>
+
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="500" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form enctype="multipart/form-data" name="form_usuario" id="form_usuario" data-sgen="return" action="#" method="get" onsubmit="if(top.novo_video){top.novo_video('pop-games-videos/index.html')}else if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO           V&Iacute;DEO</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Game</td>
+      </tr>
+      <tr>
+        <td>
+          <select name="id_game" id="id_game" style="width:480px">
+            <option value="">Selecione um game</option>
+                        <option value="47" >
+              Age of Empires Online              </option>
+                        <option value="88" >
+              Aliens: Colonial Marines              </option>
+                        <option value="61" >
+              Anno 2070              </option>
+                        <option value="73" >
+              Assassin's Creed 3              </option>
+                        <option value="67" >
+              Asuras Wrath              </option>
+                        <option value="92" >
+              Batman: Arkham Origins              </option>
+                        <option value="22" >
+              Battlefield 3              </option>
+                        <option value="90" >
+              Battlefield 4              </option>
+                        <option value="40" >
+              Battlefield: Bad Company 2              </option>
+                        <option value="19" >
+              Bioshock Infinite              </option>
+                        <option value="37" >
+              Brink              </option>
+                        <option value="53" >
+              Call of Duty 4: Modern Warfare              </option>
+                        <option value="59" >
+              Call of Duty: Black Ops              </option>
+                        <option value="78" >
+              Call of Duty: Black Ops 2              </option>
+                        <option value="52" >
+              Call of Duty: Modern Warfare 3              </option>
+                        <option value="21" >
+              Cryssis 2              </option>
+                        <option value="46" >
+              Darksiders              </option>
+                        <option value="49" >
+              Darksiders 2              </option>
+                        <option value="30" >
+              DC Universe Online              </option>
+                        <option value="20" >
+              Dead Island              </option>
+                        <option value="24" >
+              Dead Space 2              </option>
+                        <option value="93" >
+              Destiny              </option>
+                        <option value="38" >
+              Deus Ex: Human Revolution              </option>
+                        <option value="45" >
+              Diablo III              </option>
+                        <option value="75" >
+              Dishonored              </option>
+                        <option value="26" >
+              Duke Nukem Forever              </option>
+                        <option value="55" >
+              Gears of War 3              </option>
+                        <option value="69" >
+              Halo 4              </option>
+                        <option value="56" >
+              Hard Reset              </option>
+                        <option value="64" >
+              I Am Alive              </option>
+                        <option value="79" >
+              Injustice: Gods Among Us              </option>
+                        <option value="58" >
+              Knights Contract              </option>
+                        <option value="89" >
+              Krater              </option>
+                        <option value="42" >
+              Left 4 Dead              </option>
+                        <option value="74" >
+              Lost Planet 3              </option>
+                        <option value="51" >
+              Lucius              </option>
+                        <option value="68" >
+              Mass Effect 3              </option>
+                        <option value="28" >
+              Max Payne 3              </option>
+                        <option value="70" >
+              Mercenary Ops              </option>
+                        <option value="85" >
+              Metal Gear Solid: Ground Zeroes              </option>
+                        <option value="50" >
+              Metro: Last Light              </option>
+                        <option value="35" >
+              Modern Warfare 2              </option>
+                        <option value="27" >
+              Mortal Kombat              </option>
+                        <option value="54" >
+              Onimusha 3: Demon Siege              </option>
+                        <option value="87" >
+              Outlast              </option>
+                        <option value="82" >
+              PlanetSide 2              </option>
+                        <option value="94" >
+              Plants vs Zombies 2              </option>
+                        <option value="18" >
+              Prey 2              </option>
+                        <option value="17" >
+              Rage              </option>
+                        <option value="76" >
+              Reset              </option>
+                        <option value="23" >
+              Resident Evil: Operation Raccoon City              </option>
+                        <option value="31" >
+              Resistance 3              </option>
+                        <option value="36" >
+              Serious Sam 3: BFE              </option>
+                        <option value="63" >
+              Shank 2              </option>
+                        <option value="86" >
+              SimCity              </option>
+                        <option value="77" >
+              Sniper Elite V2              </option>
+                        <option value="16" >
+              Sobre o Projeto              </option>
+                        <option value="41" >
+              Split/Second              </option>
+                        <option value="83" >
+              Star Wars 1313              </option>
+                        <option value="32" selected>
+              Star Wars: The Old Republic              </option>
+                        <option value="43" >
+              StarCraft 2 - Heart of the Swarm              </option>
+                        <option value="25" >
+              StarCraft 2 - Wings of Liberty              </option>
+                        <option value="34" >
+              Street Fighter X Tekken              </option>
+                        <option value="91" >
+              The Bureau: XCOM Declassified              </option>
+                        <option value="65" >
+              The Last of Us              </option>
+                        <option value="71" >
+              The Walking Dead              </option>
+                        <option value="84" >
+              The WarZ              </option>
+                        <option value="39" >
+              The Witcher              </option>
+                        <option value="66" >
+              The Witcher 2: Assassins of Kings              </option>
+                        <option value="29" >
+              Tom Clancy's Ghost Recon: Future Soldier              </option>
+                        <option value="48" >
+              Tomb Raider              </option>
+                        <option value="57" >
+              TrackMania 2: Canyon              </option>
+                        <option value="62" >
+              Trine 2              </option>
+                        <option value="33" >
+              Twisted Metal              </option>
+                        <option value="60" >
+              Warhammer 40.000: Dawn of War II - Retribution              </option>
+                        <option value="44" >
+              Warhammer 40.000: Space Marine              </option>
+                        <option value="80" >
+              Watch Dogs              </option>
+                        <option value="72" >
+              Worms Revolution              </option>
+                        <option value="81" >
+              XCOM: Enemy Unknown              </option>
+                        </select>
+          </td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Categoria</td>
+      </tr>
+      <tr>
+        <td><select name="id_categoria" id="id_categoria" style="width:480px">
+          <option value="">Selecione uma categoria</option>
+                    <option value="16" >
+            Cutscene            </option>
+                    <option value="13" >
+            Diversos            </option>
+                    <option value="5" >
+            Game Intro            </option>
+                    <option value="9" >
+            GamePlay            </option>
+                    <option value="6" selected>
+            Trailer            </option>
+                    <option value="11" >
+            Vídeos para Artigos            </option>
+                    <option value="12" >
+            Vídeos para Notícias            </option>
+                  </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Autor</td>
+      </tr>
+      <tr>
+        <td><select name="id_autor" id="id_autor" style="width:480px" >
+                    <option value="7" selected>
+            Giancarlo Pereira da Rosa            </option>
+                    </select></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">Data</td>
+      </tr>
+      <tr>
+        <td><input type="text" class="data" name="data" id="data" style="width:70px" value="16/04/2011" /></td>
+      </tr>
+      <tr>
+        <td class="campo_nome">T&iacute;tulo</td>
+      </tr>
+      <tr>
+        <td><input type="text" name="titulo" id="titulo" style="width:480px" value="O segundo é ainda melhor" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Texto</td>
+  </tr>
+  <tr>
+    <td><textarea name="texto" id="texto" style="width:480px; height:150px">O novo trailer de Star Wars consegue ser ainda melhor que o primeiro. A Lucas Arts e a Bioware com certeza fazem um ótimo trabalho. A perfeição dos movimentos e a qualidade da produção deixaram o novo trailer com uma qualidade cinematográfica.</textarea></td>
+  </tr>
+  <tr>
+    <td><table width="0%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="350"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">V&iacute;deo</td>
+          </tr>
+          <tr>
+            <td><label>
+              <input type="text" name="video" id="video" style="width:290px" value="z0RuR3FREFw" />
+            </label></td>
+          </tr>
+        </table></td>
+        <td width="130"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="campo_nome">Vers&atilde;o em HD</td>
+            </tr>
+          <tr>
+            <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="25"><label>
+                  <input type="radio" name="vhd" id="radio" value="1" class="clean_input" checked />
+                  </label></td>
+                <td style="color:#060">Sim</td>
+                <td width="25"><input type="radio" name="vhd" id="radio2" value="0" class="clean_input"  /></td>
+                <td style="color:#900">N&atilde;o</td>
+                </tr>
+              </table></td>
+            </tr>
+        </table></td>
+        </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="campo_nome">Imagem</td>
+  </tr>
+    <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" id="subopts">
+      <tr>
+        <td width="5"><img src="../img/cabecalho/menu_03_esq.jpg" width="5" height="25" /></td>
+        <td background="../img/cabecalho/menu_03_bg.jpg"><ul>
+          <li><a href="javascript:top.novo_video_imagem_preview('pop-games-videos-imagem-preview-47-game32/index.html')">Visualizar imagem</a></li>
+          <li><a href="../pop-games-videos-edita-47-game32-2/index.html">Editar imagem</a></li>
+        </ul></td>
+        <td width="5"><img src="../img/cabecalho/menu_03_dir.jpg" width="5" height="25" /></td>
+      </tr>
+    </table></td>
+  </tr>
+    <tr>
+    <td height="30"><table width="110" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Spoiler</td>
+      </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="spoiler" id="radio3" value="1" class="clean_input"  />
+            </label></td>
+            <td style="color:#900"><strong>Sim</strong></td>
+            <td width="25"><input type="radio" name="spoiler" id="radio4" value="0" class="clean_input" checked /></td>
+            <td style="color:#060">N&atilde;o</td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="47" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:top.novo_video('pop-games-videos-game32/index.html')"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

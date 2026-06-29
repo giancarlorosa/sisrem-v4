@@ -1,0 +1,132 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="../css/sistema.css" rel="stylesheet" type="text/css" />
+<link href="../css/forms.css" rel="stylesheet" type="text/css" />
+<script language="javascript" src="../js/jquery.min.js"></script>
+<script language="javascript" src="../js/jquery.meiomask.js"></script>
+<script language="javascript" src="../js/jquery.maskMoney.js"></script>
+<script language="javascript" src="../js/geral.js"></script>
+<script language="javascript" src="../js/janelas.js"></script>
+<script>
+
+function confirma_game(){
+
+	if($.trim($("#titulo").val()) == ""){
+		alert('Por favor, informe o nome do game');
+		$("#titulo").focus();
+		return false;
+	}
+	
+	if($.trim($("#resumo").val()) == ""){
+		alert('Por favor, informe um texto de resumo para este game');
+		$("#resumo").focus();
+		return false;
+	}
+
+}
+
+</script>
+<style>
+
+	body {
+		background:none;
+	}
+
+</style>
+
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+
+<script>window.SGEN_ROOT='../';
+function abre_janela(e,l,a){var s=(e.indexOf('?')==-1)?'?':'&';if(window.$&&$.prettyPhoto){$.prettyPhoto.open(SGEN_ROOT+e+s+'iframe=true&width='+l+'&height='+a,'','');}}
+function fecha_janela(){if(window.$&&$.prettyPhoto)$.prettyPhoto.close();}
+function novo_game(e){abre_janela(e,'550','450');}function nova_noticia(e){abre_janela(e,'550','400');}function nova_noticia_imagem_preview(e){abre_janela(e,'465','405');}function novo_artigo(e){abre_janela(e,'550','400');}function novo_artigo_imagem_preview(e){abre_janela(e,'465','405');}function nova_enquete(e){abre_janela(e,'550','400');}function nova_pergunta(e){abre_janela(e,'700','400');}function nova_pergunta_edita(e){abre_janela(e,'500','200');}function novo_texto(e){abre_janela(e,'700','400');}function novo_texto_edita(e){abre_janela(e,'510','630');}function novo_texto_imagem_preview(e){abre_janela(e,'465','405');}function novo_video(e){abre_janela(e,'800','400');}function novo_video_edita(e){abre_janela(e,'560','690');}function novo_video_imagem_preview(e){abre_janela(e,'465','350');}function nova_imagem(e){abre_janela(e,'730','500');}function nova_imagem_edita(e){abre_janela(e,'480','500');}function nova_categoria_video(e){abre_janela(e,'500','400');}function nova_categoria_video_edita(e){abre_janela(e,'505','250');}function nova_categoria_imagem(e){abre_janela(e,'500','400');}function nova_categoria_imagem_edita(e){abre_janela(e,'505','250');}
+</script>
+</head>
+
+<body>
+<table width="545" border="0" align="center" cellpadding="0" cellspacing="0">
+  <form name="form_game" id="form_game" data-sgen="return" action="#" method="get" onsubmit="if(top.fecha_janela){top.fecha_janela()}else{history.back()}return false;">
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="20" height="38" background="../img/cabecalho/menu_02_esq.jpg">&nbsp;</td>
+        <td align="center" background="../img/cabecalho/menu_02_bg.jpg"><strong>EDITANDO GAME</strong></td>
+        <td width="20" background="../img/cabecalho/menu_02_dir.jpg">&nbsp;</td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">T&iacute;tulo do Game</td>
+        </tr>
+      <tr>
+        <td><input class="telefone" type="text" name="titulo" id="titulo" style="width:525px" value="Left 4 Dead" /></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Texto de Resumo</td>
+        </tr>
+      <tr>
+        <td><textarea name="resumo" class="telefone" id="resumo" style="width:525px; height:145px">Left 4 Dead é um jogo de tiro em primeira pessoa, baseado em ação cooperativa. O jogo se utiliza da Source Engine, a mesma lançada para o Counter Strike: Source, a qual possibilita melhor flexibilidade de movimentos, expressão facial, sincronização de voz com movimentos labiais, além de um avançado sistema de física.
+
+ Numa época não muito distante da atual, um vírus misterioso se espalha rapidamente entre os humanos, transformando-os em zumbis psicóticos com sede de sangue. Mas quatro pessoas sobreviveram à epidemia e parecem ser imunes ao vírus.  Juntos, eles tentarão escapar dos violentos infectados (como são chamados os mortos-vivos) passando por quatro campanhas, que incluem áreas urbanas e rurais, cada uma contendo cinco mapas.
+
+ São permitidos até oito jogadores, que podem entrar e sair a qualquer momento do jogo, sem que o mapa tenha que ser reiniciado, pois a inteligência artificial toma imediatamente o lugar de um jogador ausente. Pode-se escolher ser um dos quatro sobreviventes, dentre os quais há o Bill, um veterano de guerra, o Loius, um especialista em consertos de eletrônicos, a Zoey, uma adolescente de família abastada, e o Francis, um grandalhão sempre disposto a ajudar. 
+
+Mas o jogador também pode entrar para o time dos zumbis, escolhendo ser um obeso Boomer, que vomita nos não-infectados, cegando-os; o Hunter, que pode escalar paredes e pular do alto de edifícios; o Smoker, que pode estrangular os oponentes com sua língua enorme; ou o Tank, um zumbi que pode jogar carros e blocos de concreto em cima dos humanos. Cada um dos personagens jogáveis, tanto os humanos, quanto os infectados, tem pontos fortes e fracos, que devem ser explorados e compensados pela ação em equipe. O jogo oferece configurações únicas que ajudam a manter uma jogabilidade cooperativa.
+
+ Left 4 Dead pode agradar aos fãs de tiro e ficção científica, por trazer um dos melhores sistemas de física para um jogo de muita ação e elementos sobrenaturais, no qual muito sangue precisa ser derramado para se garantir a própria sobrevivência.</textarea></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td height="30"><table width="100" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="campo_nome">Game Publicado</td>
+      </tr>
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="25"><label>
+              <input type="radio" name="status" id="radio" value="1" class="clean_input" checked />
+            </label></td>
+            <td style="color:#060">Sim</td>
+            <td width="25"><input type="radio" name="status" id="radio2" value="0" class="clean_input"  /></td>
+            <td style="color:#900">N&atilde;o</td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="30"><input name="id" type="hidden" id="id" value="42" /><input name="visualiza" type="hidden" id="visualiza" value="" /></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="10"><img src="../img/miolo/form/btarea_esq.jpg" width="10" height="39" /></td>
+        <td background="../img/miolo/form/btarea_bg.jpg"><table width="0%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td><input class="clean_input" type="image" src="../img/miolo/form/bt_salvar.jpg" width="64" height="22" border="0" onclick="document.getElementById('novo_registro').value = ''" /></td>
+            <td><img src="../img/miolo/form/btarea_div.jpg" width="10" height="39" /></td>
+            <td><a href="javascript:void(0)" onclick="top.fecha_janela()"><img src="../img/miolo/form/bt_cancelar.jpg" width="68" height="22" border="0" /></a></td>
+          </tr>
+        </table></td>
+        <td width="10"><img src="../img/miolo/form/btarea_dir.jpg" width="10" height="39" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>
